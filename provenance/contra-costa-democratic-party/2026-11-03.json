@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": "contracostadems.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 90,
-    "captured_at": "2026-11-23T21:48:28.814Z",
+    "captured_at": "2026-11-30T22:59:27.418Z",
     "status": 200,
     "error": null,
     "final_url": "https://contracostadems.com/",
-    "response_sha256": "2629350141d96434fd082cdf10212c7bfe9999aa7469c11bf3849124eb98ca2e",
+    "response_sha256": "55fef65fde7bd252efa0b13c984275ed1d66c4ab7620dd0ad9267128757ac9af",
     "bytes": "public",
     "claims": [
      "captured",
@@ -75,9 +76,9 @@
    },
    "derivation": {
     "kind": "anchored",
-    "exact": 77,
-    "quoted_parts": 1,
-    "unanchored": 1,
+    "exact": 0,
+    "quoted_parts": 0,
+    "unanchored": 79,
     "no_statement": 0
    }
   }

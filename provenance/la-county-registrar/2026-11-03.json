@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": "lavote.gov"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 32,
-    "captured_at": "2026-11-23T21:48:15.319Z",
+    "captured_at": "2026-11-30T22:59:13.837Z",
     "status": 200,
     "error": null,
     "final_url": "https://apps.lavote.gov/candidate-statements/",
-    "response_sha256": "0150eb9481007b7772d01a7542b3aa891bc1b8a2ea62caae89de81e282b87e3c",
+    "response_sha256": "ed23f442a027035c28366564da9087c8c89ccde89dae1aa4794058f73b2e53e6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -62,15 +63,15 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a8f8a1ca0ef5a4168a02f49e0162d25c9becad09ac060213574d2a27e9c5e24f"
+     "dom_sha256": "dc12ac5894dc89ccc927ea3edc16ebd330d8161bdc7f852f42a0353e6ebcc84a"
     }
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261012082146id_/https://apps.lavote.gov/candidate-statements/",
-    "timestamp": "20261012082146",
-    "digest": "P5KKP6KANF4NGF3VUIVFUKEP4BAATDSN",
-    "origin": "existing"
+    "url": "https://web.archive.org/web/20261124224950id_/https://apps.lavote.gov/candidate-statements/",
+    "timestamp": "20261124224950",
+    "digest": "XNZ5TDGYY4JJU6PQYPEL6T2XUK4O5FZG",
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",
@@ -89,13 +90,13 @@
     "org_host": "lavote.gov"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 279,
-    "captured_at": "2026-11-23T21:48:50.909Z",
+    "captured_at": "2026-11-30T22:59:55.644Z",
     "status": 200,
     "error": null,
     "final_url": "https://isb.lavote.gov/",
-    "response_sha256": "55e832114cda9efb34bde9bcea7a1e5c6b956cdaaba95c531926f63c28cef2e2",
+    "response_sha256": "46d12a018e2589f99e038f60daf92b6eae00f080e7ed22514d440f5d21229ac3",
     "bytes": "public",
     "claims": [
      "captured",
@@ -104,7 +105,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "599eb5e20c3e1c08b0d12bb4e3af30fa54defbc3bb11919cf821b03b5440fe0a"
+     "dom_sha256": "9dac8c4ffce80e58547620a272bfadac384ce02a15b31f2bc3cd5dcc9c1d8ccf"
     }
    },
    "last_ok": null,
@@ -131,13 +132,13 @@
     "org_host": "lavote.gov"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 33,
-    "captured_at": "2026-11-23T21:48:17.092Z",
+    "captured_at": "2026-11-30T22:59:15.751Z",
     "status": 200,
     "error": null,
     "final_url": "https://apps.lavote.gov/statements-api/oc/read/election/4348/contest",
-    "response_sha256": "3ebf5896293604a25d054cfd428ebb05c55aa6b40f06ed696914c0f799146e7b",
+    "response_sha256": "d8e33e2323786c3efd2df929c20815d25118b2719b8e919c567359ca314fc460",
     "bytes": "public",
     "claims": [
      "captured",

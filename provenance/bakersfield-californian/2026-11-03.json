@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 806,
-    "captured_at": "2026-11-23T21:50:26.962Z",
+    "captured_at": "2026-11-30T23:01:49.888Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-20th-22nd-congress-districts-reelect-vince-fong-david-valadao/article_22166104-1a19-4dd4-8884-55710f89abef.html",
-    "response_sha256": "a6b5bb9a0d8dbf6527c3ec61c6a94f75125dedf894260c36c5f4cf6e1eabe8e4",
+    "response_sha256": "92252acbf85c3e63d6c04f2ad940d2cad6b9ba5d8d336bd2d4dbf478c938fe69",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -89,6 +90,21 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
+    "run": "2026-11-30T2259Z",
+    "index": 807,
+    "captured_at": "2026-11-30T23:13:09.528Z",
+    "status": 429,
+    "error": null,
+    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-experience-proven-ability-counts-in-council-races-elect-arias-bittle-crowl-kaur-to/article_a18066dd-e3f0-4720-907d-ff3746785e14.html",
+    "response_sha256": "7d93720ccb953bd0921a5ebcc4983fb5f21ff22c2d160b24a64dc3f8bffc5ba5",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ]
+   },
+   "last_ok": {
     "run": "2026-11-23T2148Z",
     "index": 807,
     "captured_at": "2026-11-23T21:50:28.832Z",
@@ -103,7 +119,6 @@
      "witnessed-by-public-ci"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261103195356id_/https://www.bakersfield.com/opinion/our-view/our-view-experience-proven-ability-counts-in-council-races-elect-arias-bittle-crowl-kaur-to/article_a18066dd-e3f0-4720-907d-ff3746785e14.html",
     "timestamp": "20261103195356",
@@ -131,13 +146,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 809,
-    "captured_at": "2026-11-23T21:50:49.115Z",
+    "captured_at": "2026-11-30T23:02:11.323Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-kern-benefits-from-having-experienced-candidates-send-gonzales-couch-to-state-assembly/article_64f67350-f50f-4169-a974-1da71eb86b22.html",
-    "response_sha256": "975c16c0d62805fe8f8bffac60dc8a6c30363e4d8b0296cba67ae61489ac9127",
+    "response_sha256": "af5b67830625571fcf0c06c48844f847fc8fb5fdd709b931f91396c2bdc9ab2b",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -173,6 +188,21 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
+    "run": "2026-11-30T2259Z",
+    "index": 810,
+    "captured_at": "2026-11-30T23:13:11.168Z",
+    "status": 429,
+    "error": null,
+    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-kern-benefits-from-having-experienced-candidates-send-hurtado-magsig-to-state-senate/article_491edb68-fef0-4c7f-9862-8596a25690ee.html",
+    "response_sha256": "525963494c330bb83ff89d2bf8e60a18459510af679082e6f664eb39b0bd1c17",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ]
+   },
+   "last_ok": {
     "run": "2026-11-23T2148Z",
     "index": 810,
     "captured_at": "2026-11-23T21:50:50.964Z",
@@ -187,7 +217,6 @@
      "witnessed-by-public-ci"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031161842id_/https://www.bakersfield.com/opinion/our-view/our-view-kern-benefits-from-having-experienced-candidates-send-hurtado-magsig-to-state-senate/article_491edb68-fef0-4c7f-9862-8596a25690ee.html",
     "timestamp": "20261031161842",
@@ -215,28 +244,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 808,
-    "captured_at": "2026-11-23T22:01:46.440Z",
-    "status": 429,
-    "error": null,
-    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-governor-others-will-determine-state-s-fate-voters-will-elect-california-s-nine/article_5b1e3e51-3f31-4081-b348-2c1e7b551ad6.html",
-    "response_sha256": "9771362cda5dd16249b3ac1a706be4eb5b5e339b474bbe694ba319ad61f34de8",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-11-16T1955Z",
-    "index": 808,
-    "captured_at": "2026-11-16T20:09:29.525Z",
+    "captured_at": "2026-11-30T23:02:09.696Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-governor-others-will-determine-state-s-fate-voters-will-elect-california-s-nine/article_5b1e3e51-3f31-4081-b348-2c1e7b551ad6.html",
-    "response_sha256": "6c56a5242a6287fb0b7993189517f0549e07c2d84b94fd041fc5d1865c4e077b",
+    "response_sha256": "b75e8d954ef27cdda5efa6ee256daa3f69da31c75a63c8dbe655ab52f34dc8f9",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -244,6 +258,7 @@
      "witnessed-by-public-ci"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031104046id_/https://www.bakersfield.com/opinion/our-view/our-view-governor-others-will-determine-state-s-fate-voters-will-elect-california-s-nine/article_5b1e3e51-3f31-4081-b348-2c1e7b551ad6.html",
     "timestamp": "20261031104046",
@@ -271,13 +286,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 811,
-    "captured_at": "2026-11-23T21:50:52.791Z",
+    "captured_at": "2026-11-30T23:02:31.133Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-proposition-39-overreach-defeats-common-sense/article_18017f1e-e883-4136-9006-a4a1edf15ba6.html",
-    "response_sha256": "44d1348f9453eb5788076720af22441cd71259785495586ed9a2e3b644df2000",
+    "response_sha256": "45aa24b303210a9717789ca9cc457281cf1646a32632f85dbdf9dac96c3daa61",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -314,13 +329,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 812,
-    "captured_at": "2026-11-23T21:50:54.644Z",
+    "captured_at": "2026-11-30T23:02:33.066Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-proposition-4-public-campaign-funding-definition-of-insanity/article_8d0dd9d5-b177-4acf-82fe-96f7b398a6cd.html",
-    "response_sha256": "f83e270053d048e249690efb0b293ec8547200f9b510aff121490131b70af7cf",
+    "response_sha256": "52e8230f1e8cb556093b7d3f46a6be5fe37d046a7077c3e5eeed8a5715d8d39a",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -357,6 +372,22 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
+    "run": "2026-11-30T2259Z",
+    "index": 813,
+    "captured_at": "2026-11-30T23:13:12.786Z",
+    "status": 429,
+    "error": null,
+    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-proposition-44-initiative-harms-patients-clinics/article_4c8b8fc8-fbc1-42d9-94e3-2c001018d705.html",
+    "response_sha256": "2957c3c28571d4638e9be8ec151e0b1a3be62214b69dc79f422e314860e33194",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci",
+     "independently-archived"
+    ]
+   },
+   "last_ok": {
     "run": "2026-11-23T2148Z",
     "index": 813,
     "captured_at": "2026-11-23T21:50:56.493Z",
@@ -372,7 +403,6 @@
      "independently-archived"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031234508id_/https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-proposition-44-initiative-harms-patients-clinics/article_4c8b8fc8-fbc1-42d9-94e3-2c001018d705.html",
     "timestamp": "20261031234508",
@@ -400,6 +430,22 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
+    "run": "2026-11-30T2259Z",
+    "index": 814,
+    "captured_at": "2026-11-30T23:13:14.356Z",
+    "status": 429,
+    "error": null,
+    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-propositions-40-41-42-tax-propositions-hurt-state-californians/article_1c8492b8-5fb9-4897-9f1c-c9ba56460e0d.html",
+    "response_sha256": "81f2bc51972c44e1b25f6e0ceee411b028844efeecc9d0696b64219f4f720904",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci",
+     "independently-archived"
+    ]
+   },
+   "last_ok": {
     "run": "2026-11-23T2148Z",
     "index": 814,
     "captured_at": "2026-11-23T22:01:48.216Z",
@@ -415,7 +461,6 @@
      "independently-archived"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261102114504id_/https://www.bakersfield.com/opinion/our-view/our-view-vote-no-on-propositions-40-41-42-tax-propositions-hurt-state-californians/article_1c8492b8-5fb9-4897-9f1c-c9ba56460e0d.html",
     "timestamp": "20261102114504",
@@ -443,29 +488,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 815,
-    "captured_at": "2026-11-23T22:01:50.409Z",
-    "status": 429,
-    "error": null,
-    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-measure-z-invest-in-calm-a-community-treasure/article_1f58e778-9725-48f1-95b0-91887f56ad69.html",
-    "response_sha256": "8c6c5c5626b5465491b7f10c2c7e1c678701685fe65a1b9d412b219c65d739ca",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-11-09T0219Z",
-    "index": 815,
-    "captured_at": "2026-11-09T02:23:00.074Z",
+    "captured_at": "2026-11-30T23:03:11.331Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-measure-z-invest-in-calm-a-community-treasure/article_1f58e778-9725-48f1-95b0-91887f56ad69.html",
-    "response_sha256": "c9a18f15ef76a9aaff9534bcbe2b8e0fb191f3da68eff2b221ba925571968b57",
+    "response_sha256": "a363882745a9bc4ba115492c24298d07da56cb6e0b4b90ddf70023211618df43",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -474,6 +503,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261104221455id_/https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-measure-z-invest-in-calm-a-community-treasure/article_1f58e778-9725-48f1-95b0-91887f56ad69.html",
     "timestamp": "20261104221455",
@@ -500,13 +530,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 816,
-    "captured_at": "2026-11-23T22:01:53.566Z",
+    "captured_at": "2026-11-30T23:13:31.094Z",
     "status": 429,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-proposition-2-like-families-state-must-save-for-rainy-days/article_401338ad-e737-4dce-b801-53e972767b6f.html",
-    "response_sha256": "919672e434616ae3df1b37a0ee1b7009907361ec019fc2cdb64e8cd7822116fa",
+    "response_sha256": "52e5eb11d85281f700d965b37c752baaa3a2b99c23ff0654774d3d82c2ed8afa",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -557,13 +587,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 817,
-    "captured_at": "2026-11-23T22:02:12.011Z",
+    "captured_at": "2026-11-30T23:13:49.236Z",
     "status": 429,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-proposition-3-make-existing-tax-permanent-protect-schools/article_622f1429-97bd-44a3-bdbf-3446d6fdbe70.html",
-    "response_sha256": "9cf45e659888df80b2ea0049d4c3f7e1e7518fcf8fffcc5d933b8cd471af40b4",
+    "response_sha256": "992217702ad47dd353a2d2a93f3b0f737e25a8d3481d6ab466fa84bdf771e2cf",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -612,13 +642,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 818,
-    "captured_at": "2026-11-23T21:52:12.011Z",
+    "captured_at": "2026-11-30T23:03:49.235Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-proposition-43-close-ballot-box-taxing-loophole/article_5466ddb0-c059-46de-8f07-fa2563c2c492.html",
-    "response_sha256": "78b6b754ee8e5345c905de0bc4a543e182c7a93f73d7142b2cd633f71f484d22",
+    "response_sha256": "02683b9f8f97af8de5be39cee30855119681ce176efa6dacc42b0ed563173812",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -655,13 +685,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 819,
-    "captured_at": "2026-11-23T21:52:13.815Z",
+    "captured_at": "2026-11-30T23:03:50.846Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-proposition-45-ceqa-is-a-mess-doing-nothing-would-be/article_553677d5-e555-44f8-bd4f-640ab99f53ee.html",
-    "response_sha256": "8d999796bc6772c8140a43ac4850720b290569a3ac72c5fba0be1b20e28544c2",
+    "response_sha256": "04eb119f46014de262076f1128a4b63c2514887489141819f3237b813a52a7f0",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -697,13 +727,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 820,
-    "captured_at": "2026-11-23T22:02:34.037Z",
+    "captured_at": "2026-11-30T23:14:10.609Z",
     "status": 429,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-proposition-5-separate-recall-from-replacement/article_de657555-69db-42a1-8037-40859d884da7.html",
-    "response_sha256": "93e3e40844a43bc09467a6e2b338782969d36c6b380014915c8442b215d996d0",
+    "response_sha256": "ca7fb259b4c0530f0c9b71d44f1fdc02abc706fef6e1a2893ae29c66982eecae",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -755,29 +785,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 821,
-    "captured_at": "2026-11-23T22:02:52.455Z",
-    "status": 429,
-    "error": null,
-    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-props-1-and-37-no-on-38-bond-money-making/article_c376d3eb-adce-4345-87d1-2adb84f9b84a.html",
-    "response_sha256": "e90268fe37b3adf973d9f4720329906469006f901b12f374c7e9d1f69f054d4f",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-11-09T0219Z",
-    "index": 821,
-    "captured_at": "2026-11-09T02:23:44.455Z",
+    "captured_at": "2026-11-30T23:14:28.775Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-props-1-and-37-no-on-38-bond-money-making/article_c376d3eb-adce-4345-87d1-2adb84f9b84a.html",
-    "response_sha256": "6aeefc1c686919ca646c02f4820cea2891f6c3e0da09d8cb74227f927139760e",
+    "response_sha256": "27ea9f31289bb885d6b57714389547c173c0fea79a0fbcc0cd4485e4e5441574",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -786,6 +800,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031103548id_/https://www.bakersfield.com/opinion/our-view/our-view-vote-yes-on-props-1-and-37-no-on-38-bond-money-making/article_c376d3eb-adce-4345-87d1-2adb84f9b84a.html",
     "timestamp": "20261031103548",
@@ -813,13 +828,13 @@
     "org_host": "bakersfield.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 805,
-    "captured_at": "2026-11-23T21:50:25.046Z",
+    "captured_at": "2026-11-30T23:01:48.173Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.bakersfield.com/opinion/",
-    "response_sha256": "1f9caadd0e0f65957d079a4e73c34ac4f30cad406a4ae74678c446f473d58ca0",
+    "response_sha256": "10aa9952e88c18a84e12120665aa01225a441aa8dd14657cfa4558c879188632",
     "bytes": "withheld",
     "claims": [
      "captured",

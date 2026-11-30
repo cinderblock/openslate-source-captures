@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,29 +48,13 @@
     "org_host": "ieunited.org"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 212,
-    "captured_at": "2026-11-23T22:01:44.494Z",
-    "status": null,
-    "error": "timeout: no data",
-    "final_url": "https://ieunited.org/2026-endorsements/",
-    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-11-16T1955Z",
-    "index": 212,
-    "captured_at": "2026-11-16T19:56:17.335Z",
+    "captured_at": "2026-11-30T22:59:50.239Z",
     "status": 200,
     "error": null,
     "final_url": "https://ieunited.org/2026-endorsements/",
-    "response_sha256": "4badeb5fb5bb3e98c882e0d9efd46d8d5b0577f977238c3a5aa58ebf8a3243ee",
+    "response_sha256": "5c1738140b98a540bebb50a65b38508c0af402f132e6bfd33245476f2dadf7d5",
     "bytes": "public",
     "claims": [
      "captured",
@@ -78,6 +63,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031101819id_/https://ieunited.org/2026-endorsements/",
     "timestamp": "20261031101819",

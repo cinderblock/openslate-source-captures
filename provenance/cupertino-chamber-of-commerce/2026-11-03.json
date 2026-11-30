@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 47,
-    "captured_at": "2026-11-23T21:48:27.431Z",
+    "captured_at": "2026-11-30T22:59:25.298Z",
     "status": 200,
     "error": null,
     "final_url": "https://ca.omniballot.us/published/06085/1968/vg/733_md.json",
-    "response_sha256": "7b6f2c07e7272629de1140ff92cd5f25b9d2cd19cf0e6d627cf919e58a3ef231",
+    "response_sha256": "3faf726c4b9dbe9c99abb97176f63c154f877ba861f9db5478b0439d298ce02f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -66,7 +67,7 @@
     "url": "https://web.archive.org/web/20261030214001id_/https://ca.omniballot.us/published/06085/1968/vg/733_md.json",
     "timestamp": "20261030214001",
     "digest": "JBI5AGZ4AULV5U53OXYAGS3HKBL3LHLX",
-    "origin": "requested",
+    "origin": "existing",
     "statements": {
      "found": 0,
      "of": 1

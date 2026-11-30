@@ -1,0 +1,26 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Mon, 30 Nov 2026 23:03:49 GMT
+Transfer-Encoding: chunked
+Connection: close
+content-security-policy: object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+location: /tracker
+permissions-policy: camera=(), microphone=(), geolocation=(self)
+referrer-policy: strict-origin-when-cross-origin
+Server: cloudflare
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: IJoSAdnPRAyXZRPHBT7zVQ
+x-railway-edge: atl1
+x-hikari-trace: atl1.mwdw
+cf-cache-status: DYNAMIC
+Speculation-Rules: "/cdn-cgi/speculation"
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=66,cfOrigin;dur=17
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LO9k%2Bb1Gji4QvGTtCGLen3EH64GDJEy67qcJvkXSZn2Z%2FLtq6wxllfku2U6OgbjscqmrBk%2FeHjodYGYXUfohJRZlsdTgV%2F9hyVCpcyN6B0yO3q7F0YcefAl4uLZ%2BpXEWe8%2BF6w%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a62d7cd7cb0545aa-ATL
+alt-svc: h3=":443"; ma=86400
+
+0
+

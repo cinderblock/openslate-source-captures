@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,29 +48,13 @@
     "org_host": "plannedparenthoodaction.org"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 935,
-    "captured_at": "2026-11-23T22:01:48.953Z",
-    "status": 403,
-    "error": null,
-    "final_url": "https://www.plannedparenthoodaction.org/endorsements",
-    "response_sha256": "b2232e8fd584806af6f4c3d0c7513afaad74a5eed6ee8bb0ea43303c9768e324",
-    "bytes": "public",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-11-16T1955Z",
-    "index": 935,
-    "captured_at": "2026-11-16T19:58:48.710Z",
+    "captured_at": "2026-11-30T23:13:10.201Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.plannedparenthoodaction.org/endorsements",
-    "response_sha256": "ca9fb807ab2ad44b38f6a6ef112527f7f149fd9eff342bcb4afdd252f518adb3",
+    "response_sha256": "f221bd313f658d611ac698ba09b44a0b5683f550ccc1cd25295255965e463479",
     "bytes": "public",
     "claims": [
      "captured",
@@ -78,6 +63,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261029110639id_/https://www.plannedparenthoodaction.org/endorsements",
     "timestamp": "20261029110639",

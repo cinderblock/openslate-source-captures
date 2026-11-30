@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": "bluevoterguide.org"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 39,
-    "captured_at": "2026-11-23T21:48:19.036Z",
+    "captured_at": "2026-11-30T22:59:17.765Z",
     "status": 200,
     "error": null,
     "final_url": "https://bluevoterguide.org/endorser-org/Long_Beach_Young_Democrats_(LBYD)/CA/3268",
-    "response_sha256": "3d27885bd9d10e94393b0244daa333d4275d9d8af89a44bd95c35f86ea6f89a5",
+    "response_sha256": "97e11af3abec964974b5e534925cc87430dc300f96c4140dde279084932a68d9",
     "bytes": "public",
     "claims": [
      "captured",
@@ -76,8 +77,8 @@
    "derivation": {
     "kind": "anchored",
     "exact": 0,
-    "quoted_parts": 5,
-    "unanchored": 0,
+    "quoted_parts": 0,
+    "unanchored": 5,
     "no_statement": 0
    }
   },
@@ -90,13 +91,13 @@
     "org_host": "bluevoterguide.org"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 867,
-    "captured_at": "2026-11-23T21:50:51.514Z",
+    "captured_at": "2026-11-30T23:02:12.582Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.instagram.com/p/DXQUW-BlDP9/?img_index=2",
-    "response_sha256": "3ba8876d7490742ef1a61f6c68d0e97b40c741002fac3b60b7cbb6e3c2369bbb",
+    "response_sha256": "6281ddaa58b2030a5d63758293b82794aa525c41d9b82020cf05b4cc64a35db0",
     "bytes": "withheld",
     "claims": [
      "captured",

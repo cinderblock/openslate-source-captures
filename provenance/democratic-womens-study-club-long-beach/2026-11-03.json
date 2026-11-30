@@ -34,7 +34,8 @@
    "2026-11-09T0219Z",
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
-   "2026-11-23T2148Z"
+   "2026-11-23T2148Z",
+   "2026-11-30T2259Z"
   ]
  },
  "sources": [
@@ -47,13 +48,13 @@
     "org_host": "facebook.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 38,
-    "captured_at": "2026-11-23T21:48:17.114Z",
+    "captured_at": "2026-11-30T22:59:15.975Z",
     "status": 200,
     "error": null,
     "final_url": "https://bluevoterguide.org/endorser-org/Democratic_Womens_Study_Club_of_Long_Beach/CA/2916",
-    "response_sha256": "44232cd28e1ad4c0a043502d5cceb287119c53591ccd6ab86c8c52ce1c5ed17f",
+    "response_sha256": "d034a7f58dee0fffb3e7c76199a51c3a9bd155f9fb49534dceae3a36e4faebb0",
     "bytes": "public",
     "claims": [
      "captured",
@@ -76,8 +77,8 @@
    "derivation": {
     "kind": "anchored",
     "exact": 0,
-    "quoted_parts": 3,
-    "unanchored": 0,
+    "quoted_parts": 0,
+    "unanchored": 3,
     "no_statement": 0
    }
   },
@@ -90,13 +91,13 @@
     "org_host": "facebook.com"
    },
    "latest": {
-    "run": "2026-11-23T2148Z",
+    "run": "2026-11-30T2259Z",
     "index": 854,
-    "captured_at": "2026-11-23T21:50:47.485Z",
+    "captured_at": "2026-11-30T23:02:08.666Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.facebook.com/DWSCLB/posts/pfbid0re4zBhoi9gTzbJNkUnn9FuMbnTzwePGkh9CBQFfdgLUC87GpUKNmWDWHkWorD1XMl",
-    "response_sha256": "2cfcaed2d3593b965d0c0127b669f18a95dcb856e354984bcb8d7f04efcab8fb",
+    "response_sha256": "cf533e94dcdd08118d4d03f3eeae678a0ff1bb29b9a183e69db9194409696652",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -105,7 +106,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "1a94f3b78df511b99fe0b41e0f6858a53390b3c0c98e7590e6df5ccf3da9399a"
+     "dom_sha256": "c989c4bfdea10edb5a2ffcbfae5adf8e4ef576cefc707a69c57eef7ad6def697"
     }
    },
    "last_ok": null,
