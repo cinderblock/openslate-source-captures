@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "lachamber.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 313,
-    "captured_at": "2026-11-30T23:00:00.270Z",
+    "captured_at": "2026-12-07T23:28:20.788Z",
     "status": 200,
     "error": null,
     "final_url": "https://lachamber.com/2026-voter-guide",
-    "response_sha256": "78fe63e1f204d6b50f8661bce13b994e9e74cda9531fd87879b4f0d4bcad09fe",
+    "response_sha256": "c6e124d20f5f7110c91c375b1916503f617e9d460a423f6d385e33fe4a8af4fb",
     "bytes": "public",
     "claims": [
      "captured",
@@ -91,13 +92,13 @@
     "org_host": "lachamber.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 315,
-    "captured_at": "2026-11-30T23:00:05.565Z",
+    "captured_at": "2026-12-07T23:28:24.833Z",
     "status": 200,
     "error": null,
     "final_url": "https://lachamber.com/clientuploads/pdf/2026/26_Voter-Guide.pdf",
-    "response_sha256": "a505042afad64a0e316fbb67c269f7bcbc0421a4be8b1f600235fc3682d443e2",
+    "response_sha256": "4aad2c53e6c45bc36ea7aea21c2cbf8b8044694f1656687137b3167b9d6c99ef",
     "bytes": "public",
     "claims": [
      "captured",
@@ -107,10 +108,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030224639id_/https://lachamber.com/clientuploads/pdf/2026/26_Voter-Guide.pdf",
-    "timestamp": "20261030224639",
+    "url": "https://web.archive.org/web/20261202112919id_/https://lachamber.com/clientuploads/pdf/2026/26_Voter-Guide.pdf",
+    "timestamp": "20261202112919",
     "digest": "DOCVQBIBEJSH3SVFAJJVFXBQ5OEEG3I6",
-    "origin": "existing"
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",
@@ -129,13 +130,13 @@
     "org_host": "lachamber.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 314,
-    "captured_at": "2026-11-30T23:00:02.053Z",
+    "captured_at": "2026-12-07T23:28:22.865Z",
     "status": 200,
     "error": null,
     "final_url": "https://lachamber.com/blog/2026/10/08/the-business-voice/los-angeles-let-s-turn-out-in-numbers/",
-    "response_sha256": "b2f6d70ec065627a33e07376766e9d72b456ab611a96fd56ec2587aa956b060c",
+    "response_sha256": "8df6d65236040952885a5e08fe11ec624c54e52ad370d68a05f2ce9ad73544f6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -145,9 +146,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030224900id_/https://lachamber.com/blog/2026/10/08/the-business-voice/los-angeles-let-s-turn-out-in-numbers/",
-    "timestamp": "20261030224900",
-    "digest": "ZHQ7WK4RWZLX7AI2AYG7GO3K44NMRR7M"
+    "url": "https://web.archive.org/web/20261202112940id_/https://lachamber.com/blog/2026/10/08/the-business-voice/los-angeles-let-s-turn-out-in-numbers/",
+    "timestamp": "20261202112940",
+    "digest": "YLZ23VDYM4QPTD2LBVZ334WFJPQLLAEF",
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",

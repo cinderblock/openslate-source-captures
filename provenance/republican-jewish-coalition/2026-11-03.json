@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "rjchq.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1049,
-    "captured_at": "2026-11-30T23:02:36.049Z",
+    "captured_at": "2026-12-07T23:30:59.351Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.rjcpac.com/",
-    "response_sha256": "3d9d107c0d64c7a558fd1c90235e837caa2748f85901aa145ea7d31a5eea73ae",
+    "response_sha256": "33a8dc40c5d9f565b44f20d5066468cd43bc63bc38c4c8fbbac3f61b90effe16",
     "bytes": "public",
     "claims": [
      "captured",
@@ -64,10 +65,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031002806id_/https://www.rjcpac.com/",
-    "timestamp": "20261031002806",
-    "digest": "V2OMAHZGPDUC2GQNLY5ILCZBYG5RBUSH",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261107181522id_/https://www.rjcpac.com/",
+    "timestamp": "20261107181522",
+    "digest": "W7THM27IFP2ULIVO5ZUQXBCPXXQMG7HX"
    },
    "derivation": {
     "kind": "anchored",
@@ -86,13 +86,13 @@
     "org_host": "rjchq.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1050,
-    "captured_at": "2026-11-30T23:13:11.478Z",
+    "captured_at": "2026-12-07T23:41:33.982Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.rjcpac.com/candidate/david-valadao/",
-    "response_sha256": "9912402bce67d7bfce5d760cce9c68fbd13b1fee7b5215b9a98d3e99f69a5463",
+    "response_sha256": "7464fae8096e88d952a5c47e973fe7ba4f9460b1aecbe0b55d87dd5a80a461d6",
     "bytes": "public",
     "claims": [
      "captured",

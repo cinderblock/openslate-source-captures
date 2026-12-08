@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "kqed.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 872,
-    "captured_at": "2026-11-30T23:02:15.850Z",
+    "captured_at": "2026-12-07T23:30:38.295Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.kqed.org/propfest",
-    "response_sha256": "cedab7dc2f4c5418d187212a712831296ecebd693a318f884d3c54eba53f14ce",
+    "response_sha256": "60b9fc7b96d7812bde1575affebee8b93a58765556189c06fbcad273291f1ec1",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -86,13 +87,13 @@
     "org_host": "kqed.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 871,
-    "captured_at": "2026-11-30T23:02:13.742Z",
+    "captured_at": "2026-12-07T23:30:36.295Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.kqed.org/news/tag/election-2026",
-    "response_sha256": "ec08cf6ae4e75ea848f5269b278f2c0cf0d21ddebb15d210e495bce601bf314f",
+    "response_sha256": "634fc2cb4e6568435e345a882251f03af508c0138c77c1de086a6c3979c92a75",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -102,10 +103,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101070639id_/https://www.kqed.org/news/tag/election-2026",
-    "timestamp": "20261101070639",
-    "digest": "6YB4KWJFLPAHQENJFCPA5YLBLCIPMQ5I",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261111104915id_/https://www.kqed.org/news/tag/election-2026",
+    "timestamp": "20261111104915",
+    "digest": "3DGTVEPBSQ3L6J37X34TIGYD5GQYHKVC"
    },
    "derivation": {
     "kind": "anchored",

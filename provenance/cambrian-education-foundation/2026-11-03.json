@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 50,
-    "captured_at": "2026-11-30T22:59:30.482Z",
+    "captured_at": "2026-12-07T23:28:00.662Z",
     "status": 200,
     "error": null,
     "final_url": "https://ca.omniballot.us/published/06085/1968/vg/738_md.json",
-    "response_sha256": "ff748b606a346ca30ed561e34dc2bcb3bb112ab3cd5f85b3b6a2e19c890478c1",
+    "response_sha256": "84e5611dad1c7fea09696ea16b85e0a7efef4620e3cdde60740bbaa81572a5d3",
     "bytes": "public",
     "claims": [
      "captured",
@@ -64,10 +65,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030214212id_/https://ca.omniballot.us/published/06085/1968/vg/738_md.json",
-    "timestamp": "20261030214212",
+    "url": "https://web.archive.org/web/20261202112200id_/https://ca.omniballot.us/published/06085/1968/vg/738_md.json",
+    "timestamp": "20261202112200",
     "digest": "FDRMLM2QM5PXA3VNCX3ZJXSYH74DJ6MC",
-    "origin": "existing",
+    "origin": "requested",
     "statements": {
      "found": 0,
      "of": 1

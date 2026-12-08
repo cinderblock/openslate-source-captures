@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,9 +49,9 @@
     "org_host": "sacbee.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1052,
-    "captured_at": "2026-11-30T23:15:12.889Z",
+    "captured_at": "2026-12-07T23:43:36.715Z",
     "status": null,
     "error": "timeout: no data",
     "final_url": "https://www.sacbee.com/news/politics-government/election/",
@@ -63,7 +64,7 @@
     ],
     "rendered": {
      "status": null,
-     "dom_sha256": "872c15a5a619b3029d4f02a70251000ede0ab75a5dbc2099d523f931c659ef62"
+     "dom_sha256": "d80e7969ab5ae7ae8cae6792988aed5f9a061f7d8aa24b8595489aca9d2c99a9"
     }
    },
    "last_ok": null,
@@ -91,9 +92,9 @@
     "org_host": "sacbee.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1051,
-    "captured_at": "2026-11-30T23:13:54.876Z",
+    "captured_at": "2026-12-07T23:42:18.710Z",
     "status": null,
     "error": "timeout: no data",
     "final_url": "https://www.sacbee.com/news/politics-government/capitol-alert/",
@@ -106,15 +107,14 @@
     ],
     "rendered": {
      "status": null,
-     "dom_sha256": "f40e011cbb19c51f7725972e1c6c298241730326d89ae9168de76512ed7e2438"
+     "dom_sha256": "0476aa806fa2f401930188f2abd87855f8cc4c2c9914a5fdf74d24e94ab51c1f"
     }
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031002842id_/https://www.sacbee.com/news/politics-government/capitol-alert/",
-    "timestamp": "20261031002842",
-    "digest": "DSKWZKL2GRYZENWTPQE5YPHH5UPFHSLE",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261201014050id_/https://www.sacbee.com/news/politics-government/capitol-alert/",
+    "timestamp": "20261201014050",
+    "digest": "L64SPDRZLGBGXO5D4OGLGS46WF2LH57H"
    },
    "derivation": {
     "kind": "not-checkable",
@@ -134,9 +134,9 @@
     "org_host": "sacbee.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1067,
-    "captured_at": "2026-11-30T23:23:05.432Z",
+    "captured_at": "2026-12-07T23:51:29.260Z",
     "status": null,
     "error": "timeout: no data",
     "final_url": "https://www.sacbee.com/search/",
@@ -149,7 +149,7 @@
     ],
     "rendered": {
      "status": null,
-     "dom_sha256": "86397b7a37d3c099739437571c5a526eaae7404188bbb946425781011aa74942"
+     "dom_sha256": "9c5e21545335ee1b0811cd0c965358b739ebb4bdb54102b0b53a18e0fd5e2b02"
     }
    },
    "last_ok": null,

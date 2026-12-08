@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "latimes.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 878,
-    "captured_at": "2026-11-30T23:02:16.608Z",
+    "captured_at": "2026-12-07T23:30:40.274Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.latimes.com/california/story/2026-10-01/2026-california-general-election-voter-guide",
-    "response_sha256": "72be826031dea41ddf4e2e687fdd6159f0a17942df204ba16e19b00d7d2eecb4",
+    "response_sha256": "7f640c54fed680cc78a6c6bca5e49207fd127ee5becfa03726c898852c7837d9",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -86,13 +87,13 @@
     "org_host": "latimes.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 877,
-    "captured_at": "2026-11-30T23:02:15.005Z",
+    "captured_at": "2026-12-07T23:30:38.744Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.latimes.com/california",
-    "response_sha256": "cbf6d9db27787e9419e97ca601a87292484d77c224c95291a6471699d2bd3fbc",
+    "response_sha256": "33ba267b92f032dee7f447544c12b2eec6f2e597bb14cdcd997c1aad42ab2403",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -102,9 +103,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031151329id_/https://www.latimes.com/california",
-    "timestamp": "20261031151329",
-    "digest": "VU4NNIN6B4XDCNEQYJUBVZYTQKSWC5VS",
+    "url": "https://web.archive.org/web/20261201170046id_/https://www.latimes.com/california",
+    "timestamp": "20261201170046",
+    "digest": "26IPCPG4NXDNR577M5YL7FC44KCE6AMD",
     "origin": "existing"
    },
    "derivation": {
@@ -124,13 +125,13 @@
     "org_host": "latimes.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 880,
-    "captured_at": "2026-11-30T23:02:19.888Z",
+    "captured_at": "2026-12-07T23:30:44.585Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.latimes.com/sitemaps/sitemap-202610.xml",
-    "response_sha256": "40f36dfed89e875293b67a9b7f4c2344fdc65733a887155300cdc23cf7d16cfa",
+    "response_sha256": "2dec0d5d0efe6b90a2fb4e1fb7264e47da349ae431eada1ca800230249e7ea59",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -140,10 +141,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031001339id_/https://www.latimes.com/sitemaps/sitemap-202610.xml",
-    "timestamp": "20261031001339",
-    "digest": "EZLMDMX2XTAAA7OY5L7MDIF6XBJUODRK",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261103032608id_/https://www.latimes.com/sitemaps/sitemap-202610.xml",
+    "timestamp": "20261103032608",
+    "digest": "BWZJVZSTUUQ3XXLPJKCHN6WX4WBNYVAM"
    },
    "derivation": {
     "kind": "anchored",

@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "smdailyjournal.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1142,
-    "captured_at": "2026-11-30T23:13:38.455Z",
+    "captured_at": "2026-12-07T23:42:07.329Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.smdailyjournal.com/opinion/editorials/daily-journal-endorsements-for-the-san-mateo-county-november-election/article_9e726e39-e27e-4b9b-ba42-5addaf7dab5b.html",
-    "response_sha256": "320b908f58f9b791c1a5af48aaecce66ebf5aa287f55ce92d0fc77554688f030",
+    "response_sha256": "041d7f3e35dfcf1f34e3543f4cf8294d5f3f22fcae45db0a2da8f79f865e5fa9",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -91,13 +92,13 @@
     "org_host": "smdailyjournal.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1143,
-    "captured_at": "2026-11-30T23:13:56.605Z",
+    "captured_at": "2026-12-07T23:42:25.790Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.smdailyjournal.com/opinion/editorials/editorial-booker-brownstone-and-ruddock-for-half-moon-bay-city-council/article_79bbc030-75ba-4470-9893-2489506d8b3e.html",
-    "response_sha256": "39a469ad5685d7ea2f74df97a02dc70b03e6580c59ddcb13c4f6de6bc1b099ad",
+    "response_sha256": "d4fb58a3b6aed7d44c738c36c0ef0621a2da4d747a0ee96901642f35a6035bc9",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -134,22 +135,32 @@
     "org_host": "smdailyjournal.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1144,
-    "captured_at": "2026-11-30T23:14:14.744Z",
+    "captured_at": "2026-12-07T23:42:44.236Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-y/article_8a857ee4-5e2f-4bf7-920a-f92d09e47fcb.html",
-    "response_sha256": "9cd9d944314e702d18f46eaa7729d0133b6de9ac5ba702f6da22df5ef7e1d307",
+    "response_sha256": "ced70f7e40ac6da11dc3b69ca7b28bc67787335f484a803f76e35621f6812398",
     "bytes": "withheld",
     "claims": [
      "captured",
      "time-stamped",
-     "witnessed-by-public-ci"
+     "witnessed-by-public-ci",
+     "independently-archived"
     ]
    },
    "last_ok": null,
-   "archived": null,
+   "archived": {
+    "url": "https://web.archive.org/web/20261125121906id_/https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measure-y/article_8a857ee4-5e2f-4bf7-920a-f92d09e47fcb.html",
+    "timestamp": "20261125121906",
+    "digest": "O6ZVW7PY2M7LCLLS6IPIBAI7A7PNR7UK",
+    "origin": "existing",
+    "statements": {
+     "found": 1,
+     "of": 1
+    }
+   },
    "derivation": {
     "kind": "not-checkable",
     "exact": 0,
@@ -168,13 +179,13 @@
     "org_host": "smdailyjournal.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 1145,
-    "captured_at": "2026-11-30T23:14:32.887Z",
+    "captured_at": "2026-12-07T23:43:02.691Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measures-j-and-u-no-on-measures-l-and-aa/article_3df72153-8634-48dc-9781-ceecbd5c72e8.html",
-    "response_sha256": "d0498eff598fecb9da09bf3e1a821f0b5785adab0b104d20148028e1fa6a1db2",
+    "response_sha256": "be18e54fa5ae370508476fa464eb8209da256e5742630419c39b202d74dc1d50",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -183,7 +194,16 @@
     ]
    },
    "last_ok": null,
-   "archived": null,
+   "archived": {
+    "url": "https://web.archive.org/web/20261118030326id_/https://www.smdailyjournal.com/opinion/editorials/editorial-yes-on-measures-j-and-u-no-on-measures-l-and-aa/article_3df72153-8634-48dc-9781-ceecbd5c72e8.html",
+    "timestamp": "20261118030326",
+    "digest": "EDUVREVLH6UHALMUL5UOP2IIRKTXLXUA",
+    "origin": "existing",
+    "statements": {
+     "found": 0,
+     "of": 1
+    }
+   },
    "derivation": {
     "kind": "not-checkable",
     "exact": 0,

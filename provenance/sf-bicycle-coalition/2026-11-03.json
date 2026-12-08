@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "sfbike.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 544,
-    "captured_at": "2026-11-30T23:13:12.234Z",
+    "captured_at": "2026-12-07T23:41:34.051Z",
     "status": 403,
     "error": null,
     "final_url": "https://sfbike.org/our-work/bike-the-vote/",
-    "response_sha256": "7eb62cac64eb6f190d4c56d0507267d6d3d98fc5ce3f4008a14da3c290f20117",
+    "response_sha256": "1758b3a8fddcd7c729c65b323aeaa284d8c70fa174e7afe938181051a9b21c69",
     "bytes": "public",
     "claims": [
      "captured",
@@ -106,13 +107,13 @@
     "org_host": "sfbike.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 542,
-    "captured_at": "2026-11-30T23:13:08.835Z",
+    "captured_at": "2026-12-07T23:41:30.884Z",
     "status": 403,
     "error": null,
     "final_url": "https://sfbike.org/news/vote-no-on-prop-g-save-sunset-dunes-park/",
-    "response_sha256": "363b941624f778caaf8268cb4463056c16e7cf150b700c25e6d1fc5cfcef68a3",
+    "response_sha256": "9af758df9f86489a5b6caa8f625ed7168dcbcf077b67354d49f3bad8bbc886ab",
     "bytes": "public",
     "claims": [
      "captured",
@@ -134,7 +135,12 @@
      "time-stamped"
     ]
    },
-   "archived": null,
+   "archived": {
+    "url": "https://web.archive.org/web/20261116100723id_/https://sfbike.org/news/vote-no-on-prop-g-save-sunset-dunes-park/",
+    "timestamp": "20261116100723",
+    "digest": "2LXMVBJXQTODWJMSTWLH6YG4YTGIZEQE",
+    "origin": "existing"
+   },
    "derivation": {
     "kind": "anchored",
     "exact": 0,
@@ -152,13 +158,13 @@
     "org_host": "sfbike.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 543,
-    "captured_at": "2026-11-30T23:13:10.383Z",
+    "captured_at": "2026-12-07T23:41:32.431Z",
     "status": 403,
     "error": null,
     "final_url": "https://sfbike.org/news/vote-yes-for-transit-funding-measures-h-and-rtm/",
-    "response_sha256": "05225e0996e3086e6cb2d73ac8f9ed1b5a87c4f33d236b1ff7544a1c1ecb2836",
+    "response_sha256": "29f2afe2d310cbbd0951a736be4372f9db26d58e3dc40c85e1bf1746f55649e8",
     "bytes": "public",
     "claims": [
      "captured",
@@ -203,13 +209,13 @@
     "org_host": "sfbike.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 541,
-    "captured_at": "2026-11-30T23:13:07.008Z",
+    "captured_at": "2026-12-07T23:41:29.262Z",
     "status": 403,
     "error": null,
     "final_url": "https://sfbike.org/news/endorsing-scott-wiener-for-congress/",
-    "response_sha256": "0050cc1815a167fc3e9ee23d05d213893c44559b9554e4d93bf66e64593e807c",
+    "response_sha256": "b860f2fc4fad0044e515f7626ea6bf489a6f8bfda128373a4c55ffd3a7f51850",
     "bytes": "public",
     "claims": [
      "captured",

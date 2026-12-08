@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "mbclc.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 405,
-    "captured_at": "2026-11-30T23:00:28.866Z",
+    "captured_at": "2026-12-07T23:28:45.090Z",
     "status": 200,
     "error": null,
     "final_url": "https://mbclc.org/endorsements",
-    "response_sha256": "d14c80e6d38bcc2bf056dae513901fa27138a796bfeb75ecf9c3a53cf259439c",
+    "response_sha256": "63d3758fc5879e4c4f45e4772fedeb2d96ae771fe8a6d2c286ab99ce181eff2f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -91,13 +92,13 @@
     "org_host": "mbclc.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 148,
-    "captured_at": "2026-11-30T22:59:45.310Z",
+    "captured_at": "2026-12-07T23:28:02.604Z",
     "status": 200,
     "error": null,
     "final_url": "https://docs.google.com/document/d/1_Ggt23axqEaz7c7iJTzyaSJxOjowXAGv/edit?usp=sharing&ouid=101363172576889265232&rtpof=true&sd=true",
-    "response_sha256": "5311e960892de3ddfa4c6dd6403535e780b19b49933db90bf123e467576539f1",
+    "response_sha256": "4f4a9fb55d4d94009939f72d3a9920843ab9e054968c62d582c886d865066de3",
     "bytes": "public",
     "claims": [
      "captured",
@@ -106,7 +107,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "ce9e5cd26beede21f89371dd025734399d467694e439eca2d17e44634e55c093"
+     "dom_sha256": "ee7b9f049d49ad04613c619548f81d257673400680f4729c152110806f9a5258"
     }
    },
    "last_ok": null,

@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "workingfamilies.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 790,
-    "captured_at": "2026-11-30T23:13:08.775Z",
+    "captured_at": "2026-12-07T23:41:31.188Z",
     "status": 403,
     "error": null,
     "final_url": "https://workingfamilies.org/states/california/",
-    "response_sha256": "b565bf914e16ab57a5f6f8d5979f031ab4750777c67c35dce8c08d5a73f3834e",
+    "response_sha256": "4b3a679841ea1a9e203ad1965fa4c577df1ea7e5989c1a74d71694c0b6073e63",
     "bytes": "public",
     "claims": [
      "captured",
@@ -80,10 +81,9 @@
     ]
    },
    "archived": {
-    "url": "https://web.archive.org/web/20261030235150id_/https://workingfamilies.org/state/california/",
-    "timestamp": "20261030235150",
-    "digest": "XOTNQRNGXHFMVXSF65YMWTZN5GLY5ZMG",
-    "origin": "requested",
+    "url": "https://web.archive.org/web/20261120192058id_/https://workingfamilies.org/state/california/",
+    "timestamp": "20261120192058",
+    "digest": "CH6OLN2THRX7GCJRSE53YHVT6YUTUFNS",
     "statements": {
      "found": 13,
      "of": 13
@@ -106,13 +106,13 @@
     "org_host": "workingfamilies.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 791,
-    "captured_at": "2026-11-30T23:13:10.435Z",
+    "captured_at": "2026-12-07T23:41:32.761Z",
     "status": 403,
     "error": null,
     "final_url": "https://workingfamilies.org/wp-admin/admin-ajax.php",
-    "response_sha256": "db2bbf18a922cf551d8856c45c4206cbcb739ed507035d9441c4048bdd1ee8cd",
+    "response_sha256": "afea1c3aefb3d03283edce4937b82fa5dac7f13d0743181f85b16cfd6885ed1a",
     "bytes": "public",
     "claims": [
      "captured",

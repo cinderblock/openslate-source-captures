@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 938,
-    "captured_at": "2026-11-30T23:02:26.437Z",
+    "captured_at": "2026-12-07T23:30:49.805Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/2026/10/12/endorsements-press-democrat-recommendations-for-nov-3-election/",
-    "response_sha256": "b4aab3d178cc94c2fc3c9bb92698a545fc96290d00456850a2e85152692cb7ab",
+    "response_sha256": "e99d5b7a8447f07acf508c3ccf073bdfba528cd8daf1f26ce39fad6dec7445d7",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -65,10 +66,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101064959id_/https://www.pressdemocrat.com/2026/10/12/endorsements-press-democrat-recommendations-for-nov-3-election/",
-    "timestamp": "20261101064959",
-    "digest": "3JAB57ENXAUDDMUFTXUWB74UF2RN3JIX",
-    "origin": "requested",
+    "url": "https://web.archive.org/web/20261104163755id_/https://www.pressdemocrat.com/2026/10/12/endorsements-press-democrat-recommendations-for-nov-3-election/",
+    "timestamp": "20261104163755",
+    "digest": "P3B3OKAV4332PP7EXEYZMFQ4EKJH6IML",
     "statements": {
      "found": 37,
      "of": 37
@@ -76,9 +76,9 @@
    },
    "derivation": {
     "kind": "anchored",
-    "exact": 37,
+    "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 0,
+    "unanchored": 37,
     "no_statement": 0
    }
   },
@@ -91,13 +91,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 937,
-    "captured_at": "2026-11-30T23:02:24.314Z",
+    "captured_at": "2026-12-07T23:30:47.830Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/2026/09/22/endorsement-herrod-lopez-are-best-choices-for-healdsburgs-future/",
-    "response_sha256": "8ba60790cbfc11ef973014c73a252975406b25c2d836c87f4aaa4f9947879ffc",
+    "response_sha256": "c9c92ca6538454f35d1cfcc2c68b55ef24a85c64c0b378aee971ba03ad943aee",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -120,8 +120,8 @@
    "derivation": {
     "kind": "anchored",
     "exact": 0,
-    "quoted_parts": 1,
-    "unanchored": 0,
+    "quoted_parts": 0,
+    "unanchored": 1,
     "no_statement": 0
    }
   },
@@ -134,13 +134,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 939,
-    "captured_at": "2026-11-30T23:02:28.381Z",
+    "captured_at": "2026-12-07T23:30:51.779Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/2026/10/13/endorsement-fortino-dickson-potter-for-windsor-town-council/",
-    "response_sha256": "ef4ebe999caee9808725b73b2bd957c75243d6a1aaebc0d1d36f10cf69ea5d30",
+    "response_sha256": "6dfe096f46940f63463146aa5c36440e20bb2b0c37524019fb5e4d2c46e777c5",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -162,9 +162,9 @@
    },
    "derivation": {
     "kind": "anchored",
-    "exact": 2,
+    "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 0,
+    "unanchored": 2,
     "no_statement": 0
    }
   },
@@ -177,13 +177,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 940,
-    "captured_at": "2026-11-30T23:02:30.409Z",
+    "captured_at": "2026-12-07T23:30:53.874Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/2026/10/13/endorsement-yes-on-measure-j-windsors-students-deserve-safe-classrooms/",
-    "response_sha256": "09056adcb1ee58a8e2e94b7e811b341e2bf9e9654de0b6aa7185a6b3f36aedab",
+    "response_sha256": "5cf941e21920a07b2362f91cfafe822a90ff0b1c33e27f1d5a8034f325b5ab97",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -205,9 +205,9 @@
    },
    "derivation": {
     "kind": "anchored",
-    "exact": 1,
+    "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 0,
+    "unanchored": 1,
     "no_statement": 0
    }
   },
@@ -220,13 +220,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 941,
-    "captured_at": "2026-11-30T23:02:32.336Z",
+    "captured_at": "2026-12-07T23:30:55.980Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/2026/10/14/endorsement-props-1-and-38-would-only-bring-more-debt-for-california/",
-    "response_sha256": "0ef06eb46d729d7aa540398f2cc5c6106d11c36b0d2aecade92eebd514293701",
+    "response_sha256": "aa5bdcd8b0f14024a37c4e762fbb2f01b51ee0a6ee4fe43bd7b16efd2b4d99ea",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -248,9 +248,9 @@
    },
    "derivation": {
     "kind": "anchored",
-    "exact": 2,
+    "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 0,
+    "unanchored": 2,
     "no_statement": 0
    }
   },
@@ -263,13 +263,13 @@
     "org_host": "pressdemocrat.com"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 942,
-    "captured_at": "2026-11-30T23:02:34.256Z",
+    "captured_at": "2026-12-07T23:30:58.001Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.pressdemocrat.com/opinion/editorials/",
-    "response_sha256": "03ed615bd64ced293670ff68f27a10ba0828100605dc7f460c949733620494d1",
+    "response_sha256": "e6da05cd2ec355b35e9e9cd1ca90e5587a7d7e5f3d3fcb31c6ff84fdf9049385",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -279,10 +279,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101064926id_/https://www.pressdemocrat.com/opinion/editorials/",
-    "timestamp": "20261101064926",
-    "digest": "EXAYKVJNW7IWWXCY3VDPGSMNF4O66WDD",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261201073907id_/https://www.pressdemocrat.com/opinion/editorials/",
+    "timestamp": "20261201073907",
+    "digest": "RP6SGKCMSRAD7UE4ZD5OUHMQU3CMOX6H"
    },
    "derivation": {
     "kind": "anchored",

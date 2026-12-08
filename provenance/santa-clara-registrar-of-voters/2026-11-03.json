@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "vote.santaclaracounty.gov"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 198,
-    "captured_at": "2026-11-30T23:13:07.687Z",
+    "captured_at": "2026-12-07T23:41:30.843Z",
     "status": 403,
     "error": null,
     "final_url": "https://files.santaclaracounty.gov/exjcpb1296/2026-09/qualified-list-of-local-candidates-9-28-26.pdf?VersionId=CM6jbwAVTLFIjLakj6hJku2l9KPAIxli",
-    "response_sha256": "c86fa6513b55e76c3a2666be9f336a39bdb503f368c96ec3dd934c490d1a1785",
+    "response_sha256": "4df05e76638ee8e3ee478d6164b70e387b18669eaa33e4bb91fa844967bcc57d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -94,13 +95,13 @@
     "org_host": "vote.santaclaracounty.gov"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 52,
-    "captured_at": "2026-11-30T22:59:33.862Z",
+    "captured_at": "2026-12-07T23:28:04.477Z",
     "status": 200,
     "error": null,
     "final_url": "https://ca.omniballot.us/published/06085/1968/vg/lookups.json",
-    "response_sha256": "f6cf9590f65b733820ce1c16ba4ea5c708a2c6d1bef5050ace25188fca96b85d",
+    "response_sha256": "70235e8394cf268fd903094330cecddb2b1218f845244f5ab8fe1218a0b6d8e2",
     "bytes": "public",
     "claims": [
      "captured",
@@ -110,10 +111,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030214304id_/https://ca.omniballot.us/published/06085/1968/vg/lookups.json",
-    "timestamp": "20261030214304",
+    "url": "https://web.archive.org/web/20261202112232id_/https://ca.omniballot.us/published/06085/1968/vg/lookups.json",
+    "timestamp": "20261202112232",
     "digest": "6BSY2MYXEVJPBEDM7JNZZWRGIR73QEO7",
-    "origin": "existing"
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",

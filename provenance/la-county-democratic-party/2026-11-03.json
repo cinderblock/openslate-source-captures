@@ -35,7 +35,8 @@
    "2026-11-09T2016Z",
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
-   "2026-11-30T2259Z"
+   "2026-11-30T2259Z",
+   "2026-12-07T2327Z"
   ]
  },
  "sources": [
@@ -48,13 +49,13 @@
     "org_host": "lacdp.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 874,
-    "captured_at": "2026-11-30T23:13:11.761Z",
+    "captured_at": "2026-12-07T23:41:34.096Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.lacdp.org/candidates",
-    "response_sha256": "273cf201d82f0e1a7cd51fe061e4bb9c068e85b458a783525b1b576108bf91ca",
+    "response_sha256": "5bc4797a62d80d7640bc934461f66fb48b628be083b80e729b7c4843b33a805c",
     "bytes": "public",
     "claims": [
      "captured",
@@ -106,13 +107,13 @@
     "org_host": "lacdp.org"
    },
    "latest": {
-    "run": "2026-11-30T2259Z",
+    "run": "2026-12-07T2327Z",
     "index": 873,
-    "captured_at": "2026-11-30T23:13:09.998Z",
+    "captured_at": "2026-12-07T23:41:32.541Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.lacdp.org/ballotmeasures",
-    "response_sha256": "2fd20cf1bdd030ef21e746ef358eb7dca5d3368b15719905296f021fcf22029f",
+    "response_sha256": "882c0992c3c4d7a4a5b935c0cdff2ca081ab0291fb60588621655b110d634be6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -138,10 +139,9 @@
     ]
    },
    "archived": {
-    "url": "https://web.archive.org/web/20261101065315id_/https://www.lacdp.org/ballotmeasures",
-    "timestamp": "20261101065315",
-    "digest": "R4NXMBX2MDCA2GQD767NFZAAZEC5KPRS",
-    "origin": "requested",
+    "url": "https://web.archive.org/web/20261103180956id_/https://www.lacdp.org/ballotmeasures",
+    "timestamp": "20261103180956",
+    "digest": "Y65XNNBH46HGADOAQ5HOBENSSXGWSUUT",
     "statements": {
      "found": 77,
      "of": 77
