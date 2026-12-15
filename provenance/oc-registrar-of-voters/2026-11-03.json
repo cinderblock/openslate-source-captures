@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": "ocvote.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 458,
-    "captured_at": "2026-12-07T23:28:56.774Z",
+    "captured_at": "2026-12-15T07:12:00.354Z",
     "status": 200,
     "error": null,
     "final_url": "https://ocvote.gov/elections/contests-qualified-for-the-ballot-for-the-2026-general-election",
-    "response_sha256": "8d1872beefaca03cebfac358d4df5f49c4a3959986dc6fc4244c64a210ec9b6f",
+    "response_sha256": "65e306329fc737fec96824dbb57d6e3a12f2b2e56b1ceab7f1d9db5625fa3674",
     "bytes": "public",
     "claims": [
      "captured",
@@ -87,13 +88,13 @@
     "org_host": "ocvote.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 456,
-    "captured_at": "2026-12-07T23:28:53.165Z",
+    "captured_at": "2026-12-15T07:11:56.874Z",
     "status": 200,
     "error": null,
     "final_url": "https://ocvote.gov/candidates/candidate-filing-log-with-statements",
-    "response_sha256": "aad57960aa3fd8f86a717cbe0afbcffc341027aea6f396730e941e4d6b023509",
+    "response_sha256": "a6b024fc1f95cb3da6af70054d8f651d6819561e4ebba280b78bac1b4ac88296",
     "bytes": "public",
     "claims": [
      "captured",
@@ -102,7 +103,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "6e53c4e435d5c8240f895904bae408e8ccd5133705f415dda119db434f513918"
+     "dom_sha256": "c54f095e3ba8b330df07ff60c36a067c80cbf7e9b72091abc2851e3a5fee7708"
     }
    },
    "last_ok": null,
@@ -129,13 +130,13 @@
     "org_host": "ocvote.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 457,
-    "captured_at": "2026-12-07T23:28:55.140Z",
+    "captured_at": "2026-12-15T07:11:58.742Z",
     "status": 200,
     "error": null,
     "final_url": "https://ocvote.gov/elections/assigned-measure-letters-november-3-2026",
-    "response_sha256": "459e58e4a7ee272273d1d4ee7e96824655add34f0f731e339e49977d2b9c7ab6",
+    "response_sha256": "a6e4b6281345c9b2a015fd63fa5976872919e0507305bb40e71eb42f4054cb82",
     "bytes": "public",
     "claims": [
      "captured",

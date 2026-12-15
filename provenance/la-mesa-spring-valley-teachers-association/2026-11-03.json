@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1103,
-    "captured_at": "2026-12-07T23:43:40.797Z",
+    "captured_at": "2026-12-15T07:26:32.199Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-575.pdf",
-    "response_sha256": "026954293c39a2d0e995ad9557349f5f89dce8d664c354eca7930313810f9d5b",
+    "response_sha256": "6fc69c94b18dc922fcced554c5c7cbc2fad7a64250fa977c802a2af462a6bc3d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -89,11 +90,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   }
  ]

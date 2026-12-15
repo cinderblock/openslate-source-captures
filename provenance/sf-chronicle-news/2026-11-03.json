@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": "sfchronicle.com"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1120,
-    "captured_at": "2026-12-07T23:31:39.468Z",
+    "captured_at": "2026-12-15T07:14:29.933Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.sfchronicle.com/projects/2026/california-sf-bay-area-voter-guide/",
-    "response_sha256": "9568130b37c61891e8c25187b25174d834ba7038915c57c3871286643a810794",
+    "response_sha256": "b2be23b329d135eac66fecdef4aa988c5df6e1e370527589f6b9febebfa6525b",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -64,7 +65,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "2f9fe7948b2cbedf87c367193d340a365d14f9708c53408d48db0b5688319d8e"
+     "dom_sha256": "f18a0eebeadadd72a6d409550eefbc8aecb9b4739c6ebd2c804e76d0ba175d64"
     }
    },
    "last_ok": null,

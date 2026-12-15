@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1097,
-    "captured_at": "2026-12-07T23:42:45.634Z",
+    "captured_at": "2026-12-15T07:25:36.702Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-312.pdf",
-    "response_sha256": "15438b3051ce63e28043cf29d8441f6712fe898b30a26a55dc32c12d6a3b3adc",
+    "response_sha256": "08a30313499ddf1dca55c2d5f0d84429b469c2addfe40da401cbc133e3e04c5e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -89,11 +90,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   }
  ]

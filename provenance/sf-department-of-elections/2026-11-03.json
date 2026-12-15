@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": "sf.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1111,
-    "captured_at": "2026-12-07T23:42:27.115Z",
+    "captured_at": "2026-12-15T07:25:19.594Z",
     "status": 202,
     "error": null,
     "final_url": "https://www.sf.gov/reports--candidates-nov-3-2026-general-election",
-    "response_sha256": "7d5523ebac58fd390ad8817597c7a573eec9042d912c84bdca102c053f972f20",
+    "response_sha256": "fdad64da8d8f8e5ee6ed14b3c898dd78491d382d9440462e6118da867820486e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -64,7 +65,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "68c705e79d3c3556e77fdf6d3bf1ec596909cdb8ab842353492fbbc62930b456"
+     "dom_sha256": "ccd90456979deb32b152012a830b61a07dfc3494e6f32376c23e2714777547e7"
     }
    },
    "last_ok": {
@@ -109,13 +110,13 @@
     "org_host": "sf.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1109,
-    "captured_at": "2026-12-07T23:41:51.031Z",
+    "captured_at": "2026-12-15T07:24:43.183Z",
     "status": 202,
     "error": null,
     "final_url": "https://www.sf.gov/qualified-ballot-measures",
-    "response_sha256": "71cd1210860a10318c99414c415910678b5a7b1e0b37c0939a2685ebd9c97684",
+    "response_sha256": "82065f807f72b74a4481ddbf97ecf2a66db5f019ca706307cb9f05e01734d223",
     "bytes": "public",
     "claims": [
      "captured",
@@ -124,7 +125,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "7f5247412d1a63221d5f21904e0ebbebb0e627d1388d82bffbb0a79be534ab46"
+     "dom_sha256": "089878fbb5babfeddcd1de314ce6c3fbda3bee9be08c71b67a9d9bc1bdfd0f21"
     }
    },
    "last_ok": {
@@ -169,13 +170,13 @@
     "org_host": "sf.gov"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1110,
-    "captured_at": "2026-12-07T23:42:09.071Z",
+    "captured_at": "2026-12-15T07:25:01.346Z",
     "status": 202,
     "error": null,
     "final_url": "https://www.sf.gov/ranked-choice-voting",
-    "response_sha256": "1759add7a9bafa9c26f0ae44fded05374a6a85bf598df331c6120ba60eda6a63",
+    "response_sha256": "624f3bb02452b957b23d4324c5ec379bb7959caaa50c7e8cdafae44c4fc5911d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -184,7 +185,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "4858edb03ddb64de0e118eb92a77855fabcbe1fc36d557a25fb7529de38bef3b"
+     "dom_sha256": "ce9422f85e6b66a6170727c37195f93577329aa55639ce1c25bbb2e71dfea54a"
     }
    },
    "last_ok": {

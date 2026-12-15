@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 857,
-    "captured_at": "2026-12-07T23:30:32.825Z",
+    "captured_at": "2026-12-15T07:13:35.376Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/candidates/",
-    "response_sha256": "4e3e088edeffc921701118083132a8499f1e30d46ceeabeaab7bae8fd002473f",
+    "response_sha256": "01de7beb33caacb01883f2df2ad57472b7581c4dbef1931a9baa9a5b96d49b47",
     "bytes": "public",
     "claims": [
      "captured",
@@ -87,13 +88,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 858,
-    "captured_at": "2026-12-07T23:30:34.758Z",
+    "captured_at": "2026-12-15T07:13:37.493Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/faq/",
-    "response_sha256": "9fae63d502f5c75f331f674cbfed49bec8718bc1f4921cd1e736d51f6f2cabc3",
+    "response_sha256": "3311394807151b362b211d1a3c09d3b618e40e6fdcc3e30c42419e3a2d535ae4",
     "bytes": "public",
     "claims": [
      "captured",
@@ -124,13 +125,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 205,
-    "captured_at": "2026-12-07T23:28:11.469Z",
+    "captured_at": "2026-12-15T07:11:17.359Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=federal&offset=0&limit=100",
-    "response_sha256": "b435d10a33e83c0da07850ebca70d9d643e4281f3746414d770b638df1b7574a",
+    "response_sha256": "cb9c0964e9013fed496edfdaae3060cf5aa159791b3debb6e89bd92c055ed221",
     "bytes": "public",
     "claims": [
      "captured",
@@ -140,9 +141,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030232228id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=federal&offset=0&limit=100",
-    "timestamp": "20261030232228",
-    "digest": "3LP2MFVTMJGU43YEOH2YXG3TYRAKOXKX",
+    "url": "https://web.archive.org/web/20261209000221id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=federal&offset=0&limit=100",
+    "timestamp": "20261209000221",
+    "digest": "5RA33USKV7K56V4KWZ4L2FMSADDAPEC3",
+    "origin": "requested",
     "statements": {
      "found": 0,
      "of": 9
@@ -165,13 +167,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 207,
-    "captured_at": "2026-12-07T23:28:15.211Z",
+    "captured_at": "2026-12-15T07:11:21.196Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=state&offset=0&limit=100",
-    "response_sha256": "099ac701c557b565bfe4ad9eacc1ccc483770d64116293d4d81817e0331bcdec",
+    "response_sha256": "1cb35e5a3c5dff8d1161ee15375d6624bef3474e1e3d9d453543cffb6823f438",
     "bytes": "public",
     "claims": [
      "captured",
@@ -206,13 +208,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 206,
-    "captured_at": "2026-12-07T23:28:13.337Z",
+    "captured_at": "2026-12-15T07:11:19.361Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=local&offset=0&limit=100",
-    "response_sha256": "7a1912f87d86cbad2f33a49cae5c02134139d125c827825ce7fc7bb5d642d990",
+    "response_sha256": "e7d4b54da84bf23e878fc6b53f0790f5883ed568aaf38ff15b08d4afdd2dd82e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -222,9 +224,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030232259id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=local&offset=0&limit=100",
-    "timestamp": "20261030232259",
-    "digest": "UMIOXFP2BWKRI6PIKWHMZ3A7LEJ2FLGE",
+    "url": "https://web.archive.org/web/20261209000337id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=local&offset=0&limit=100",
+    "timestamp": "20261209000337",
+    "digest": "5RA33USKV7K56V4KWZ4L2FMSADDAPEC3",
+    "origin": "requested",
     "statements": {
      "found": 0,
      "of": 17

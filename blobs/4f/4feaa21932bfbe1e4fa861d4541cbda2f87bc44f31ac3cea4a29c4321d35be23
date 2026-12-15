@@ -1,0 +1,26 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Tue, 15 Dec 2026 07:15:11 GMT
+Transfer-Encoding: chunked
+Connection: close
+content-security-policy: object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+location: /tracker/candidates
+permissions-policy: camera=(), microphone=(), geolocation=(self)
+referrer-policy: strict-origin-when-cross-origin
+Server: cloudflare
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-railway-request-id: JjT8jJFMRP6yNgQdAax-fw
+x-railway-edge: sjc1
+x-hikari-trace: sjc1.hqr0
+cf-cache-status: DYNAMIC
+Speculation-Rules: "/cdn-cgi/speculation"
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=38,cfOrigin;dur=74
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=aYj16SpElNf1Y7yuLYFaodcCZljHAKFL0w4kRkQjGdUJ23atP%2BYwSnsK7C2Uok6Kx7IhmJeYspNKpECfUVb3uAm7oZmACqniEWhe8uIM7vflaxtK5WhoSoMenpoVLTo6jjnfxw%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a6a3a7dc3a304b6f-SJC
+alt-svc: h3=":443"; ma=86400
+
+0
+

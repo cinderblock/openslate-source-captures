@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1092,
-    "captured_at": "2026-12-07T23:41:50.461Z",
+    "captured_at": "2026-12-15T07:24:41.539Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-155.pdf",
-    "response_sha256": "4343f93f74750b83375a422d20f63c424635f828be546c34a4468e388dd787c9",
+    "response_sha256": "e2fa93852e6703651e2d770841bc6f89ceaebb35342f5b0937c3efc081a96850",
     "bytes": "public",
     "claims": [
      "captured",
@@ -89,11 +90,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -105,13 +107,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1093,
-    "captured_at": "2026-12-07T23:41:50.461Z",
+    "captured_at": "2026-12-15T07:24:41.539Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-155.pdf",
-    "response_sha256": "4343f93f74750b83375a422d20f63c424635f828be546c34a4468e388dd787c9",
+    "response_sha256": "e2fa93852e6703651e2d770841bc6f89ceaebb35342f5b0937c3efc081a96850",
     "bytes": "public",
     "claims": [
      "captured",
@@ -145,11 +147,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -161,13 +164,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1096,
-    "captured_at": "2026-12-07T23:42:27.311Z",
+    "captured_at": "2026-12-15T07:25:18.247Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-247.pdf",
-    "response_sha256": "50f0d2262bf48c4f99d2f17c276ee80c8f8026c9d8f42ee9335070f3afccaa71",
+    "response_sha256": "cee8da6d96149f0d3c02760e5456ec77aa680359db8170b30d1e8009038ef276",
     "bytes": "public",
     "claims": [
      "captured",
@@ -201,11 +204,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -217,13 +221,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1097,
-    "captured_at": "2026-12-07T23:42:45.634Z",
+    "captured_at": "2026-12-15T07:25:36.702Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-312.pdf",
-    "response_sha256": "15438b3051ce63e28043cf29d8441f6712fe898b30a26a55dc32c12d6a3b3adc",
+    "response_sha256": "08a30313499ddf1dca55c2d5f0d84429b469c2addfe40da401cbc133e3e04c5e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -257,11 +261,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -273,13 +278,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1099,
-    "captured_at": "2026-12-07T23:43:22.370Z",
+    "captured_at": "2026-12-15T07:26:13.556Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-369.pdf",
-    "response_sha256": "3e8cbb0e129133c16c6a170888826f735767d2c417016fde80fec0bbadcf883f",
+    "response_sha256": "03c807805cf7f84c178baf6d1706cd738f2a11d1e18c24dbe69fe5efe81f7b8e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -313,11 +318,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -329,13 +335,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1101,
-    "captured_at": "2026-12-07T23:43:22.370Z",
+    "captured_at": "2026-12-15T07:26:13.556Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-369.pdf",
-    "response_sha256": "3e8cbb0e129133c16c6a170888826f735767d2c417016fde80fec0bbadcf883f",
+    "response_sha256": "03c807805cf7f84c178baf6d1706cd738f2a11d1e18c24dbe69fe5efe81f7b8e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -369,11 +375,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -385,13 +392,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1102,
-    "captured_at": "2026-12-07T23:43:22.370Z",
+    "captured_at": "2026-12-15T07:26:13.556Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-369.pdf",
-    "response_sha256": "3e8cbb0e129133c16c6a170888826f735767d2c417016fde80fec0bbadcf883f",
+    "response_sha256": "03c807805cf7f84c178baf6d1706cd738f2a11d1e18c24dbe69fe5efe81f7b8e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -425,11 +432,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -441,13 +449,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1103,
-    "captured_at": "2026-12-07T23:43:40.797Z",
+    "captured_at": "2026-12-15T07:26:32.199Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-575.pdf",
-    "response_sha256": "026954293c39a2d0e995ad9557349f5f89dce8d664c354eca7930313810f9d5b",
+    "response_sha256": "6fc69c94b18dc922fcced554c5c7cbc2fad7a64250fa977c802a2af462a6bc3d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -481,11 +489,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   },
   {
@@ -497,13 +506,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 1105,
-    "captured_at": "2026-12-07T23:44:17.545Z",
+    "captured_at": "2026-12-15T07:27:08.973Z",
     "status": 404,
     "error": null,
     "final_url": "https://www.sdvote.com/content/dam/rov/en/sb/SB-ENG-603.pdf",
-    "response_sha256": "7fb02a572488374418e2f35a024bd3bf90ea1173a590937fabdafc19dab0e0b8",
+    "response_sha256": "c9985873a3c78a7e7578f4a0b3b5c4338518c5b713ccb01f1d5989a8424d26c9",
     "bytes": "public",
     "claims": [
      "captured",
@@ -537,11 +546,12 @@
     }
    },
    "derivation": {
-    "kind": "anchored",
+    "kind": "not-checkable",
     "exact": 0,
     "quoted_parts": 0,
-    "unanchored": 1,
-    "no_statement": 0
+    "unanchored": 0,
+    "no_statement": 0,
+    "reason": "bytes not at hand"
    }
   }
  ]

@@ -36,7 +36,8 @@
    "2026-11-16T1955Z",
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
-   "2026-12-07T2327Z"
+   "2026-12-07T2327Z",
+   "2026-12-15T0710Z"
   ]
  },
  "sources": [
@@ -49,13 +50,13 @@
     "org_host": "apnews.com"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 30,
-    "captured_at": "2026-12-07T23:41:30.869Z",
+    "captured_at": "2026-12-15T07:24:31.679Z",
     "status": 403,
     "error": null,
     "final_url": "https://apnews.com/hub/california",
-    "response_sha256": "0b9c36ddf873f873538e572ff378daf55c9c45a8bb8e3e0b1765fdf9b0145644",
+    "response_sha256": "a3f1e891332f82603614d7aef28da9888ab32d589f6d81c26842d617e508c146",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -100,13 +101,13 @@
     "org_host": "apnews.com"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 31,
-    "captured_at": "2026-12-07T23:41:32.393Z",
+    "captured_at": "2026-12-15T07:24:33.197Z",
     "status": 403,
     "error": null,
     "final_url": "https://apnews.com/search",
-    "response_sha256": "a17030e082efa91b2f8bfd5e44a8126e8b72cdad7990afafabe2c15b592e39d5",
+    "response_sha256": "73a181e1c44d752ef6677735cb477dbbd1c4834e6de8eca91b2f21b43d4acfc1",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -151,13 +152,13 @@
     "org_host": "apnews.com"
    },
    "latest": {
-    "run": "2026-12-07T2327Z",
+    "run": "2026-12-15T0710Z",
     "index": 29,
-    "captured_at": "2026-12-07T23:41:29.261Z",
+    "captured_at": "2026-12-15T07:24:30.141Z",
     "status": 403,
     "error": null,
     "final_url": "https://apnews.com/ap-sitemap.xml",
-    "response_sha256": "cebd2cd9a8183687dc5f89ef730ee7d72ceeb2aac561b4551b5b811362de7860",
+    "response_sha256": "f03995bc33c3d5a7b1ca12387227d75979eb15723571e96541b84e73322ddac9",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -180,10 +181,10 @@
     ]
    },
    "archived": {
-    "url": "https://web.archive.org/web/20260501005452id_/https://apnews.com/ap-sitemap.xml",
-    "timestamp": "20260501005452",
-    "digest": "ZPUYFFQDSB5ARZ6RLBL5CVM3DC64ACM5",
-    "origin": "existing"
+    "url": "https://web.archive.org/web/20261208234440id_/https://apnews.com/ap-sitemap.xml",
+    "timestamp": "20261208234440",
+    "digest": "62PERR6KL2ZTRBUHYWEUWM3HIOTCFCZJ",
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",
