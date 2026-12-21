@@ -1,0 +1,30 @@
+HTTP/1.1 200 OK
+Cache-Control: max-age=0
+x-chrome-original-Content-Encoding: gzip
+Content-Type: application/pdf
+Date: Mon, 21 Dec 2026 20:04:55 GMT
+Etag: W/"6ac6a2f4-2a124"
+Last-Modified: Wed, 07 Oct 2026 19:52:20 GMT
+Traceresponse: 00-18f35d836060f3562633779c12dc6f4d-8028b4af2d9d75cf-01
+x-chrome-original-Transfer-Encoding: chunked
+Vary: Accept-Encoding
+X-CDN: Imperva
+X-Debug-Info: eyJyZXRyaWVzIjowfQ==
+X-Iinfo: 13-4127618-4127624 NNNN CT(5 5 0) RT(1797883495005 70) q(0 0 0 -1) r(0 0) U18
+X-Platform-Cluster: 27bxf5qsldbxy-main-bvxea6i
+X-Platform-Processor: 7lo7pmvmao2lwjzavsz2bhnxue
+X-Platform-Router: wiqhd4jmwil2bkjqm4j4tatvwa
+
+<!doctype html>
+<html style="height:100%;width:100%">
+  <!-- the placeholder in the body style is for an optional background-color -->
+  <body style="height:100%;width:100%;overflow:hidden;margin:0;padding:0;background-color:rgb(40,40,40);">
+    <template shadowrootmode="closed">
+      <iframe name="8BC312E23ABA6207F36FC9188B5B262E" src="about:blank" type="application/pdf" internalid="8BC312E23ABA6207F36FC9188B5B262E"
+        style="border:0;position:absolute;top:0;left:0;width:100%;height:100%"
+        allow="fullscreen *">
+      </iframe>
+      <slot></slot>
+    </template>
+  </body>
+</html>

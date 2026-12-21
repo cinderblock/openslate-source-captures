@@ -1,0 +1,19 @@
+HTTP/1.1 404 Not Found
+Accept-Ranges: bytes
+Access-Control-Allow-Origin: *
+Age: 0
+Cache-Control: public, max-age=0, must-revalidate
+Content-Disposition: inline; filename="not-found.txt"
+Content-Length: 9
+Content-Type: text/plain; charset=utf-8
+Date: Mon, 21 Dec 2026 19:38:03 GMT
+Etag: "9d1ead73e678fa2f51a70a933b0bf017"
+Last-Modified: Mon, 21 Dec 2026 19:38:03 GMT
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Matched-Path: /_next/static/not-found.txt
+X-Vercel-Cache: MISS
+X-Vercel-Id: pdx1::k5bdr-1797881883500-45d0a39cad76
+Connection: close
+
+Not Found

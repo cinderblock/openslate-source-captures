@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,13 +51,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 563,
-    "captured_at": "2026-12-15T07:12:35.104Z",
+    "captured_at": "2026-12-21T19:39:21.726Z",
     "status": 200,
     "error": null,
     "final_url": "https://smcacre.gov/system/files/2026-08/52-ENG-M306-Contest%20Code-5ArgInFavor-SMFCSD%20Bond_Redacted.pdf",
-    "response_sha256": "ba455edbf09fea77e32df98dd590937da8304618e06545e5311a3858578a0845",
+    "response_sha256": "c76ae427076ba34f33fdef75b1809abfef5d4d576e0bb5dc2f2a69bb03b1767b",
     "bytes": "public",
     "claims": [
      "captured",
@@ -66,10 +67,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030233318id_/https://smcacre.gov/system/files/2026-08/52-ENG-M306-Contest%20Code-5ArgInFavor-SMFCSD%20Bond_Redacted.pdf",
-    "timestamp": "20261030233318",
+    "url": "https://web.archive.org/web/20261209000438id_/https://smcacre.gov/system/files/2026-08/52-ENG-M306-Contest%20Code-5ArgInFavor-SMFCSD%20Bond_Redacted.pdf",
+    "timestamp": "20261209000438",
     "digest": "VW3CWJABPJFW4MYNGITZL3WJHBIUMEXK",
-    "origin": "requested",
+    "origin": "existing",
     "statements": {
      "found": 0,
      "of": 1
@@ -92,13 +93,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 590,
-    "captured_at": "2026-12-15T07:13:24.352Z",
+    "captured_at": "2026-12-21T19:40:09.553Z",
     "status": 200,
     "error": null,
     "final_url": "https://smcacre.gov/system/files/2026-08/52-ENG-MW-RebutArgAgainst-SMFCSD-Bond_Redacted.pdf",
-    "response_sha256": "0c9ccb3cd1eb1c124d7f372132711ef497134626bc818d565680fce0bcc0b47a",
+    "response_sha256": "c732f17cd33a79dadbff598c36be728057ccb5bc3a208d4509e10cbd9383536a",
     "bytes": "public",
     "claims": [
      "captured",
@@ -108,10 +109,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030234105id_/https://smcacre.gov/system/files/2026-08/52-ENG-MW-RebutArgAgainst-SMFCSD-Bond_Redacted.pdf",
-    "timestamp": "20261030234105",
+    "url": "https://web.archive.org/web/20261209001139id_/https://smcacre.gov/system/files/2026-08/52-ENG-MW-RebutArgAgainst-SMFCSD-Bond_Redacted.pdf",
+    "timestamp": "20261209001139",
     "digest": "HCFO7SAUKPVHL5DNMWME2U47RD4FBK6W",
-    "origin": "requested"
+    "origin": "existing"
    },
    "derivation": {
     "kind": "anchored",

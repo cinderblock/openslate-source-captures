@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,13 +51,13 @@
     "org_host": "siliconvalleydsa.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 149,
-    "captured_at": "2026-12-15T07:11:08.972Z",
+    "captured_at": "2026-12-21T19:37:30.814Z",
     "status": 200,
     "error": null,
     "final_url": "https://docs.google.com/document/d/e/2PACX-1vQAtAN3xtKSl7Pkx34nNpJyypPlm_Zga45PZHEYVk6jNpwxcp0GDBFrLsU9wjTjliya6ZP0OrMkljEt/pub",
-    "response_sha256": "93885be7ea0016b853fb12d022728c68d1149afd7a685bfdbd9818558e834c1b",
+    "response_sha256": "4d2d4665b2c8a89873ebd245e641f35bff13de42cb3f07eba7b0f633640fe62f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -93,13 +94,13 @@
     "org_host": "siliconvalleydsa.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 557,
-    "captured_at": "2026-12-15T07:12:22.939Z",
+    "captured_at": "2026-12-21T19:39:10.449Z",
     "status": 200,
     "error": null,
     "final_url": "https://siliconvalleydsa.org/voters-guide/",
-    "response_sha256": "33b7091e58f2e8404cfb09ce4369de867c5c778da55462d64b2bbb6d0e294eec",
+    "response_sha256": "5159ef5fbd9ec424c2530bc1e1d2f7081ab5352091f63cc3e1cde3e1e5a1199a",
     "bytes": "public",
     "claims": [
      "captured",
@@ -109,10 +110,10 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030230631id_/https://siliconvalleydsa.org/voters-guide/",
-    "timestamp": "20261030230631",
-    "digest": "SPN7O5IPFXB7ISEAWR5E3ZX57PUPDOX2",
-    "origin": "existing"
+    "url": "https://web.archive.org/web/20261216062024id_/https://siliconvalleydsa.org/voters-guide/",
+    "timestamp": "20261216062024",
+    "digest": "HWYRD2XPKT2JRG5EI5OZAP3SSNECYDZC",
+    "origin": "requested"
    },
    "derivation": {
     "kind": "anchored",

@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,28 +51,13 @@
     "org_host": "cadem.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 54,
-    "captured_at": "2026-12-15T07:24:30.142Z",
-    "status": 476,
-    "error": null,
-    "final_url": "https://cadem.org/endorsements/",
-    "response_sha256": "859b06a2a2fcefe24f1d88d679d8566ec713f9b1ea794035894a80a64b82d94a",
-    "bytes": "public",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-07T2327Z",
-    "index": 54,
-    "captured_at": "2026-12-07T23:27:45.974Z",
+    "captured_at": "2026-12-21T19:37:07.017Z",
     "status": 200,
     "error": null,
     "final_url": "https://cadem.org/endorsements/",
-    "response_sha256": "26fbaa6df86aa2d543e3b681c4ce7855ca97d34b264bc3be7ba2882dddeabaaa",
+    "response_sha256": "49df1a6ff65cdd9358a4936e8ce49e61412c51bead4fc8fa6b8dc1192fe7b6ef",
     "bytes": "public",
     "claims": [
      "captured",
@@ -79,6 +65,7 @@
      "witnessed-by-public-ci"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261106004308id_/https://cadem.org/endorsements/",
     "timestamp": "20261106004308",
@@ -102,13 +89,13 @@
     "org_host": "cadem.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 57,
-    "captured_at": "2026-12-15T07:11:10.934Z",
+    "captured_at": "2026-12-21T19:37:11.914Z",
     "status": 200,
     "error": null,
     "final_url": "https://cadem.org/wp-content/uploads/2026/08/8.5.26-FINAL-2026-General-Election-Endorsements.pdf",
-    "response_sha256": "f0cf28ebd18616e885525e362b395efeb5d2b30d49970b67c15f8b199ecaa24c",
+    "response_sha256": "a3855a7e0ab5df1db08362ae6e95c63677248fab4063180be3cad224e41166a8",
     "bytes": "public",
     "claims": [
      "captured",
@@ -140,13 +127,13 @@
     "org_host": "cadem.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 58,
-    "captured_at": "2026-12-15T07:11:12.477Z",
+    "captured_at": "2026-12-21T19:37:13.790Z",
     "status": 200,
     "error": null,
     "final_url": "https://cadem.org/wp-content/uploads/2026/10/2026-Proposition-Endorsements-.pdf",
-    "response_sha256": "b33d3de15231b9553bca73fb27a545799c93c948c249bb2d7f2682d0c6a4710e",
+    "response_sha256": "cd15f40b6b004d672bf6625ea11ff5f172837cd92aced5724ac58a8259a0921c",
     "bytes": "public",
     "claims": [
      "captured",
@@ -183,13 +170,13 @@
     "org_host": "cadem.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 56,
-    "captured_at": "2026-12-15T07:11:09.388Z",
+    "captured_at": "2026-12-21T19:37:10.122Z",
     "status": 200,
     "error": null,
     "final_url": "https://cadem.org/wp-content/uploads/2026/08/2026-Statewide-Endorsements-Insurance-Commissioner-Results.pdf",
-    "response_sha256": "3183db5760feb6fa6eafc051008d047c1102a16f3ec6bd61be111cf645f26ac5",
+    "response_sha256": "35c269de5770f1c9265ae4674a8533fff4033a219914c98e9b961ec8773b5b15",
     "bytes": "public",
     "claims": [
      "captured",

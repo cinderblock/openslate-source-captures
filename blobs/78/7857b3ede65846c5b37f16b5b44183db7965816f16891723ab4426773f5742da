@@ -1,0 +1,17 @@
+HTTP/1.1 308 Permanent Redirect
+Cache-Control: public, max-age=0, must-revalidate
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 19:38:22 GMT
+Location: https://www.newdemactionfund.com/candidates
+Refresh: 0;url=https://www.newdemactionfund.com/candidates
+Server: Vercel
+Strict-Transport-Security: max-age=63072000
+X-Vercel-Id: pdx1::7s7gs-1797881902320-cbe7a516f840
+Connection: close
+Transfer-Encoding: chunked
+
+4d
+{"redirect": "https://www.newdemactionfund.com/candidates", "status": "308"}
+
+0
+

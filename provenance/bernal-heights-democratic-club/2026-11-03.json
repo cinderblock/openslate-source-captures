@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,13 +51,13 @@
     "org_host": "bhdemocrats.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 36,
-    "captured_at": "2026-12-15T07:10:47.787Z",
+    "captured_at": "2026-12-21T19:37:04.159Z",
     "status": 200,
     "error": null,
     "final_url": "https://bhdemocrats.org/index.php/endorsements-november-2026/",
-    "response_sha256": "309bfd1bb3c7c0bb7cf1eef7d3969885ef928d3cf772b97010e22fa96a118e42",
+    "response_sha256": "e1071076b9e37d9788754002d4c8c3bd67a86c54b59eaf5308a773fa4a5db70b",
     "bytes": "public",
     "claims": [
      "captured",
@@ -64,8 +65,8 @@
      "witnessed-by-public-ci"
     ],
     "rendered": {
-     "status": 200,
-     "dom_sha256": "d076dda2cd110e513d1f8580251eade3c47d4e2effb01e5771d022cc4cbe5b6c"
+     "status": 500,
+     "dom_sha256": "e15a55e479aac9ee9bb9d183607efceaad130eb36c3a8df9ba0b9993d99e5f0f"
     }
    },
    "last_ok": null,
@@ -96,13 +97,13 @@
     "org_host": "bhdemocrats.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 37,
-    "captured_at": "2026-12-15T07:10:51.369Z",
+    "captured_at": "2026-12-21T19:37:06.957Z",
     "status": 200,
     "error": null,
     "final_url": "https://bhdemocrats.org/wp-content/uploads/2026/10/image.png",
-    "response_sha256": "72c129d0ac23f8f7ea94f4494044afd830812ef31072bf0898419377bc3acc87",
+    "response_sha256": "cce0a9b0926e3da3bd12a0528d51f62c9d73202f9c33e21e76b66837c44f9d42",
     "bytes": "public",
     "claims": [
      "captured",

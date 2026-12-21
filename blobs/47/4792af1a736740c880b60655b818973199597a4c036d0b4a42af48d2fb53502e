@@ -1,0 +1,17 @@
+HTTP/1.1 403 Forbidden
+Server: nginx
+Date: Mon, 21 Dec 2026 19:38:40 GMT
+Content-Type: application/json
+Content-Length: 107
+Connection: close
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: default-src 'none'; script-src 'nonce-9KJf7kvCx9Hv37ZnG+8Nzg=='; style-src 'nonce-9KJf7kvCx9Hv37ZnG+8Nzg=='; img-src data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'self'
+Cache-Control: private, no-cache, no-store, must-revalidate, max-age=0
+cf-edge-cache: no-cache
+Strict-Transport-Security: max-age=15768000; includeSubDomains
+
+{
+	"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,24 +51,20 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 982,
-    "captured_at": "2026-12-15T07:14:00.244Z",
+    "captured_at": "2026-12-21T19:40:44.479Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/california",
-    "response_sha256": "fa6d0f43ed7a27d6445ed52aeddac3f9a99e11a372826b770f5cf79e9bd5b976",
+    "response_sha256": "38301a27a0ac920c55b3007eb301960f1a0c968b4e7fb425f22be9e7c957106d",
     "bytes": "public",
     "claims": [
      "captured",
      "time-stamped",
      "witnessed-by-public-ci",
      "independently-archived"
-    ],
-    "rendered": {
-     "status": 200,
-     "dom_sha256": "ad724fb759d522fb421a67860c5bea0a1ef138caaf3a729370f9ec8e39d67f0e"
-    }
+    ]
    },
    "last_ok": null,
    "archived": {
@@ -96,13 +93,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1013,
-    "captured_at": "2026-12-15T07:14:55.896Z",
+    "captured_at": "2026-12-21T19:41:40.198Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-diego",
-    "response_sha256": "cb1ddc109589658bd25ded2eb4f5b2b97bcb240b145f5bfcc8ab0d447d900a80",
+    "response_sha256": "ea3de8abe693d7dc6e9dcd26a5d70b609f901a30c98c8ce4f0aa5179cda754de",
     "bytes": "public",
     "claims": [
      "captured",
@@ -111,7 +108,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "d1e577f7edfc46968dc259e449a9531b2c9cb68077ec0a055f29bc0f5a86565f"
+     "dom_sha256": "c5b1012ab0b5bfd54127a1f4d9bab2b3dd3aa7dd97a61f5be30b2cbb2b09a0d7"
     }
    },
    "last_ok": null,
@@ -141,13 +138,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 977,
-    "captured_at": "2026-12-15T07:13:51.352Z",
+    "captured_at": "2026-12-21T19:40:35.322Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/alameda",
-    "response_sha256": "cc58915e898c8e3ef23e0414272d76668eb41a18395d27846cff3accf961ab71",
+    "response_sha256": "e63a9c0d7bc17258fb03684848d2ead96ff115f9cfda8979f2875d4df70d20e6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -156,7 +153,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "87c6672b5f2bd552f83bf0c190c5bbce8beae105c96cf657ff8136463d5258dc"
+     "dom_sha256": "5c486042af3edaa39e9dbcd15968f2ad72d72fa3910d16f22b5c0a7f064af8b1"
     }
    },
    "last_ok": null,
@@ -187,13 +184,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 978,
-    "captured_at": "2026-12-15T07:13:53.046Z",
+    "captured_at": "2026-12-21T19:40:37.128Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/alpine",
-    "response_sha256": "938faa3c0126a368405aa74938d721065c6a6517778463fa9c8d7779d6860f8d",
+    "response_sha256": "18e0dfe95bb68b92493d1ab3243aaa6a4f5ae6eb803aedbd00cbce869f4877f6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -203,7 +200,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "572e6040806bf536941649ee7190b05dcfb2ec406c94d86c0071cc2e823d31be"
+     "dom_sha256": "f78c9628a694a55edca5e28eaf0f7748f4d89522391df474727e54db39d655c9"
     }
    },
    "last_ok": null,
@@ -234,13 +231,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 979,
-    "captured_at": "2026-12-15T07:13:54.730Z",
+    "captured_at": "2026-12-21T19:40:38.807Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/amador",
-    "response_sha256": "686bb40afaecc619c9e572997712baac05daafaaf5d29637d2dfd82ff65d86db",
+    "response_sha256": "3391272424605d7df2c18de18110a2c0aacb70a15c72da006856ef579438efec",
     "bytes": "public",
     "claims": [
      "captured",
@@ -249,7 +246,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "2bbef8b37508da9544d49bb92debf7200e96cb472ddc32c2879eebc208110912"
+     "dom_sha256": "4033ae92a25bba33443f2483313e64696dba47d517c513991ca156fa4fc97a63"
     }
    },
    "last_ok": null,
@@ -280,13 +277,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 980,
-    "captured_at": "2026-12-15T07:13:56.543Z",
+    "captured_at": "2026-12-21T19:40:40.826Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/butte",
-    "response_sha256": "aaba17e93772c74758298973e81be41d71bd8035348c67a27d9b2336347b5d07",
+    "response_sha256": "ec97fe615d5f8127ec63faa5aef443ac0d41e9127707de25af381bfcecc328bd",
     "bytes": "public",
     "claims": [
      "captured",
@@ -295,7 +292,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a75fa3a1df957575005d1e204b3f14944a2efe3d5c04ebde511d39ca12e85073"
+     "dom_sha256": "b7d63c968467bad1244f89d92dcf9b0d73ae0ed04f4f581fc932b8c9058efec2"
     }
    },
    "last_ok": null,
@@ -326,13 +323,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 981,
-    "captured_at": "2026-12-15T07:13:58.571Z",
+    "captured_at": "2026-12-21T19:40:42.765Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/calaveras",
-    "response_sha256": "cf81801d46fcc1441c31d0e5d5cd3594532c1ef9244a21d26e0936d69a251b50",
+    "response_sha256": "527b16b1275f75c38b6a1f0734cbbc352a9ac07ea89dc1209acaa989e7ba9724",
     "bytes": "public",
     "claims": [
      "captured",
@@ -342,7 +339,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "5ccd057462a964cc17f3ea2d9c262c9904f5f5488ddf853760bfeea7d1d2fb3a"
+     "dom_sha256": "1805f634048dd7eb49e24f8e2459b67792be579240899f98e375dabb4c5f5a00"
     }
    },
    "last_ok": null,
@@ -373,13 +370,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 983,
-    "captured_at": "2026-12-15T07:14:02.121Z",
+    "captured_at": "2026-12-21T19:40:46.194Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/colusa",
-    "response_sha256": "ea4a378e63e5c209a315dcdecabf38f064992cd40b6bb7535ac56155a9492bfc",
+    "response_sha256": "dc9c9c3811d099414f27b5166fe13714c6a154504b6e981417c7562bcbb245d1",
     "bytes": "public",
     "claims": [
      "captured",
@@ -389,7 +386,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "e99e9dd4cb6634e0123a7c93b834dba5da3785e730f1f07bb444f7461023988f"
+     "dom_sha256": "135ac93483bd44fdbde7f459e6377cdebe0df98392bce1c4b2965fa3657dc456"
     }
    },
    "last_ok": null,
@@ -420,13 +417,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 984,
-    "captured_at": "2026-12-15T07:14:03.810Z",
+    "captured_at": "2026-12-21T19:40:48.029Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/contra-costa",
-    "response_sha256": "0d9733cf71d585df17651a9cb69464fa7160c36ae682b8bcc3c80abc68a01c59",
+    "response_sha256": "e152edac41434d80d4d75f423dd4fbdf7138100277608150915d610f1372f16d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -435,7 +432,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "ec12e4a4177400da6f1bc28dfbd0a6d99ed4ac8b3dbced94d0c19172f94f527d"
+     "dom_sha256": "2dfa9748b49c81c19db201b5f45595c9078904a1804ce0fa573d2eda874e3c82"
     }
    },
    "last_ok": null,
@@ -466,13 +463,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 985,
-    "captured_at": "2026-12-15T07:14:05.465Z",
+    "captured_at": "2026-12-21T19:40:49.937Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/del-norte",
-    "response_sha256": "8cd83e54f06177469277988e6b1ada1e8441933a67dcb1a11a545244811c8cd6",
+    "response_sha256": "6f735411a473714be2355ae7410bbbc7726ad3825c4632433365ad516d2ba322",
     "bytes": "public",
     "claims": [
      "captured",
@@ -481,7 +478,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "da0d59cd94e314914aef56447f60b8c6ad0fa9277b32134530ceaf64e60b7b05"
+     "dom_sha256": "6f3126fc43cadf740c7dda47ce2e7d00cf66e49afaad9b5b3bcf223342f4df15"
     }
    },
    "last_ok": null,
@@ -512,13 +509,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 986,
-    "captured_at": "2026-12-15T07:14:07.352Z",
+    "captured_at": "2026-12-21T19:40:51.837Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/el-dorado",
-    "response_sha256": "8e85d730af76d0514a2fae463ae8a376708f1d9e6070ed09d53a672dd0302002",
+    "response_sha256": "4ed9a9eeacf5e150c15237af23b176b81a7f0d09c106577184f317f2ca8a3d6a",
     "bytes": "public",
     "claims": [
      "captured",
@@ -527,7 +524,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a8eef8eb8e211a85d80ae0fe463f68cf81a34f6bf261281518efde91f8923d78"
+     "dom_sha256": "0db56cc07d08a2a6bae22410651ed37f3684cb8ed7af96db74c376f0c49c1a88"
     }
    },
    "last_ok": null,
@@ -558,13 +555,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 987,
-    "captured_at": "2026-12-15T07:14:09.246Z",
+    "captured_at": "2026-12-21T19:40:53.621Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/fresno",
-    "response_sha256": "127f600f63d9086a001caca35ed0795ad054156fc485efcd399808831b46c513",
+    "response_sha256": "fb52da07dc2771127ea362da04bba819c362f4d02fc52694ffce8698c7a46d87",
     "bytes": "public",
     "claims": [
      "captured",
@@ -573,7 +570,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "3e19e90c33aefc69f6f220d0d6f10f10db8fa2a13a5b930d5cac78bd61d6cc55"
+     "dom_sha256": "174b83063fefb5c97c5b23545ff158cfac1daaecc083bc8a25e2e058abdf76b5"
     }
    },
    "last_ok": null,
@@ -604,13 +601,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 988,
-    "captured_at": "2026-12-15T07:14:11.126Z",
+    "captured_at": "2026-12-21T19:40:55.395Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/glenn",
-    "response_sha256": "805b363a1d4abf7dded603c8e4ece27bd1542fd8b0b591dfa35682bf3432c061",
+    "response_sha256": "d8e58e4cf1f90b9d93790ceae2fbae966192675de1da2656fb8aa1874856e6a6",
     "bytes": "public",
     "claims": [
      "captured",
@@ -620,7 +617,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a4d2dd27c4b0022b69f8095927debabdd5c833bef436df3b89661562c805030f"
+     "dom_sha256": "38052bb42fae34a6916509055134efe89d4f2ff799b06fbdc5a55898209587de"
     }
    },
    "last_ok": null,
@@ -651,13 +648,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 989,
-    "captured_at": "2026-12-15T07:14:12.802Z",
+    "captured_at": "2026-12-21T19:40:57.331Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/humboldt",
-    "response_sha256": "8ee2ac3453d5cba076d6694d58ca2486bc76353d4e3b7ed4337bc4829306201d",
+    "response_sha256": "f0dac4dcc127b83a36787bd5691c6f405ebbe93e8f760b7edc8ccc11fce79d09",
     "bytes": "public",
     "claims": [
      "captured",
@@ -666,7 +663,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "602ea422dbd6f809e9a5aa731cef36e5f44f5ea35de8c8ae71a76463842a9c17"
+     "dom_sha256": "30b5a65a7e253c7b897cdcaea4546008c532ab4271de90b69c6d6479a225f3ca"
     }
    },
    "last_ok": null,
@@ -697,13 +694,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 990,
-    "captured_at": "2026-12-15T07:14:14.677Z",
+    "captured_at": "2026-12-21T19:40:59.054Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/imperial",
-    "response_sha256": "4797e88ab55e267b1ee68b10b00d91a8c472fd2525a0592ea9eee34e421f1564",
+    "response_sha256": "a4abef0a5fb2919df721f2d7955760b30bfa0c2dff96e3caa723867d66611f20",
     "bytes": "public",
     "claims": [
      "captured",
@@ -712,7 +709,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a972b4142fc7c587374dd66064a2e36d5296fb2316de1773e0a69972f76be76c"
+     "dom_sha256": "25a409390a36c7376f240b6e5a0bce162641d6913b2366d30b0280443bca86f8"
     }
    },
    "last_ok": null,
@@ -743,13 +740,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 991,
-    "captured_at": "2026-12-15T07:14:16.579Z",
+    "captured_at": "2026-12-21T19:41:00.782Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/inyo",
-    "response_sha256": "27f71975613c78cef5dd033b41621a84b7af9896149214de48868ba132329a95",
+    "response_sha256": "9570d968ccf093d40dd669a6e23d1f932c095bd954f5eae9354cb416e8f47ed1",
     "bytes": "public",
     "claims": [
      "captured",
@@ -758,7 +755,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "c97e1fcd4432a6eae9145c0a4bd4711057f00aea93e57290c13edb9f5a926769"
+     "dom_sha256": "f39750193c426e66d2c559030a006015e88dc6686c5afc6bfaac9a5e618b6bd2"
     }
    },
    "last_ok": null,
@@ -789,13 +786,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 992,
-    "captured_at": "2026-12-15T07:14:18.606Z",
+    "captured_at": "2026-12-21T19:41:02.496Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/kern",
-    "response_sha256": "fbeeb75dcd006bb1d83a9654d0d9eac9cd3cecbca0ff821733c7e9d712a52343",
+    "response_sha256": "512a3554e90235fb7307b7b5505f03e268eb064aea440716f478c1b98f7ce633",
     "bytes": "public",
     "claims": [
      "captured",
@@ -804,7 +801,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a124c94148685d9b0bed74b95569d73f37c37cb500b5af14d454378b5071e012"
+     "dom_sha256": "aef899794f43519e0bdc3ced5d9d622cd0e3413a24bbe064f4d2c9823996c111"
     }
    },
    "last_ok": null,
@@ -835,13 +832,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 993,
-    "captured_at": "2026-12-15T07:14:20.480Z",
+    "captured_at": "2026-12-21T19:41:04.301Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/kings",
-    "response_sha256": "86a79f3058fef9189d4ffa15f60a732828aec96adf1dc49c0c3eb731b88653c2",
+    "response_sha256": "eb0ee8a3add387f9e6bd410bdc2b7073c28a05abb3a2eaabd828d4321b723a08",
     "bytes": "public",
     "claims": [
      "captured",
@@ -850,7 +847,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "93ae731477eb643f492ecfc941ba6fa6e234456409556cd6f4b710d283bb6e9b"
+     "dom_sha256": "dbbd87918e975a9c896ef5db2055eb5095309ad9bb74b4cc698cd2fd5abca530"
     }
    },
    "last_ok": null,
@@ -881,13 +878,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 994,
-    "captured_at": "2026-12-15T07:14:22.164Z",
+    "captured_at": "2026-12-21T19:41:06.096Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/lake",
-    "response_sha256": "d9dd5711e379085173fdfb0a32d96cee15f0d1d7b83b39982b88d4b3e191adcc",
+    "response_sha256": "22050cb9916eed032e32c3d5f7b67387df203a1ef0547947795dc8b83ba42b71",
     "bytes": "public",
     "claims": [
      "captured",
@@ -896,7 +893,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "e66d5037bd5fa91f6f3e523865b8785efea1c875aa79008ed53c34899fe9372c"
+     "dom_sha256": "d4473de20d4aee49494202ab9ec90c3bb786880c6f3c1fa842a7d00b8c67b10c"
     }
    },
    "last_ok": null,
@@ -927,13 +924,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 995,
-    "captured_at": "2026-12-15T07:14:24.061Z",
+    "captured_at": "2026-12-21T19:41:08.010Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/lassen",
-    "response_sha256": "2071672007b58eff3c1af126d324bb75e4874256f3ab3ace082b5c0f353d85d0",
+    "response_sha256": "f4ac2c09ca1bb8d340edf95990cd42d75e59f0f7f49180241e1eba0d0edcb486",
     "bytes": "public",
     "claims": [
      "captured",
@@ -942,7 +939,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "8c6346de40bee7d5167e83c826356a82e3edd85188ec6725df6930437eaceea9"
+     "dom_sha256": "e35d2e13317bbac0b949968f5e5ca70ffea60a137e750a1820537c4e509889fb"
     }
    },
    "last_ok": null,
@@ -973,13 +970,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 996,
-    "captured_at": "2026-12-15T07:14:25.754Z",
+    "captured_at": "2026-12-21T19:41:09.730Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/los-angeles",
-    "response_sha256": "2379bb1ae5bc50a478cabd18d276e5dce3e851bf65fd18d37c2b642487908573",
+    "response_sha256": "3ed2eef8d430abbb0fbafdda7e3af533928e136ef52f32a6f2bccd039a08dbd8",
     "bytes": "public",
     "claims": [
      "captured",
@@ -988,7 +985,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "f927f080ff448b9341787325872dc3fae56e438b9b2714797d6fdb8c36631800"
+     "dom_sha256": "504ad924fae42b85b57a446b176bae7d6b45a32cde9ae2129446f021bbb3b7ce"
     }
    },
    "last_ok": null,
@@ -1019,13 +1016,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 997,
-    "captured_at": "2026-12-15T07:14:27.493Z",
+    "captured_at": "2026-12-21T19:41:11.441Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/madera",
-    "response_sha256": "9bea7c72fb9c053b80e4abde01ae8dacd69332c33afc2181b1410c1697ba479a",
+    "response_sha256": "8228b6d1f0811347c210efeb1d5acf5190a310eb3fffd861052b19b1b9ce69c2",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1034,7 +1031,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "692dc748e4a061a1cbd900d695acaad0043635168c75c936bb9bf43b2ebaf1f3"
+     "dom_sha256": "7d172aa5e8d02ef136fbe10e485afe7b5390861d05d473239ec6ebcb514913ef"
     }
    },
    "last_ok": null,
@@ -1065,13 +1062,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 998,
-    "captured_at": "2026-12-15T07:14:29.369Z",
+    "captured_at": "2026-12-21T19:41:13.386Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/marin",
-    "response_sha256": "67f1754a53072f21fa54b66e36b0f11bbd1069b4989fedd431ebaddafa6793bd",
+    "response_sha256": "72dcb6ecc37c1c98146e0b7122df54ed305b98979c3e96503144599ae9130f2e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1081,7 +1078,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "350c0b39b659db3e36b884da96c7b1595f652e781d58775b9446e2162c1e76f2"
+     "dom_sha256": "cca45a392aa1d10c3c096476b2e8bcd7d5875b56e402804d60436b67cff6fd4c"
     }
    },
    "last_ok": null,
@@ -1112,13 +1109,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 999,
-    "captured_at": "2026-12-15T07:14:31.244Z",
+    "captured_at": "2026-12-21T19:41:15.145Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/mariposa",
-    "response_sha256": "9530def5a0c084678e6a74d28222c72994661a0510c3336ce7c85f04e6bcb3be",
+    "response_sha256": "b0bd512ddc7a15b61f04cb973b35cdfa3bfcc070e67469a5f18362eda5c79c2e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1128,7 +1125,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "95a7efe4ee8ef9596abbb6daebff7f609f2fe21ff336619af41b58ab837c86a3"
+     "dom_sha256": "eca0a480a2b21eb53ee10621eeb94a2f27bdafffd9e1581a66e1fe17244fc32c"
     }
    },
    "last_ok": null,
@@ -1159,13 +1156,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1000,
-    "captured_at": "2026-12-15T07:14:32.927Z",
+    "captured_at": "2026-12-21T19:41:16.851Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/mendocino",
-    "response_sha256": "fdddcc4bb89605f9babd494710bcd9d5892d8be83c19a236433e449748644b60",
+    "response_sha256": "60304d4e75c7ac219a0c266d6e22426f6dc61ea811f5921d78d506e24bbe7478",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1175,7 +1172,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "f25a4e79813c8b11616ca95f3bd023966efced2bfa2cafb51ac478277b2dfd14"
+     "dom_sha256": "96b2305bb8070d6221b9260217bda9fe523459a3fdbe87b0a508c3d0b8b8be82"
     }
    },
    "last_ok": null,
@@ -1206,13 +1203,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1001,
-    "captured_at": "2026-12-15T07:14:34.940Z",
+    "captured_at": "2026-12-21T19:41:18.754Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/merced",
-    "response_sha256": "e3e1ca7281d26de9edb775aa66966b7f0943c7b4f0ef5decae6b6af6510fe801",
+    "response_sha256": "d23e371a281737a3d1b19c655741ad1dbba2a7e79ef2195bef7b3f8c68791057",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1221,7 +1218,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "10b2a2b9a6eb302551f173c41fa3c5f5c7744ce05f299f27e8a3932da92935c6"
+     "dom_sha256": "3d608d72bfead9165b029362721bba51c13fc9c0f9a5c7225bbb37d79079f59c"
     }
    },
    "last_ok": null,
@@ -1252,13 +1249,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1002,
-    "captured_at": "2026-12-15T07:14:36.821Z",
+    "captured_at": "2026-12-21T19:41:20.435Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/modoc",
-    "response_sha256": "0446bbcf6c2747d234286d45f04d9ab9be522b34f30af96f396b29a28ffdfa64",
+    "response_sha256": "99cfcf24a5a8f053b84f13127c8629a394eff64b087e7863db76162de53a0669",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1268,7 +1265,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "b0bdffc1956d15cdac517f2e1f2d4008c6713fa465303562834606a8f82c7dd9"
+     "dom_sha256": "063a500f20b6d2a4d8e05f96397a49fd4c814584962efaff011ea245de2ca70e"
     }
    },
    "last_ok": null,
@@ -1298,13 +1295,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1003,
-    "captured_at": "2026-12-15T07:14:38.505Z",
+    "captured_at": "2026-12-21T19:41:22.234Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/mono",
-    "response_sha256": "2a33d680ddb2bee64c6f71a893e43b6b8920531c3bbda85ce319d725d8d45186",
+    "response_sha256": "bb3ec35ae96dcf5ba4c4293de185f029b294a49b3fc31cf8981b16ef324fc971",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1314,7 +1311,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "303ebb125bee13b227940fd95d41be192d596b2c50df7b1e33d8153e026de969"
+     "dom_sha256": "66ae33a018d7204ac8f2f7609cabcd200f4e0158e5ce0358794d28ac8a833712"
     }
    },
    "last_ok": null,
@@ -1345,13 +1342,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1004,
-    "captured_at": "2026-12-15T07:14:40.182Z",
+    "captured_at": "2026-12-21T19:41:24.136Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/monterey",
-    "response_sha256": "a72390cd83b1963999b3b11b20641495ebe168e397dfd64d8a607a2de4155094",
+    "response_sha256": "6fc74c613a7d944d2f55b91503fdab2a07df07f2c01e9acc77e6243e71303f9f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1360,7 +1357,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "269d7b2a5841fc7281e67aa947b86b6c24501e7efd3e2b8507f33e4c1fec2cc7"
+     "dom_sha256": "8f8bc10ef77c1b499d328fb1ca4ec53b6bef15cd250bc4302f08e3ff95cbd9e8"
     }
    },
    "last_ok": null,
@@ -1391,13 +1388,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1005,
-    "captured_at": "2026-12-15T07:14:41.861Z",
+    "captured_at": "2026-12-21T19:41:25.960Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/napa",
-    "response_sha256": "e5aa2dd5ae3be271314efdcde866aab94e76454a5b7296081076400664df5aaa",
+    "response_sha256": "4249a2c35898a170c8c2ee415841c2ffc980bd0d1da595f40c53607f832e077d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1406,7 +1403,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "5dc5c6650b9abb34e94d059f37910bc7351e861c17499b978a05f0a4b17d2cd6"
+     "dom_sha256": "0091f0301759ef08eaf9aee3a245f883a2d997aaff7a1afd2ac3a2be2bfda9ad"
     }
    },
    "last_ok": null,
@@ -1437,13 +1434,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1006,
-    "captured_at": "2026-12-15T07:14:43.536Z",
+    "captured_at": "2026-12-21T19:41:27.667Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/nevada",
-    "response_sha256": "3ada1239ff78ca62347ba1bea3a517864830c313e2e1e3230088fd59fee30baf",
+    "response_sha256": "57cbf8073a39700752473ac022b3c86354e1d0313752e23563939e84ac180af5",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1452,7 +1449,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "16f4c6d33496ebd4df530e989658537e6f593666d769a4c97e5be1166424e07f"
+     "dom_sha256": "8b0ab5708cddb2d46c2bab66ff8d6a2eb7839bb51878997af0e1b5357b47361e"
     }
    },
    "last_ok": null,
@@ -1483,13 +1480,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1007,
-    "captured_at": "2026-12-15T07:14:45.230Z",
+    "captured_at": "2026-12-21T19:41:29.569Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/orange",
-    "response_sha256": "8ec5615c1c7a3dfdef614321811080663d223989daea168d7568c798d403be0a",
+    "response_sha256": "a85b00b972203ad9a75101c44af7af7a555bb0dbd766b38213105d475289074f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1498,7 +1495,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "f30dad7066167fc2a96c045b5556e9b1c3f6af007286233f1f533d686b90c80b"
+     "dom_sha256": "4c0b3831ca1a073b5f2b5b3c9c188c5807ff72f34f8c3b25368eede682d2cdcf"
     }
    },
    "last_ok": null,
@@ -1529,13 +1526,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1008,
-    "captured_at": "2026-12-15T07:14:47.106Z",
+    "captured_at": "2026-12-21T19:41:31.321Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/placer",
-    "response_sha256": "501c2845a46a2186fa8f8e1b69d4cd5eb9e362121fbaa939b6c74819ffca9f9c",
+    "response_sha256": "93b004f6952db04a9205ddd825ea9a69ca288df00f7a9430eebe885a882d5be0",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1544,7 +1541,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "9ff6e0d7a25a33c6489259230345d33c59e49e4efb720438c32d6dbeaec8fa83"
+     "dom_sha256": "ca4a68a889b48176c002cce63fc3a8fb2ffb0932676826fa1b6ca7dcfbfacc41"
     }
    },
    "last_ok": null,
@@ -1575,13 +1572,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1009,
-    "captured_at": "2026-12-15T07:14:48.983Z",
+    "captured_at": "2026-12-21T19:41:33.015Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/riverside",
-    "response_sha256": "cfdb27666edda0855685670879503630f9b3ee168a8caaee370dc4b666f75c2c",
+    "response_sha256": "1cba9a197a137428ef496a9dc1e1c0fa2cd49eae5caac19b0b108431aae831a1",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1590,7 +1587,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "a04e59c1ce09ea9fa514367f97446124abd9e737aa2384c7fb576c57ee0ddf00"
+     "dom_sha256": "58803e0cdc28aaf2395cbc2ea8308d95ded024cfc60e189e870e9f526704d3c3"
     }
    },
    "last_ok": null,
@@ -1621,13 +1618,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1010,
-    "captured_at": "2026-12-15T07:14:50.866Z",
+    "captured_at": "2026-12-21T19:41:34.890Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/sacramento",
-    "response_sha256": "36543fa62f1aed43a691d14023f5290a512a19f799ad07cb20841303aa4eccf2",
+    "response_sha256": "2752df8678a9bd1255b23717e5cb4163c36fe6e752ce5f4854fdb823eaeec14b",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1636,7 +1633,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "ca61f128d8349e647624c2fde7e6459d9aa4cf46ca2e0d0bf2aa42a927fbabba"
+     "dom_sha256": "301df0f2a335d5b87421a164a27b9424d6ea2da74a0270ea442ee5a3abfa23e3"
     }
    },
    "last_ok": null,
@@ -1667,13 +1664,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1011,
-    "captured_at": "2026-12-15T07:14:52.543Z",
+    "captured_at": "2026-12-21T19:41:36.591Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-benito",
-    "response_sha256": "6ccf00bf01ad78fe77c7d3436e24a1cb23831a79e019f55570aceb01d037f2ba",
+    "response_sha256": "17680df8aec50b1a42944ab31b5e2cea601be27a04025fc62b70c3b85b40f9dd",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1683,7 +1680,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "c3b9e0fc14d29da85cd2ec9305c92afdf26c38f1938295f3fd02acc2f3fe96ca"
+     "dom_sha256": "69aed533d8582151c3b0141544c2d6380489fb0f8f8911f412d5c04d1b03bc2c"
     }
    },
    "last_ok": null,
@@ -1714,13 +1711,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1012,
-    "captured_at": "2026-12-15T07:14:54.216Z",
+    "captured_at": "2026-12-21T19:41:38.292Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-bernardino",
-    "response_sha256": "79228036ef4495a03bceca7b6ce4fdc29b429bdc0dc3107f27e012f5e5a7c637",
+    "response_sha256": "ab9c38bc5214cdc4650daca23cf405fe330581dda87965b9813c9720afc56715",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1729,7 +1726,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "6e20a01a9e99b56d987ccd79ef306f4be57968585b77924eae28950e938a33aa"
+     "dom_sha256": "f32fff981312cdb3903fdea65674679f794941b608efd1d091e89488600c8358"
     }
    },
    "last_ok": null,
@@ -1760,13 +1757,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1014,
-    "captured_at": "2026-12-15T07:14:57.761Z",
+    "captured_at": "2026-12-21T19:41:41.923Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-francisco",
-    "response_sha256": "3de999d338a0e4dcf477d72f484886a9af7c3873ab40e75552b207e2a0858949",
+    "response_sha256": "6b52c2e71d9e09577c13a42fe5a30e45733965c5922db4c9667df0207b5eeb49",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1776,7 +1773,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "84cf58dfe014c48c599fcc25a4ad0eaffa98de2e6dc20155202b5abe36cdbe7c"
+     "dom_sha256": "df5cfdae6595cd82dbc8ef40ff97abcfae9d459684419ba290bdfee0cc6d403a"
     }
    },
    "last_ok": null,
@@ -1807,13 +1804,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1015,
-    "captured_at": "2026-12-15T07:14:59.444Z",
+    "captured_at": "2026-12-21T19:41:43.735Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-joaquin",
-    "response_sha256": "0e8803caaa3a65fa33c99261543174348c98e5b0c11e085d3729246e19435605",
+    "response_sha256": "848ab849fff2852a607753394ae64a7ff3405dbd804e58157b7ec63ff6bb728a",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1822,7 +1819,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "fa79ab789d51723bd6c95b9291c53d6dc5b8eb65d27fd90a24659feb2507170f"
+     "dom_sha256": "c613e85508c36a8566b12ff8de1e0d6c2dfc364c90fc840f539df0c3f5ddde09"
     }
    },
    "last_ok": null,
@@ -1853,13 +1850,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1016,
-    "captured_at": "2026-12-15T07:15:01.475Z",
+    "captured_at": "2026-12-21T19:41:45.642Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-luis-obispo",
-    "response_sha256": "20e36cc3740562a24025c1f62a6b94132d963ffe052674b7c03ec9174b255296",
+    "response_sha256": "fb83713448532912624e34c3cdbdd59bfee26ee660d2ae6b4302294d46bcbc36",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1868,7 +1865,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "145dbfeb07c31193232eb3950b11f4ddd0ab5ba6fb3ca1783c49635ab5fc2107"
+     "dom_sha256": "571a8520749cda435acb96e73faf2180c9760a1854bb6273a4eaa4fe781b5eb9"
     }
    },
    "last_ok": null,
@@ -1899,13 +1896,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1017,
-    "captured_at": "2026-12-15T07:15:03.154Z",
+    "captured_at": "2026-12-21T19:41:47.437Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/san-mateo",
-    "response_sha256": "7a4c71c9d47f15240115c1dfad52807d648b32cd40f752f17279a40c652f7bab",
+    "response_sha256": "1c3f487674b2882d12e031409449d9df8de0cbaafa489009499e78a96aa20c0c",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1915,7 +1912,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "1ad8a77fee84c02432dbb4141e4e2ded2a028bbbdf686e9b1b488d1aa07ca671"
+     "dom_sha256": "6f6590773a77c4808b17013f864235d4f8e9670381e106b25cd6c65851248aaa"
     }
    },
    "last_ok": null,
@@ -1946,13 +1943,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1018,
-    "captured_at": "2026-12-15T07:15:04.828Z",
+    "captured_at": "2026-12-21T19:41:49.329Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/santa-barbara",
-    "response_sha256": "1023d41540e678ef39448c41663a1ac2cba185b7959e5a7e553ede8b94b96f22",
+    "response_sha256": "c24c7bc458ca76c8fe4fb57e7e2e54339a2d8bdc478f79780de591e8a13cc257",
     "bytes": "public",
     "claims": [
      "captured",
@@ -1961,7 +1958,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "71b69f97e9eb0f8833f23e35fb1b7049a387afe22d82242624ee2026ba069f31"
+     "dom_sha256": "136460ec0a9a65e6ac646395a26f1ec2017e57db194bbe6adb95d7cbd793953f"
     }
    },
    "last_ok": null,
@@ -1992,13 +1989,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1019,
-    "captured_at": "2026-12-15T07:15:06.712Z",
+    "captured_at": "2026-12-21T19:41:51.010Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/santa-clara",
-    "response_sha256": "f2dc85536e669d56d0bc89a08b13c4a885058245dca32b3d1b145ee8b327fd7a",
+    "response_sha256": "03abfaff92aa51fd4f03be244c49de17cdd87b2d13a100ffa56e192f1c207650",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2007,7 +2004,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "c3692dab874ad1c6d43e9c46da1dd42d3ea678463766c81852237de9e5e5d607"
+     "dom_sha256": "717d42da436c8a8f63b3c8a920551f0d0fcc447373ab6ed336debfc0818848c5"
     }
    },
    "last_ok": null,
@@ -2038,13 +2035,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1020,
-    "captured_at": "2026-12-15T07:15:08.383Z",
+    "captured_at": "2026-12-21T19:41:52.703Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/santa-cruz",
-    "response_sha256": "14e9fbb03bf131b4c2f8669560c0113c937769bb7482909ae69f5d90891f99d2",
+    "response_sha256": "f8d84f3a28c5ef8be0f6ee557a5055a7e29ba84273d5600ac066836949dd6050",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2053,7 +2050,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "b2d1623ee26757295b96cf0f4196e433eebb932ac6fa4da39f7f46ed77ce7d80"
+     "dom_sha256": "9b1a07f4dde28c372cf3da43a3b3dd9cf1f95bd2a3e47d882b734da71e0b069c"
     }
    },
    "last_ok": null,
@@ -2084,13 +2081,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1021,
-    "captured_at": "2026-12-15T07:15:10.252Z",
+    "captured_at": "2026-12-21T19:41:54.607Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/shasta",
-    "response_sha256": "b7c83e9914dbd4c2cd829f38145138619806febff89f75de5cc5e64b044cbf12",
+    "response_sha256": "718efde86d0e604ac5c6ebe380de8a1eefccd34c544b04d039095e1c2653f0b9",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2099,7 +2096,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "c7da5534c63b13cd13253995d93129bf5f6e97817192be916ed3ba54531fda36"
+     "dom_sha256": "bca88390aa08cb9e2e6f29faf5f40959943978c3704d7821eeec6be99f711cab"
     }
    },
    "last_ok": null,
@@ -2130,13 +2127,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1022,
-    "captured_at": "2026-12-15T07:15:11.934Z",
+    "captured_at": "2026-12-21T19:41:56.412Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/sierra",
-    "response_sha256": "dc253f11ffff5aa5a06cb6b1d143144eab5574263472d65864d4e186557f175b",
+    "response_sha256": "47bbcca1957a6c45a50d2999e02182a4cb81325c77dfb8f3b7a1eb16e3583405",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2146,7 +2143,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "d3a193d216a523b99fc8f7c1983890265342e70a91237be3051f60f517745622"
+     "dom_sha256": "23d3b36fcf4008806fc410875179d418ba012fff4a8e71caa698e56d4f5a8f98"
     }
    },
    "last_ok": null,
@@ -2177,13 +2174,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1023,
-    "captured_at": "2026-12-15T07:15:13.814Z",
+    "captured_at": "2026-12-21T19:41:58.213Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/siskiyou",
-    "response_sha256": "4d16bbcc1e50952d94119d2ccf31d33450e56f66940543f0382825fa3361cbe6",
+    "response_sha256": "8735e28f009d72d9156f56e204d35187378a447f8f6c48e62c4ded4e80e36216",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2193,7 +2190,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "fedecaac88461fa32c2003528c1fbee0bd21a07d742b437cd247ff01ec6b5033"
+     "dom_sha256": "2f44e863efc7e88875ca803c38d20750abbbb23732b4004f46c60c4cae355d00"
     }
    },
    "last_ok": null,
@@ -2224,13 +2221,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1024,
-    "captured_at": "2026-12-15T07:15:15.484Z",
+    "captured_at": "2026-12-21T19:42:00.119Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/solano",
-    "response_sha256": "48a6dbb183bca8da93b1c1955c67df9e2d9c57d9c2977cf297c0ec694e20860a",
+    "response_sha256": "52c35de12e72a3e3dbc26b17136a8aa185bb1022b4139fc2c4d6ab05edc80859",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2239,7 +2236,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "3ac35635c4cebb4bf2f1525478a79c85ca16c4f1498b34b2db33d271204c91af"
+     "dom_sha256": "6e5de208d6a0710e75306522c7b8d6f50e7e0ecb1225e51c1b2c7a35658de2b3"
     }
    },
    "last_ok": null,
@@ -2270,13 +2267,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1025,
-    "captured_at": "2026-12-15T07:15:17.164Z",
+    "captured_at": "2026-12-21T19:42:01.920Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/sonoma",
-    "response_sha256": "1c46d1504551949f80c49b4ec9665799e9de6f03d9ce25fcccc3e1947e342c94",
+    "response_sha256": "15b5b4350ceff524ea8286140cc6be795f3b6eb93cc326600120dcb5d89c291e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2285,7 +2282,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "9734b48211f89ab8c7c7524c31710f0bb1cc9faac4a86f0fc3d11f2cd8d2c533"
+     "dom_sha256": "3df9cdaafebf727156120b2f3ae982b48a05244214c6243ef4b2729826dd39ae"
     }
    },
    "last_ok": null,
@@ -2316,13 +2313,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1026,
-    "captured_at": "2026-12-15T07:15:19.033Z",
+    "captured_at": "2026-12-21T19:42:03.674Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/stanislaus",
-    "response_sha256": "f3452f821878d26c7b7d84b8e450e75ac7e81dae979e4c44600faf1d206442e6",
+    "response_sha256": "bc36b574aa40dc88a01bdb07292348ac1500b0ae0bc1a89a654a91c61ed9fa3f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2331,7 +2328,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "69431c238062436cf157202b380dc7691edeaf7e6b005a7a20feb1cd9781e4b3"
+     "dom_sha256": "666e8fb2a913f50f66d8dba4b00a5fc450701e60799d404ed55c2a80288523ec"
     }
    },
    "last_ok": null,
@@ -2362,13 +2359,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1027,
-    "captured_at": "2026-12-15T07:15:20.910Z",
+    "captured_at": "2026-12-21T19:42:05.583Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/sutter",
-    "response_sha256": "8b8c2af3d4fa235a5924eb0a156defabd3fb99eec9d4d5972461613e590d84e6",
+    "response_sha256": "8a2a71c06f68d34ae8b0f319cd16a070942ea3e14c19b232d6c56695f35a9d66",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2377,7 +2374,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "8667ebe6f062b3b3f4333d2a35f8283125d2836b95dc72a3ddeb84a5b5ea3f0a"
+     "dom_sha256": "63639b7c888fffe0b55189abf6a0d44aa08f902b5d12d55231b4661c2c2d9d30"
     }
    },
    "last_ok": null,
@@ -2408,13 +2405,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1028,
-    "captured_at": "2026-12-15T07:15:22.789Z",
+    "captured_at": "2026-12-21T19:42:07.388Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/tehama",
-    "response_sha256": "36aa9b0a7424da64128a17350e3180752d01bd5e7d93bd4b968ca4ccbde30db1",
+    "response_sha256": "e43c2c311fb4fbe90cab7bd9e19355387dcfca9e9fbf25c133fc62fb81dba2e0",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2423,7 +2420,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "44556a73b439b448274be52be82416e51e4a6a427d99653326fd77692986cec0"
+     "dom_sha256": "da7b295f25eda7b3d76bb9d58cc16ce6221fc7990f1cbc4d86c5b10d39713f8b"
     }
    },
    "last_ok": null,
@@ -2454,13 +2451,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1029,
-    "captured_at": "2026-12-15T07:15:24.444Z",
+    "captured_at": "2026-12-21T19:42:09.121Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/trinity",
-    "response_sha256": "8ff09fdf6b3bc4579bc2bf871ff9d8730d5d136cc2ae9dbed9fb4cb52456b1be",
+    "response_sha256": "9e749a8843f60789839e5f35aae927a4f07f77052a90215283621a8ab102e2be",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2470,7 +2467,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "9fd43542d466327aba3f0d69840cce2cc7db2b571d59f2e0ab301994f28f3143"
+     "dom_sha256": "28a836ce48228d877766daf7f56f7983e98c01a0f23a18ba1c2a55c8189a2ed1"
     }
    },
    "last_ok": null,
@@ -2501,13 +2498,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1030,
-    "captured_at": "2026-12-15T07:15:26.314Z",
+    "captured_at": "2026-12-21T19:42:11.030Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/tulare",
-    "response_sha256": "1bb33f1b4c634bb6485a6384a0522950c48079749356ea03456a913340113054",
+    "response_sha256": "b1d9885afe7ff1fc0d327dd95b5ad10111115d7c44413987013c5082367c2649",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2516,7 +2513,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "715ce5f67c97d29acd8f25cefd6456c269b1958d5b4e13acffd51cdfc5ad2366"
+     "dom_sha256": "0a756333f5fdad6faaab0e474bb19658c131bcdc12507f030751e8577dd81a4b"
     }
    },
    "last_ok": null,
@@ -2547,13 +2544,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1031,
-    "captured_at": "2026-12-15T07:15:27.968Z",
+    "captured_at": "2026-12-21T19:42:12.815Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/tuolumne",
-    "response_sha256": "a0b4966e4b4ab9a20f1c70bb7d5fbe76a787ae059a87971856da8bd535aa8adb",
+    "response_sha256": "3bb5b7b96ff79bfe4b491f86c8cb00ea3e2911abc631afd81f320a4e411565cc",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2562,7 +2559,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "f9327770a6a5406796e95b932589848900926d83f2f792489970ef6f75c56c71"
+     "dom_sha256": "f7cd1dc31aca3a9e078ba388aced113f4f03facdd014d4d0534ef32a987eacb6"
     }
    },
    "last_ok": null,
@@ -2593,13 +2590,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1032,
-    "captured_at": "2026-12-15T07:15:29.640Z",
+    "captured_at": "2026-12-21T19:42:14.579Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/ventura",
-    "response_sha256": "2330b8fe452ac81490778cda8d1fe1b77dcd5b76d1dcf088504cfc37c45624d5",
+    "response_sha256": "1c9fca7283fbd7d06ddf08c491097172436d6ba92821af46e007e26f75b58f4e",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2608,7 +2605,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "d6a514af274dd18b26d55d264c2e883dfb8d104a174e369ed02f3c66e8933a93"
+     "dom_sha256": "db071f3bb10e97f8678eff61132d302d4989d8f25672f1d77763e7f075f98c67"
     }
    },
    "last_ok": null,
@@ -2639,13 +2636,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1033,
-    "captured_at": "2026-12-15T07:15:31.314Z",
+    "captured_at": "2026-12-21T19:42:16.488Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/yolo",
-    "response_sha256": "dd50c5a5d5c0997e55d9140ae170f9c28d5e2c1cfb72a09e06a32d856b86f8ca",
+    "response_sha256": "e7c2c623aae33e4f9d6117e3f1851528136a1ba6a94aae260f4a203b96c352b3",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2654,7 +2651,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "0314bca9b71d8a417e9e91003f59b87770e92135c2f46443340b23090b06e68c"
+     "dom_sha256": "bac45b7d7c41d56fbf31d06b11e84ef7373832ecebdfa993c6e57094048247c5"
     }
    },
    "last_ok": null,
@@ -2685,13 +2682,13 @@
     "org_host": "reformcalifornia.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 1034,
-    "captured_at": "2026-12-15T07:15:33.174Z",
+    "captured_at": "2026-12-21T19:42:18.304Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.reformcalifornia.org/voter-guides/yuba",
-    "response_sha256": "d44df2196ff2af7f22f9225138d9f0ae70761b459614190e88bf051761a6c624",
+    "response_sha256": "8f14cc076e1af8f3a1633c95a80254692752bad79cfd76c558c8b9664719f29b",
     "bytes": "public",
     "claims": [
      "captured",
@@ -2700,7 +2697,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "c5907284fee99ce214dcf8857904ace8f52dd8dbc6c378c238245cbd6ed6c411"
+     "dom_sha256": "faeab9530329486fc7d85ea79e9d7dfa3d2a26c05b5644fe4a927c6343e4c2ef"
     }
    },
    "last_ok": null,

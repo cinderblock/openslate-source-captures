@@ -1,0 +1,75 @@
+HTTP/1.1 200 OK
+Cache-Control: no-store
+Content-Type: text/html; charset=utf-8
+Date: Mon, 21 Dec 2026 19:42:00 GMT
+Expires: Mon, 21 Dec 2026 19:42:00 GMT
+Server: Google Frontend
+Set-Cookie: GAESA=CrIBMDA1ODkyNTdlYmM2ODZkMDFlN2NjMThhOGFkOGNmNzQzMGYyNjUwM2JlZDhiZGY0N2JiMTQ5ZjJlZWE3Zjk2Y2UzMzYzYzY4YTgzNTg2YzgzY2E3OTViZmEwODhjNjIxYjcyMmE4Zjg0ZTkzMzljZDEyODJiOTAxMWI2ZGY5YWZiNmZiZjM2Yzg2Mzg0OWU3OWZkNjRlMTg2NjU0YmU1MjE0NzQ2Zjc2MTg1OTBjNmMxZhC2kYDRqTQ; expires=Wed, 20-Jan-2027 19:42:00 GMT; path=/
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Via: 1.1 google
+Alt-Svc: h3=":443"; ma=2592000
+Connection: close
+Transfer-Encoding: chunked
+
+da7
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <script>
+      (() => {
+        let preference = "system";
+        try {
+          const saved = localStorage.getItem("rc-theme-preference");
+          if (saved === "light" || saved === "dark") preference = saved;
+        } catch {}
+        let dark = preference === "dark";
+        if (preference === "system") {
+          try { dark = typeof matchMedia === "function" && matchMedia("(prefers-color-scheme: dark)").matches; }
+          catch { dark = false; }
+        }
+        document.documentElement.classList.add("rc-js");
+        document.documentElement.classList.toggle("dark", dark);
+        document.documentElement.style.colorScheme = dark ? "dark" : "light";
+      })();
+    </script>
+    <style>.rc-js .rc-ssr-fallback{display:none}</style>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script type="module" crossorigin src="/assets/index-ByL6NsfU.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-HZgIPuXu.css">
+  <title>Solano County | Reform California</title>
+<meta name="description" content="Reform California is waging the fight to take back California from high cost of living, excessive taxes, government corruption.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://reformcalifornia.replit.app/voter-guides/solano">
+<meta property="og:title" content="Solano County | Reform California">
+<meta property="og:description" content="Reform California is waging the fight to take back California from high cost of living, excessive taxes, government corruption.">
+<meta property="og:image" content="https://reformcalifornia.replit.app/source/1a639e11a58763.png">
+<meta property="og:url" content="https://reformcalifornia.replit.app/voter-guides/solano">
+<meta property="og:site_name" content="Reform California">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Solano County | Reform California">
+<meta name="twitter:description" content="Reform California is waging the fight to take back California from high cost of living, excessive taxes, government corruption.">
+<meta name="twitter:image" content="https://reformcalifornia.replit.app/source/1a639e11a58763.png">
+<meta name="twitter:url" content="https://reformcalifornia.replit.app/voter-guides/solano">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","headline":"Solano County","name":"Solano County","description":"Reform California is waging the fight to take back California from high cost of living, excessive taxes, government corruption.","image":"https://reformcalifornia.replit.app/source/1a639e11a58763.png","url":"https://reformcalifornia.replit.app/voter-guides/solano","publisher":{"@type":"Organization","name":"Reform California","url":"https://reformcalifornia.replit.app"},"datePublished":"2026-11-19"}</script>
+</head>
+  <body>
+    <div id="root"><main class="rc-ssr-fallback"><article><h1>Solano County</h1><section><p><strong>District 4:</strong></p><p><strong>District 7:</strong></p><p><strong>District 8:</strong></p></section></article></main></div>
+  <script src="https://i.replit.com/script.js" async="" data-website-id="9190b0b4-1d4e-4c15-b94d-c827257136d9"></script></body>
+<
+7
+/html>
+
+0
+

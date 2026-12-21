@@ -37,7 +37,8 @@
    "2026-11-23T2148Z",
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
-   "2026-12-15T0710Z"
+   "2026-12-15T0710Z",
+   "2026-12-21T1937Z"
   ]
  },
  "sources": [
@@ -50,13 +51,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 857,
-    "captured_at": "2026-12-15T07:13:35.376Z",
+    "captured_at": "2026-12-21T19:40:15.846Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/candidates/",
-    "response_sha256": "01de7beb33caacb01883f2df2ad57472b7581c4dbef1931a9baa9a5b96d49b47",
+    "response_sha256": "ed4aa8015c37cc7744fc08f134ac75e284d960683ee4cbd301901488a05df1b5",
     "bytes": "public",
     "claims": [
      "captured",
@@ -88,13 +89,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 858,
-    "captured_at": "2026-12-15T07:13:37.493Z",
+    "captured_at": "2026-12-21T19:40:17.755Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/faq/",
-    "response_sha256": "3311394807151b362b211d1a3c09d3b618e40e6fdcc3e30c42419e3a2d535ae4",
+    "response_sha256": "e2ee13566248c6e95adf09a9fb02768789b7b97e5f0abe5580fc0028a258bd4d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -125,13 +126,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 205,
-    "captured_at": "2026-12-15T07:11:17.359Z",
+    "captured_at": "2026-12-21T19:37:38.701Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=federal&offset=0&limit=100",
-    "response_sha256": "cb9c0964e9013fed496edfdaae3060cf5aa159791b3debb6e89bd92c055ed221",
+    "response_sha256": "d9b6fb3a189d00583addffdcdff0cf0fefa14fac17f60d253ae995a9a669f47c",
     "bytes": "public",
     "claims": [
      "captured",
@@ -167,13 +168,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 207,
-    "captured_at": "2026-12-15T07:11:21.196Z",
+    "captured_at": "2026-12-21T19:37:42.532Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=state&offset=0&limit=100",
-    "response_sha256": "1cb35e5a3c5dff8d1161ee15375d6624bef3474e1e3d9d453543cffb6823f438",
+    "response_sha256": "9acdbfd1711e5ef89dff043378b49f06f2db33e5c3c2e74aed24e390a0f1e003",
     "bytes": "public",
     "claims": [
      "captured",
@@ -183,12 +184,13 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261030232258id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=state&offset=0&limit=100",
-    "timestamp": "20261030232258",
-    "digest": "JCVNIGSFAGXYZJTC4UNWYVXLWWJKIPZS",
+    "url": "https://web.archive.org/web/20261216062031id_/https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=state&offset=0&limit=100",
+    "timestamp": "20261216062031",
+    "digest": "WMRIOQROYBS2RMP4MTKVN5P7UTKGX3QG",
+    "origin": "requested",
     "statements": {
      "found": 0,
-     "of": 7
+     "of": 8
     }
    },
    "derivation": {
@@ -208,13 +210,13 @@
     "org_host": "everytown.org"
    },
    "latest": {
-    "run": "2026-12-15T0710Z",
+    "run": "2026-12-21T1937Z",
     "index": 206,
-    "captured_at": "2026-12-15T07:11:19.361Z",
+    "captured_at": "2026-12-21T19:37:40.680Z",
     "status": 200,
     "error": null,
     "final_url": "https://gunsensevoter.org/wp-json/heliotrope/v1/candidates/search?state=CA&year=2026&office_level=local&offset=0&limit=100",
-    "response_sha256": "e7d4b54da84bf23e878fc6b53f0790f5883ed568aaf38ff15b08d4afdd2dd82e",
+    "response_sha256": "93fae5be8877307589ec341e2bd09f22acc4990d5108c3976b3761ef16af21b5",
     "bytes": "public",
     "claims": [
      "captured",
