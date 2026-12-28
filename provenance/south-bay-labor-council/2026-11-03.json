@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "southbaylabor.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1150,
-    "captured_at": "2026-12-21T19:52:04.614Z",
+    "captured_at": "2026-12-28T20:41:02.438Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.southbaylabor.org/2026_endorsements",
-    "response_sha256": "4008ed7814138532f819234ef045b47c51b8b826376db9cf484ebd4fd48efbe6",
+    "response_sha256": "655ae08d2e7c09de74b10ad7ab08b09e14d8faebe3b727f54b76011f1fa83ecc",
     "bytes": "public",
     "claims": [
      "captured",
@@ -109,13 +110,13 @@
     "org_host": "southbaylabor.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1071,
-    "captured_at": "2026-12-21T19:51:27.277Z",
+    "captured_at": "2026-12-28T20:40:41.209Z",
     "status": 403,
     "error": null,
     "final_url": "https://www.sanbenitocounty-ca-cre.gov/home/showpublisheddocument/16343/639237846936770000",
-    "response_sha256": "9d1af5a7ba3a8aff2b34cc28d62fb329ec4b65825541c1b8a07f4f3e3ac2ef51",
+    "response_sha256": "9c7f6ef5988a1ce101b44350b85528f795a4dfe93134e8739c5de1897d6fe345",
     "bytes": "public",
     "claims": [
      "captured",
@@ -124,7 +125,12 @@
     ]
    },
    "last_ok": null,
-   "archived": null,
+   "archived": {
+    "url": "https://web.archive.org/web/20261216060515id_/https://www.sanbenitocounty-ca-cre.gov/home/showpublisheddocument/16343/639237846936770000",
+    "timestamp": "20261216060515",
+    "digest": "NILWQPFMCUD5OJHF7W5CFNKBWI7LEDKR",
+    "origin": "existing"
+   },
    "derivation": {
     "kind": "not-checkable",
     "exact": 0,

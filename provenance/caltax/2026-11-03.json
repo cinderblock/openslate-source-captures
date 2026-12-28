@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "caltax.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 76,
-    "captured_at": "2026-12-21T19:37:14.192Z",
+    "captured_at": "2026-12-28T20:26:49.629Z",
     "status": 200,
     "error": null,
     "final_url": "https://caltax.org/",
-    "response_sha256": "34f8fca0d4c4daecaf0b946d4bbcc4901e041f161d1fbe71cb8b9427cb59a068",
+    "response_sha256": "2447f827990961ec54b6770681f285dcf12456f889ed99c69ca8d8173472a5c2",
     "bytes": "public",
     "claims": [
      "captured",
@@ -67,10 +68,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101142818id_/https://caltax.org/",
-    "timestamp": "20261101142818",
-    "digest": "7EU4YRJSVOQIMXWX4RW4RDHCYVSMDKO4",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261219185512id_/https://caltax.org/",
+    "timestamp": "20261219185512",
+    "digest": "OLSFWUYEOOAV5DBLNFXC33KXCISGXKQC"
    },
    "derivation": {
     "kind": "anchored",
@@ -89,13 +89,13 @@
     "org_host": "caltax.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 77,
-    "captured_at": "2026-12-21T19:37:15.812Z",
+    "captured_at": "2026-12-28T20:26:51.414Z",
     "status": 200,
     "error": null,
     "final_url": "https://caltax.org/wp-content/uploads/2026/10/2026-CalTax-Voters-Guide-Letter-Detailed-scaled.png",
-    "response_sha256": "5fd1cec1b996c08aad53c3ce0fd621a846558d5d6d95814e8852d0bd5204f930",
+    "response_sha256": "a96fd8fd560de7dcb2e40f877b375872d43825141cdd6fec092b84c22acdfe8d",
     "bytes": "public",
     "claims": [
      "captured",
@@ -105,10 +105,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101142831id_/https://caltax.org/wp-content/uploads/2026/10/2026-CalTax-Voters-Guide-Letter-Detailed-scaled.png",
-    "timestamp": "20261101142831",
-    "digest": "M5LU7QAUK7JG2BLA4FBI3KIXNT6STNGD",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261104142032id_/https://caltax.org/wp-content/uploads/2026/10/2026-CalTax-Voters-Guide-Letter-Detailed-scaled.png",
+    "timestamp": "20261104142032",
+    "digest": "M5LU7QAUK7JG2BLA4FBI3KIXNT6STNGD"
    },
    "derivation": {
     "kind": "not-checkable",

@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 546,
-    "captured_at": "2026-12-21T19:38:56.251Z",
+    "captured_at": "2026-12-28T20:28:22.087Z",
     "status": 200,
     "error": null,
     "final_url": "https://sfendorsements.com/",
-    "response_sha256": "a2da68be59015867a4bacfa94e97653e3f70378bd16e7a96b839e855b05b3057",
+    "response_sha256": "306cb4a78dd582b59b6aea95f14940fc765acd2dd217f28043f5eafe5baa0567",
     "bytes": "public",
     "claims": [
      "captured",
@@ -93,13 +94,13 @@
     "org_host": null
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 856,
-    "captured_at": "2026-12-21T19:40:15.534Z",
+    "captured_at": "2026-12-28T20:29:42.347Z",
     "status": 200,
     "error": null,
     "final_url": "https://gitlab.com/peterxu/sf-endorsements",
-    "response_sha256": "1230ea6940e10eeaa1a668e54111f73bc94ff29b1c24a15a15799d4c556aca1e",
+    "response_sha256": "63ed80bcffc7b4b35db0e422ab9c041b15539a2c7656284b7698a595b3270b7b",
     "bytes": "public",
     "claims": [
      "captured",
@@ -108,7 +109,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "1d50c54223a234f728cbf98fb94947100e64bdb8a9ac44913efcbf2e1e718d4c"
+     "dom_sha256": "46cf65e7717ae32847595847b847c80ed8e693743e802c7adeba06f2bb186d99"
     }
    },
    "last_ok": null,

@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,29 +52,13 @@
     "org_host": "sacdems.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1070,
-    "captured_at": "2026-12-21T19:52:09.529Z",
-    "status": null,
-    "error": "timeout: no data",
-    "final_url": "https://www.sacdems.org/endorsements/",
-    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-15T0710Z",
-    "index": 1070,
-    "captured_at": "2026-12-15T07:14:04.847Z",
+    "captured_at": "2026-12-28T20:30:11.361Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.sacdems.org/endorsements/",
-    "response_sha256": "970034d7233f5238a9d72f3c91ffac7ce6eb8e823d0f6b31511acbb07ee498fd",
+    "response_sha256": "1f109def94e7e3876ba33fdc73197d8a672314cfd6d03235f5a2610aca256c2f",
     "bytes": "public",
     "claims": [
      "captured",
@@ -82,11 +67,11 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031003612id_/https://www.sacdems.org/endorsements/",
-    "timestamp": "20261031003612",
-    "digest": "W64KRJXDGZC2IQ63ILLMNDYZE6BC4SF7",
-    "origin": "requested",
+    "url": "https://web.archive.org/web/20261222200420id_/https://www.sacdems.org/endorsements/",
+    "timestamp": "20261222200420",
+    "digest": "YAUON62HVSO5HJCHSVGCM6SMUK4TFQO2",
     "statements": {
      "found": 71,
      "of": 71

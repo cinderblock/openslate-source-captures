@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,6 +52,22 @@
     "org_host": "churchimpact.org"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 85,
+    "captured_at": "2026-12-28T20:41:06.839Z",
+    "status": null,
+    "error": "timeout: no data",
+    "final_url": "https://churchimpact.org/wp-content/uploads/2026/09/CA-2026-Ballot-Guide.pdf",
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci",
+     "independently-archived"
+    ]
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 85,
     "captured_at": "2026-12-21T19:37:23.391Z",
@@ -66,7 +83,6 @@
      "independently-archived"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261101142907id_/https://churchimpact.org/wp-content/uploads/2026/09/CA-2026-Ballot-Guide.pdf",
     "timestamp": "20261101142907",
@@ -94,6 +110,21 @@
     "org_host": "churchimpact.org"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 84,
+    "captured_at": "2026-12-28T20:40:35.337Z",
+    "status": null,
+    "error": "timeout: no data",
+    "final_url": "https://churchimpact.org/index.php/2026/09/08/ca-church-impacts-recommendations-for-november-2026-ballot-propositions/",
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": "withheld",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ]
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 84,
     "captured_at": "2026-12-21T19:37:20.526Z",
@@ -108,7 +139,6 @@
      "witnessed-by-public-ci"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261101142850id_/https://churchimpact.org/index.php/2026/09/08/ca-church-impacts-recommendations-for-november-2026-ballot-propositions/",
     "timestamp": "20261101142850",
@@ -132,13 +162,13 @@
     "org_host": "churchimpact.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 209,
-    "captured_at": "2026-12-21T19:37:41.000Z",
+    "captured_at": "2026-12-28T20:27:15.675Z",
     "status": 200,
     "error": null,
     "final_url": "https://i0.wp.com/churchimpact.org/wp-content/uploads/2026/09/Democracy.png?resize=300%2C300&ssl=1",
-    "response_sha256": "cb4de55438415bc701ddf74de406876748e922f86f036ce41db95f6e270abd0f",
+    "response_sha256": "d9cb6780e16e17ebb7fb1c7bdedd2438590db9883dfe8f9649c6a7ce2026b795",
     "bytes": "public",
     "claims": [
      "captured",
@@ -148,8 +178,8 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101142851id_/https://i0.wp.com/churchimpact.org/wp-content/uploads/2026/09/Democracy.png?resize=300%2C300&ssl=1",
-    "timestamp": "20261101142851",
+    "url": "https://web.archive.org/web/20261101142902id_/https://i0.wp.com/churchimpact.org/wp-content/uploads/2026/09/Democracy.png?resize=300%2C300&ssl=1",
+    "timestamp": "20261101142902",
     "digest": "67FJONZAUYRF6SUAQQ7UGY5PKAHTLL6M",
     "origin": "existing"
    },
@@ -171,13 +201,13 @@
     "org_host": "churchimpact.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 210,
-    "captured_at": "2026-12-21T19:37:42.699Z",
+    "captured_at": "2026-12-28T20:27:17.344Z",
     "status": 200,
     "error": null,
     "final_url": "https://i0.wp.com/churchimpact.org/wp-content/uploads/2026/09/Vote-Voice.jpeg?resize=393%2C508&ssl=1",
-    "response_sha256": "6ab197256c63db99404415b975d2cfdea50692d5efb19cd0626640a5d5d1a018",
+    "response_sha256": "f4799f1c45442c5b8e98e85c71b2addaa76678eb8241d2aef0ebd3695f1404be",
     "bytes": "public",
     "claims": [
      "captured",

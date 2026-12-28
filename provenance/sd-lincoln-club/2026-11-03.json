@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,29 +52,13 @@
     "org_host": "sdlincolnclub.com"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 539,
-    "captured_at": "2026-12-21T19:51:20.029Z",
-    "status": null,
-    "error": "AggregateError: ",
-    "final_url": "https://sdlincolnclub.com/endorsement-committee/",
-    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "bytes": "withheld",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-15T0710Z",
-    "index": 539,
-    "captured_at": "2026-12-15T07:12:16.446Z",
+    "captured_at": "2026-12-28T20:28:19.000Z",
     "status": 200,
     "error": null,
     "final_url": "https://sdlincolnclub.com/endorsement-committee/",
-    "response_sha256": "c8376bfb68888bfa29909b3e80be990862ca64be83b51a237b22a3b7883345b1",
+    "response_sha256": "331e230740f0e29a907d5524c40d68f06d7ed2adc323f70bd8be6e6cafe7bf23",
     "bytes": "public",
     "claims": [
      "captured",
@@ -82,6 +67,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261216061909id_/https://sdlincolnclub.com/endorsement-committee/",
     "timestamp": "20261216061909",
@@ -109,13 +95,13 @@
     "org_host": "sdlincolnclub.com"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 152,
-    "captured_at": "2026-12-21T19:37:28.767Z",
+    "captured_at": "2026-12-28T20:27:04.549Z",
     "status": 200,
     "error": null,
     "final_url": "https://drive.google.com/file/d/1e_b4fKKa0L0pSywFKOb4v291Obu1sbS_/view?usp=sharing",
-    "response_sha256": "ee78bd26ad5461d25845bb84614eeed61d6a7d751ac7d03b005b9497d0fda621",
+    "response_sha256": "b90407e52871b4eaa9fe6a643a665f809f7c3446b6f8fba5eb69b0c2e26fa7e4",
     "bytes": "public",
     "claims": [
      "captured",
@@ -124,7 +110,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "674d835b2ac1947754749d6f340f2221b1d3bfc336c0fb97c4eea35ba511d7b9"
+     "dom_sha256": "d777ae7e545d657b65ce8afee6d3f09b6af27cdf9e898ce7f2f454835ae6f2c0"
     }
    },
    "last_ok": null,

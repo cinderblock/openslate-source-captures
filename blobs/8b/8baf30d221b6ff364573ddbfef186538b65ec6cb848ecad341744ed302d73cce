@@ -1,0 +1,61 @@
+HTTP/1.1 202 Accepted
+Server: CloudFront
+Date: Mon, 28 Dec 2026 20:41:07 GMT
+Content-Length: 2415
+Connection: close
+x-amzn-waf-action: challenge
+Cache-Control: no-store, max-age=0
+Content-Type: text/html; charset=UTF-8
+Access-Control-Allow-Origin: *
+Access-Control-Max-Age: 86400
+Access-Control-Allow-Methods: OPTIONS,GET,POST
+Access-Control-Expose-Headers: x-amzn-waf-action
+X-Cache: Error from cloudfront
+Via: 1.1 8af7e76489ae9222af2304e63d2c0520.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: HIO52-P4
+X-Amz-Cf-Id: SbdLu3tM-irxnZ2t8nf94it04cYFAhuljpoUxCC6Lg7oF_IaxSxjVw==
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AG/lCCcKeXjqB3EXpv2xXVGAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMIxde2senTDUFmCT1AgEQgDtKX2zWr5ayoaPCVMfH/iEzuL8K+Q8fkutVmAVuoDTUrppIKh1+cO3BuNwbOc2084auOhLaz7nvkh/K7w==",
+          "iv":"D57JYgGlTgAAFN0U",
+          "context":"/kcev23dxPOA1EYgrjqbIFt3gFMakfyLf/vRp/dFEYKqiH2MRZtQ2C1INfnEzCSIL6TcdUx2sbtW0DVdBGcU1VRJ+AolPeW6LkzztfH1HXDGPopScw//Qtf3j1gPsaQYN9IwGZ8TFNceQv1BuPdvgYbZYkQLi4H/mbjhOuJzKqJeWTDdOsN7jNn3oZ/2UiSZD6Sok8VEz83JwrVyiba+Ubd1RgC+zl+6iyodA610L+FR0MUPMw8mvX5nyuRarH8YEHGWl7EXVAGPBLdzpexBmMIaBxx17Ypk3ywAhxdXckoysiTM49xnHKALRokd7fzmBunnv9uY2hT4GugAQofLBAMm/WYbLpY9+YvVCHkSLwpBDZZPbc5wHlqbWrq4m6Ge0nVxegR5F/x3oZQ2WPh5Vl9GokDT4wPjdACSvTrJyBjleecQYLoosfW6kfldslGgqctSpoRFVVNk2g/OfuDtB63oPjklYoOJrGqsoCNmYvOKwcREM/cT2GHoRz1dhsr6E8Xf0mK5QdMruf2fsznKdAdU41glNJL+E08tdHRQsidfsWlNE6h4K8SnffNdl9y7UMHBI5iXu5W4q+1GGBpFJ/38OMMO+WPWpkcGFA18QyNHg5gOelV50NLBaLWkGNSs0w+ZcCb5RWfF7c5JPQI7ZErXmA7N0Pa7Yh24YzNBhsTLNPsGBpBqMi3bbyhwtp2AWQNHSl/OG90c96YVU4vGfsakA9W/Mds8hCgw20ge7Wr5uUZTdcHhc++EyRkYN/0tBWMPNH6rVoCanyg03IEEl3RSCldCsQ=="
+};
+    </script>
+    <script src="https://2ef0668df1ec.c9d8fe42.us-west-2.token.awswaf.com/2ef0668df1ec/0ffc2f058e99/9460be2bab9e/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>

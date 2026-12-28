@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,6 +52,25 @@
     "org_host": "sf.gov"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 1111,
+    "captured_at": "2026-12-28T20:41:25.174Z",
+    "status": 202,
+    "error": null,
+    "final_url": "https://www.sf.gov/reports--candidates-nov-3-2026-general-election",
+    "response_sha256": "f9ba5677dc428e0faafec14c5f7e1baddf40ea8c4ef5c13df557bc89af7a0091",
+    "bytes": "public",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ],
+    "rendered": {
+     "status": 200,
+     "dom_sha256": "ec8a0bd6f5635ca6ed5ec67bb8c4f65b885956ba33c49ddf03a6c847df4f4e0f"
+    }
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 1111,
     "captured_at": "2026-12-21T19:41:21.158Z",
@@ -69,7 +89,6 @@
      "dom_sha256": "785c446c48f99c7a40bf146d817ccfeaa4cc7a6383c3fb07bbfcf7881466e9ab"
     }
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261104075638id_/https://www.sf.gov/candidates-november-3-2026-general-election",
     "timestamp": "20261104075638",
@@ -93,6 +112,25 @@
     "org_host": "sf.gov"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 1109,
+    "captured_at": "2026-12-28T20:40:48.631Z",
+    "status": 202,
+    "error": null,
+    "final_url": "https://www.sf.gov/qualified-ballot-measures",
+    "response_sha256": "88519782cb792eb1cd63f1e81216d31fc329800549f54396d21d3698ef03927e",
+    "bytes": "public",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ],
+    "rendered": {
+     "status": 200,
+     "dom_sha256": "7f27ae9bfc5f7aa7d7d2545403e029e9fad2790d0ccf4a6ad6c64495d5ae4526"
+    }
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 1109,
     "captured_at": "2026-12-21T19:41:17.754Z",
@@ -111,7 +149,6 @@
      "dom_sha256": "1263d5e89f8cd2b18d3a384a0a2831839993bac5d079e76ae460104356988c02"
     }
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031004705id_/https://www.sf.gov/qualified-ballot-measures",
     "timestamp": "20261031004705",
@@ -135,6 +172,25 @@
     "org_host": "sf.gov"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 1110,
+    "captured_at": "2026-12-28T20:41:06.979Z",
+    "status": 202,
+    "error": null,
+    "final_url": "https://www.sf.gov/ranked-choice-voting",
+    "response_sha256": "8baf30d221b6ff364573ddbfef186538b65ec6cb848ecad341744ed302d73cce",
+    "bytes": "public",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci"
+    ],
+    "rendered": {
+     "status": 200,
+     "dom_sha256": "f65356b5044d4e0024e95e276cbcade3cbfe43aa5cf63de6db6955bf3fb0e5cd"
+    }
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 1110,
     "captured_at": "2026-12-21T19:41:19.323Z",
@@ -153,7 +209,6 @@
      "dom_sha256": "781dd537d5ec692fbcb1d603a1b06756451c21bbcb4bf31b46b16c79f79e1476"
     }
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261103192737id_/https://www.sf.gov/ranked-choice-voting",
     "timestamp": "20261103192737",

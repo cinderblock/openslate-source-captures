@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "sierraclub.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1133,
-    "captured_at": "2026-12-21T19:41:34.655Z",
+    "captured_at": "2026-12-28T20:30:43.396Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.sierraclub.org/redwood/endorsements",
-    "response_sha256": "0c17740787bfe1b1d9f1b4ffcc140722bda10975761abc1d0885e5e81d841a5c",
+    "response_sha256": "1c9fb06f9bbda534c23fcd7b01cf8afa897a77bf1de84e8ee3714cf4a4cd7b65",
     "bytes": "public",
     "claims": [
      "captured",
@@ -67,7 +68,7 @@
     ],
     "rendered": {
      "status": 200,
-     "dom_sha256": "24ddcc51e6bf5d9d49f5dee842c0fa6f626ce2a6ded0bab44d6710109b10542c"
+     "dom_sha256": "4096a13e592b1c8f8264e725eeaca3ffe4c0d88ae7ada2cb367e576e67ad1e00"
     }
    },
    "last_ok": null,

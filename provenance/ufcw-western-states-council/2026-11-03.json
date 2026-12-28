@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,29 +52,13 @@
     "org_host": "ufcwwest.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1166,
-    "captured_at": "2026-12-21T19:52:34.165Z",
-    "status": 202,
-    "error": null,
-    "final_url": "https://www.ufcwwest.org/ufcwvotes/",
-    "response_sha256": "2d994d5f0cd5e249878854b0368040b18b49f6a8ebb5df73532cc15244887db7",
-    "bytes": "public",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-15T0710Z",
-    "index": 1166,
-    "captured_at": "2026-12-15T07:15:14.445Z",
+    "captured_at": "2026-12-28T20:31:08.223Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.ufcwwest.org/ufcwvotes/",
-    "response_sha256": "ccbf6a14273e88eff431c3b813b3407750bba32f071207ac3e763e6db66d171d",
+    "response_sha256": "45f2ab9ee06f1ad6d4023790e62a58c2941b2471389067320a8b11819df2d0cc",
     "bytes": "public",
     "claims": [
      "captured",
@@ -82,6 +67,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261031103634id_/https://www.ufcwwest.org/ufcwvotes/",
     "timestamp": "20261031103634",

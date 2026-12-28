@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "ca.lp.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 40,
-    "captured_at": "2026-12-21T19:37:04.518Z",
+    "captured_at": "2026-12-28T20:26:45.134Z",
     "status": 200,
     "error": null,
     "final_url": "https://ca.lp.org/ballot-propositions/",
-    "response_sha256": "0c1f7faefac526a4476d9660852ca1f6454acbda875aaae59a0ac04006af48bb",
+    "response_sha256": "936e02881c7910116cb663aac3000ba9410795ef57bcd48c9bb4d834bc93c4d8",
     "bytes": "public",
     "claims": [
      "captured",
@@ -67,10 +68,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101142637id_/https://ca.lp.org/ballot-propositions/",
-    "timestamp": "20261101142637",
-    "digest": "NVZJW7AL6RDSCFBKEMAMI72YQUTPIIQZ",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261101142701id_/https://ca.lp.org/ballot-propositions/",
+    "timestamp": "20261101142701",
+    "digest": "NVZJW7AL6RDSCFBKEMAMI72YQUTPIIQZ"
    },
    "derivation": {
     "kind": "anchored",
@@ -89,13 +89,13 @@
     "org_host": "ca.lp.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 41,
-    "captured_at": "2026-12-21T19:37:06.276Z",
+    "captured_at": "2026-12-28T20:26:46.955Z",
     "status": 200,
     "error": null,
     "final_url": "https://ca.lp.org/candidates/",
-    "response_sha256": "a097ee365058b3a0583351fb782f103bcda0db1a2695cded77d27106027f575c",
+    "response_sha256": "3efc6b05edf1658466510b97fc1f26b5ca5a06b87e24c25293b8c49f003d1732",
     "bytes": "public",
     "claims": [
      "captured",
@@ -106,10 +106,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261101142649id_/https://ca.lp.org/candidates/",
-    "timestamp": "20261101142649",
+    "url": "https://web.archive.org/web/20261101142651id_/https://ca.lp.org/candidates/",
+    "timestamp": "20261101142651",
     "digest": "ONSLDQBIPRK4KLVTMM6AMKD35VPIC6UL",
-    "origin": "requested",
     "statements": {
      "found": 2,
      "of": 2

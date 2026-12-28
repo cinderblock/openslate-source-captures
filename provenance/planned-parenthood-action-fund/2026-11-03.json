@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,6 +52,22 @@
     "org_host": "plannedparenthoodaction.org"
    },
    "latest": {
+    "run": "2026-12-28T2026Z",
+    "index": 935,
+    "captured_at": "2026-12-28T20:40:40.369Z",
+    "status": 403,
+    "error": null,
+    "final_url": "https://www.plannedparenthoodaction.org/endorsements",
+    "response_sha256": "e20278b19b419cd1f30d3768bdfa3d0afbc6088dfe297385be5fbc20c8092863",
+    "bytes": "public",
+    "claims": [
+     "captured",
+     "time-stamped",
+     "witnessed-by-public-ci",
+     "independently-archived"
+    ]
+   },
+   "last_ok": {
     "run": "2026-12-21T1937Z",
     "index": 935,
     "captured_at": "2026-12-21T19:40:31.214Z",
@@ -66,7 +83,6 @@
      "independently-archived"
     ]
    },
-   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261202111928id_/https://www.plannedparenthoodaction.org/endorsements",
     "timestamp": "20261202111928",

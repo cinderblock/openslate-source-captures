@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "sos.ca.gov"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 191,
-    "captured_at": "2026-12-21T19:37:33.111Z",
+    "captured_at": "2026-12-28T20:27:08.212Z",
     "status": 200,
     "error": null,
     "final_url": "https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/cert-list-candidates.pdf",
-    "response_sha256": "24dbbabc742fa0200ea382d69f6d67b8c06f2bca1c39c6f9718ece8ef7eb6ac6",
+    "response_sha256": "b0e47ce481dd9cac8153b22274482293bb7b79e30186b681866ac806f77f949e",
     "bytes": "release",
     "claims": [
      "captured",
@@ -89,13 +90,13 @@
     "org_host": "sos.ca.gov"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1149,
-    "captured_at": "2026-12-21T19:41:43.863Z",
+    "captured_at": "2026-12-28T20:30:42.582Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.sos.ca.gov/elections/ballot-measures/qualified-ballot-measures",
-    "response_sha256": "6563ceb04d1e97b76aa496b96fba581d1331fe34acd570bce4d2b473a5fbe4e7",
+    "response_sha256": "920a2e3aaf4d36e629523a832d9543169f37a77dff19d661320724d331a4c047",
     "bytes": "public",
     "claims": [
      "captured",

@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "sandiegouniontribune.com"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 1074,
-    "captured_at": "2026-12-21T19:41:05.672Z",
+    "captured_at": "2026-12-28T20:30:20.643Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.sandiegouniontribune.com/news/politics/",
-    "response_sha256": "74e7feb3385e756bfee101ced801c3ab3b55530675d21b4c8b0cf6ca35213283",
+    "response_sha256": "ecd1a494334595bc5bca2a1d541e9f15be957310a722a72a03ec254d52da3168",
     "bytes": "withheld",
     "claims": [
      "captured",
@@ -67,10 +68,9 @@
    },
    "last_ok": null,
    "archived": {
-    "url": "https://web.archive.org/web/20261031003813id_/https://www.sandiegouniontribune.com/news/politics/",
-    "timestamp": "20261031003813",
-    "digest": "KEFU5H4NB5KD32PTTLWLGTK5TFJE7WE5",
-    "origin": "requested"
+    "url": "https://web.archive.org/web/20261221121755id_/https://www.sandiegouniontribune.com/news/politics/",
+    "timestamp": "20261221121755",
+    "digest": "HSUYZURBWGQOS7XVBM5644MAIOHDTL7J"
    },
    "derivation": {
     "kind": "anchored",

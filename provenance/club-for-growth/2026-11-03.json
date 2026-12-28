@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,13 +52,13 @@
     "org_host": "clubforgrowth.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 830,
-    "captured_at": "2026-12-21T19:40:16.663Z",
+    "captured_at": "2026-12-28T20:29:31.968Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.clubforgrowth.org/elections/pac-endorsed-candidates/",
-    "response_sha256": "013f175007d2274dcd191abaea437598b44964628debf4711bb043ae63c9e454",
+    "response_sha256": "3af78f3e556cfaeccaed8aafdcbed179c6809d825d4eae5f9e331d59c1b22db2",
     "bytes": "public",
     "claims": [
      "captured",
@@ -88,29 +89,13 @@
     "org_host": "clubforgrowth.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 829,
-    "captured_at": "2026-12-21T19:51:24.183Z",
-    "status": 403,
-    "error": null,
-    "final_url": "https://www.clubforgrowth.org/club-for-growth-pac-endorses-rep-tom-mcclintock-in-ca-05-re-election-campaign/",
-    "response_sha256": "9b4abf8fa78e964dd3dc4dca4211ccff06dab9a2d42ae83b66906ea88b4682e8",
-    "bytes": "public",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-15T0710Z",
-    "index": 829,
-    "captured_at": "2026-12-15T07:13:17.840Z",
+    "captured_at": "2026-12-28T20:29:29.420Z",
     "status": 200,
     "error": null,
     "final_url": "https://www.clubforgrowth.org/club-for-growth-pac-endorses-rep-tom-mcclintock-in-ca-05-re-election-campaign/",
-    "response_sha256": "af9e02d60aac20a33d2a5a34c15befe5cedab35c0bb43927d8191d7d6a8b1ecf",
+    "response_sha256": "8d63c44f557e3f9c607faa1568e8d8ece740ed5b121b469ddd831520e7adfa60",
     "bytes": "public",
     "claims": [
      "captured",
@@ -119,6 +104,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261103194729id_/https://www.clubforgrowth.org/club-for-growth-pac-endorses-rep-tom-mcclintock-in-ca-05-re-election-campaign/",
     "timestamp": "20261103194729",

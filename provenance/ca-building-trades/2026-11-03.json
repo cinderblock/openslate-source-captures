@@ -38,7 +38,8 @@
    "2026-11-30T2259Z",
    "2026-12-07T2327Z",
    "2026-12-15T0710Z",
-   "2026-12-21T1937Z"
+   "2026-12-21T1937Z",
+   "2026-12-28T2026Z"
   ]
  },
  "sources": [
@@ -51,29 +52,13 @@
     "org_host": "cabuildingtrades.org"
    },
    "latest": {
-    "run": "2026-12-21T1937Z",
+    "run": "2026-12-28T2026Z",
     "index": 53,
-    "captured_at": "2026-12-21T19:51:16.372Z",
-    "status": 403,
-    "error": null,
-    "final_url": "https://cabuildingtrades.org/2026-general-election-endorsements/",
-    "response_sha256": "bcfcbfeec4222ef3872cedec4ed9ab3502b043e48322bb6661bd038cc20aeb23",
-    "bytes": "public",
-    "claims": [
-     "captured",
-     "time-stamped",
-     "witnessed-by-public-ci",
-     "independently-archived"
-    ]
-   },
-   "last_ok": {
-    "run": "2026-12-15T0710Z",
-    "index": 53,
-    "captured_at": "2026-12-15T07:10:49.645Z",
+    "captured_at": "2026-12-28T20:26:45.910Z",
     "status": 200,
     "error": null,
     "final_url": "https://cabuildingtrades.org/2026-general-election-endorsements/",
-    "response_sha256": "cbe40ec0d7298dc5bad662725cdee2f01c0c82a0c53d9f1fe5946e528848f6ec",
+    "response_sha256": "74c37c10cea3a561d58a5dcbdee523241770d41789ccae2fe0713ccf74086815",
     "bytes": "public",
     "claims": [
      "captured",
@@ -82,6 +67,7 @@
      "independently-archived"
     ]
    },
+   "last_ok": null,
    "archived": {
     "url": "https://web.archive.org/web/20261104152206id_/https://cabuildingtrades.org/2026-general-election-endorsements/",
     "timestamp": "20261104152206",
