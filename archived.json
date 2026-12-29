@@ -52,7 +52,7 @@
   "checked_at": "2026-11-10T20:28:57.413Z",
   "save_requested_at": "2026-10-30T17:48:36.217Z",
   "save": {
-   "at": "2026-12-22T19:35:11.467Z",
+   "at": "2026-12-29T20:17:46.783Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-6213011e9e15a98273b156ecec00adcc12e29ed5",
@@ -1011,13 +1011,13 @@
   "url": "https://web.archive.org/web/20261010182717id_/https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide.pdf",
   "timestamp": "20261010182717",
   "digest": "ZARUO3IGJV4DINSQYHHESNPTONYOYQ4W",
-  "checked_at": "2026-12-22T20:08:21.300Z",
+  "checked_at": "2026-12-29T20:50:54.820Z",
   "save": {
-   "at": "2026-12-22T19:39:08.370Z",
+   "at": "2026-12-29T20:19:35.925Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-1d5a4363cbc3a88041ae15d0b66627b2ad6a96a7",
-   "snapshot": "20261222193915",
+   "snapshot": "20261229201936",
    "final_url": "https://cagop.org/wp-content/uploads/2026/10/CRP-2026G-Statewide-Voter-Guide.pdf"
   },
   "origin": "existing"
@@ -1329,7 +1329,12 @@
    "job_id": "spn2-eb02f10176ff619cd7c7a285666ae65911cb57dd",
    "snapshot": "20261101145110",
    "final_url": "https://candidates.aipacpac.org/page/featured"
-  }
+  },
+  "statements": {
+   "found": 0,
+   "of": 25
+  },
+  "compared": "20261103112231"
  },
  "https://cayimby.org/endorsements/": {
   "url": "https://web.archive.org/web/20261110201829id_/https://cayimby.org/endorsements/",
@@ -1550,18 +1555,18 @@
   "url": "https://web.archive.org/web/20261019181050id_/https://couragecalifornia.org/app/uploads/2026/10/V2C-Nov2026StatewideCVG.pdf",
   "timestamp": "20261019181050",
   "digest": "BDZQ6UQD3UQZ3673HHDIBRTA7MTBUAGL",
-  "checked_at": "2026-12-22T20:08:45.583Z",
+  "checked_at": "2026-12-29T20:50:58.033Z",
   "statements": {
    "found": 111,
    "of": 111
   },
   "compared": "20261019181050",
   "save": {
-   "at": "2026-12-22T19:39:51.072Z",
+   "at": "2026-12-29T20:20:20.088Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-e02555832242e58e6c6e026d40a1db943ff195a8",
-   "snapshot": "20261222194023",
+   "snapshot": "20261229202118",
    "final_url": "https://couragecalifornia.org/app/uploads/2026/10/V2C-Nov2026StatewideCVG.pdf"
   },
   "origin": "existing"
@@ -1609,7 +1614,7 @@
   "digest": "XNHKRQ7KKLPWN3SGQ7N4LKJY5T2PKPKQ",
   "checked_at": "2026-11-05T11:42:03.705Z",
   "save": {
-   "at": "2026-12-22T19:36:54.748Z",
+   "at": "2026-12-29T20:19:03.547Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-400bc0f61e59673de28544e4f526eccc35b1d88d",
@@ -1623,7 +1628,7 @@
   "digest": "4XZNFLEZLC7C55PNDKX45VLLPQB7X2CH",
   "checked_at": "2026-11-05T11:42:05.362Z",
   "save": {
-   "at": "2026-12-22T19:36:33.982Z",
+   "at": "2026-12-29T20:18:37.048Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-ab25c608594ef3998c76d8cbe15000ebee483151",
@@ -2884,12 +2889,14 @@
   "url": "https://web.archive.org/web/20261030220754id_/https://edge.growthzonecms.com/sites/2034/2026/09/PAC_26-Comprehensive-Primary_Voter-Guide_FINAL.pdf",
   "timestamp": "20261030220754",
   "digest": "IGYZXC2YPZFKRHAR3CUUMNZ7H5FZNTV3",
-  "checked_at": "2026-12-16T06:35:11.840Z",
+  "checked_at": "2026-12-29T20:50:59.835Z",
   "save": {
-   "at": "2026-12-22T19:42:10.584Z",
+   "at": "2026-12-29T20:22:07.079Z",
    "via": "key",
-   "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "outcome": "captured",
+   "job_id": "spn2-b0d85da66dcdce1706a3ef0bcec546bd9c9ac4f9",
+   "snapshot": "20261229202236",
+   "final_url": "https://edge.growthzonecms.com/sites/2034/2026/09/PAC_26-Comprehensive-Primary_Voter-Guide_FINAL.pdf"
   },
   "origin": "existing",
   "statements": {
@@ -2978,25 +2985,25 @@
   "origin": "requested"
  },
  "https://elections.bradyunited.org/candidates/gil-cisneros": {
-  "url": "https://web.archive.org/web/20261031031836id_/https://elections.bradyunited.org/candidates/gil-cisneros",
-  "timestamp": "20261031031836",
-  "digest": "RUZH4NY6J6Y4755FCMB435VMD4RMX2WY",
-  "checked_at": "2026-11-04T01:09:28.493Z",
+  "url": "https://web.archive.org/web/20261229204830id_/https://elections.bradyunited.org/candidates/gil-cisneros",
+  "timestamp": "20261229204830",
+  "digest": "RDYR4FBQ3NDZAUWQFCQGUI3IKZQTR4IY",
+  "checked_at": "2026-12-29T20:51:02.296Z",
   "save": {
-   "at": "2026-10-31T02:55:28.497Z",
+   "at": "2026-12-29T20:47:34.378Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-dda2b7ca54e9d9bb266396d3c8058ab670c2615b",
-   "snapshot": "20261031031836",
+   "snapshot": "20261229204830",
    "final_url": "https://elections.bradyunited.org/candidates/gil-cisneros"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031031836",
-  "fewer_in": "20250524081243"
+  "compared": "20261229204830",
+  "fewer_in": "20250524081243",
+  "origin": "requested"
  },
  "https://elections.bradyunited.org/candidates/hilda-solis": {
   "url": "https://web.archive.org/web/20261209000047id_/https://elections.bradyunited.org/candidates/hilda-solis",
@@ -3058,25 +3065,25 @@
   "compared": "20261031031902"
  },
  "https://elections.bradyunited.org/candidates/judy-chu": {
-  "url": "https://web.archive.org/web/20261031031754id_/https://elections.bradyunited.org/candidates/judy-chu",
-  "timestamp": "20261031031754",
-  "digest": "ZZ45UNIYGFQLTRRPKOCPMWWS24BDP6F2",
-  "checked_at": "2026-11-04T01:09:33.753Z",
+  "url": "https://web.archive.org/web/20261229204722id_/https://elections.bradyunited.org/candidates/judy-chu",
+  "timestamp": "20261229204722",
+  "digest": "GY2364KPLFWO3ICZMHDMOJSEGTPGIARG",
+  "checked_at": "2026-12-29T20:51:05.090Z",
   "save": {
-   "at": "2026-10-31T02:55:08.449Z",
+   "at": "2026-12-29T20:47:18.592Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-131244f85566b3530abf8ccd6bcd5996d7a40b67",
-   "snapshot": "20261031031754",
+   "snapshot": "20261229204722",
    "final_url": "https://elections.bradyunited.org/candidates/judy-chu"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031031754",
-  "fewer_in": "20250524081239"
+  "compared": "20261229204722",
+  "fewer_in": "20250524081239",
+  "origin": "requested"
  },
  "https://elections.bradyunited.org/candidates/mark-takano": {
   "url": "https://web.archive.org/web/20261031032109id_/https://elections.bradyunited.org/candidates/mark-takano",
@@ -3216,25 +3223,25 @@
   "origin": "requested"
  },
  "https://elections.bradyunited.org/candidates/pete-aguilar": {
-  "url": "https://web.archive.org/web/20261031031737id_/https://elections.bradyunited.org/candidates/pete-aguilar",
-  "timestamp": "20261031031737",
-  "digest": "FCMLKJE54CJVV7VXROPGGI6RTTUMPDH7",
-  "checked_at": "2026-11-04T01:09:48.047Z",
+  "url": "https://web.archive.org/web/20261229204707id_/https://elections.bradyunited.org/candidates/pete-aguilar",
+  "timestamp": "20261229204707",
+  "digest": "6OUJISG6Z4NVV2FAJKNIRSAASU6OYSVJ",
+  "checked_at": "2026-12-29T20:51:06.836Z",
   "save": {
-   "at": "2026-10-31T02:54:47.162Z",
+   "at": "2026-12-29T20:47:00.557Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-262712821cf97b775e04f5b6bd2d01fdff6563b0",
-   "snapshot": "20261031031737",
+   "snapshot": "20261229204707",
    "final_url": "https://elections.bradyunited.org/candidates/pete-aguilar"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031031737",
-  "fewer_in": "20250523110311"
+  "compared": "20261229204707",
+  "fewer_in": "20250523110311",
+  "origin": "requested"
  },
  "https://elections.bradyunited.org/candidates/randy-villegas": {
   "url": "https://web.archive.org/web/20261209000121id_/https://elections.bradyunited.org/candidates/randy-villegas",
@@ -3563,7 +3570,12 @@
    "job_id": "spn2-4a8fca447d5a7bda89830e019a81462ec5ba174a",
    "snapshot": "20261101145234",
    "final_url": "https://fresnocountydemocrats.org/en_US/democratic-party-endorsements/"
-  }
+  },
+  "statements": {
+   "found": 0,
+   "of": 45
+  },
+  "compared": "20261101145301"
  },
  "https://fresnocountydemocrats.org/wp-content/uploads/2026/09/CADEM-Endorsements-2026-Midterm-Election.png": {
   "url": "https://web.archive.org/web/20261101192007id_/https://fresnocountydemocrats.org/wp-content/uploads/2026/09/CADEM-Endorsements-2026-Midterm-Election.png",
@@ -4510,13 +4522,13 @@
   "url": "https://web.archive.org/web/20261030222230id_/https://img1.wsimg.com/blobby/go/00e1d586-84bf-47d7-8009-c4d0a6ebcb89/downloads/77573883-533c-4f5c-8832-690624e5aa91/SBGOP_2026_Complete_Updated_Voter_Guide.pdf?ver=1791570575256",
   "timestamp": "20261030222230",
   "digest": "6ULH42TUYKSCG2HRQUJPVCDRTEYPYWLH",
-  "checked_at": "2026-12-22T20:08:48.357Z",
+  "checked_at": "2026-12-29T20:51:08.649Z",
   "save": {
-   "at": "2026-12-22T19:42:30.713Z",
+   "at": "2026-12-29T20:22:23.545Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-0c5e5ae6f75b52f90c24296634ae0dc59e65306c",
-   "snapshot": "20261222194236",
+   "snapshot": "20261229202224",
    "final_url": "https://img1.wsimg.com/blobby/go/00e1d586-84bf-47d7-8009-c4d0a6ebcb89/downloads/77573883-533c-4f5c-8832-690624e5aa91/SBGOP_2026_Complete_Updated_Voter_Guide.pdf?ver=1791570575256"
   },
   "origin": "existing",
@@ -4616,15 +4628,14 @@
   "origin": "requested"
  },
  "https://irp.cdn-website.com/0af916fd/dms3rep/multi/opt/Local+Recommendations+-+Nov+2026-1e648819-1920w.png": {
-  "url": "https://web.archive.org/web/20261030235458id_/https://irp.cdn-website.com/0af916fd/dms3rep/multi/opt/Local+Recommendations+-+Nov+2026-1e648819-1920w.png",
-  "timestamp": "20261030235458",
+  "url": "https://web.archive.org/web/20261229202744id_/https://irp.cdn-website.com/0af916fd/dms3rep/multi/opt/Local+Recommendations+-+Nov+2026-1e648819-1920w.png",
+  "timestamp": "20261229202744",
   "digest": "QA5L6L6OCY2FJBE2S4S7SB5BTSLFVHPW",
-  "checked_at": "2026-11-05T11:42:14.676Z",
+  "checked_at": "2026-12-29T20:51:11.296Z",
   "save": {
-   "at": "2026-12-22T19:49:48.237Z",
+   "at": "2026-12-29T20:28:07.411Z",
    "via": "key",
-   "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "outcome": "already-archived"
   }
  },
  "https://irp.cdn-website.com/0af916fd/dms3rep/multi/opt/positions-1920w.png": {
@@ -5419,7 +5430,7 @@
   },
   "compared": "20260807104739",
   "save": {
-   "at": "2026-12-22T19:37:15.270Z",
+   "at": "2026-12-29T20:19:20.060Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-46424ddc20514c0c826b58cf07cc391f65273abf",
@@ -5747,19 +5758,19 @@
   "origin": "requested"
  },
  "https://laforwardguide.org/districts/santa-clarita-valley-water-agency": {
-  "url": "https://web.archive.org/web/20261030225004id_/https://laforwardguide.org/districts/santa-clarita-valley-water-agency",
-  "timestamp": "20261030225004",
-  "digest": "242SWEIYBHQXID6T7XORB77Q6RR2ERIA",
-  "checked_at": "2026-12-22T20:08:57.588Z",
+  "url": "https://web.archive.org/web/20261229202310id_/https://laforwardguide.org/",
+  "timestamp": "20261229202310",
+  "digest": "YZRH42JCBZWXMACEOQEYTZBZHUYJOIPO",
+  "checked_at": "2026-12-29T20:51:13.065Z",
   "save": {
-   "at": "2026-12-22T19:42:51.393Z",
+   "at": "2026-12-29T20:22:39.606Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-25b6edab853b5cbb418193a7f3549b03ca24948b",
-   "snapshot": "20261222194300",
-   "final_url": "https://laforwardguide.org/districts/santa-clarita-valley-water-agency"
+   "snapshot": "20261229202310",
+   "final_url": "https://laforwardguide.org/"
   },
-  "origin": "existing"
+  "origin": "requested"
  },
  "https://laforwardguide.org/districts/santa-monica-college": {
   "url": "https://web.archive.org/web/20261031235648id_/https://laforwardguide.org/districts/santa-monica-college",
@@ -6205,21 +6216,22 @@
   "url": "https://web.archive.org/web/20261030225055id_/https://laforwardguide.org/guide/hermosa-beach",
   "timestamp": "20261030225055",
   "digest": "3YVAKXMFLUKNTBVBDGABVEBOR2LDNBGZ",
-  "checked_at": "2026-12-22T20:09:00.364Z",
+  "checked_at": "2026-12-29T20:51:14.738Z",
   "save": {
-   "at": "2026-12-22T19:43:11.924Z",
+   "at": "2026-12-29T20:23:06.052Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-677ca0fb1f1f6434ed79e9727ac152cb9d6524c2",
-   "snapshot": "20261222194320",
-   "final_url": "https://laforwardguide.org/guide/hermosa-beach"
+   "snapshot": "20261229202355",
+   "final_url": "https://laforwardguide.org/"
   },
   "statements": {
    "found": 4,
    "of": 4
   },
   "compared": "20261030225055",
-  "origin": "existing"
+  "origin": "existing",
+  "fewer_in": "20261229202310"
  },
  "https://laforwardguide.org/guide/inglewood": {
   "url": "https://web.archive.org/web/20261031235457id_/https://laforwardguide.org/guide/inglewood",
@@ -6690,64 +6702,64 @@
   "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-joe-clarke-and-tory-del-favero-for-capitola-city-council/story": {
-  "url": "https://web.archive.org/web/20261031025857id_/https://lookout.co/a-lookout-view-joe-clarke-and-tory-del-favero-for-capitola-city-council/story",
-  "timestamp": "20261031025857",
-  "digest": "N5EHUJZCQGXAUPZMHITQNYNU5ANN7FC4",
-  "checked_at": "2026-11-03T20:54:41.119Z",
+  "url": "https://web.archive.org/web/20261229203731id_/https://lookout.co/a-lookout-view-joe-clarke-and-tory-del-favero-for-capitola-city-council/story",
+  "timestamp": "20261229203731",
+  "digest": "UWMJVC5E7LBA7OXJHCT2LL5MUKJUY3ZZ",
+  "checked_at": "2026-12-29T20:51:16.513Z",
   "save": {
-   "at": "2026-10-31T02:37:31.165Z",
+   "at": "2026-12-29T20:37:27.224Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-f288a9fb7bf5900cec13d232b7b69a173aee43b9",
-   "snapshot": "20261031025857",
+   "snapshot": "20261229203731",
    "final_url": "https://lookout.co/a-lookout-view-joe-clarke-and-tory-del-favero-for-capitola-city-council/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 2,
    "of": 2
   },
-  "compared": "20261031025857"
+  "compared": "20261229203731",
+  "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-karen-cogswell-for-cabrillo-college-trustee/story": {
-  "url": "https://web.archive.org/web/20261031025909id_/https://lookout.co/a-lookout-view-karen-cogswell-for-cabrillo-college-trustee/story",
-  "timestamp": "20261031025909",
-  "digest": "T6A2VZBBGCWQA4SLRYKHS2LGRXBW6RBZ",
-  "checked_at": "2026-11-03T20:54:42.868Z",
+  "url": "https://web.archive.org/web/20261229203746id_/https://lookout.co/a-lookout-view-karen-cogswell-for-cabrillo-college-trustee/story",
+  "timestamp": "20261229203746",
+  "digest": "6JB6X6YT7B6TS2H754XCAGIBFK73QMSI",
+  "checked_at": "2026-12-29T20:51:18.279Z",
   "save": {
-   "at": "2026-10-31T02:37:50.509Z",
+   "at": "2026-12-29T20:37:43.086Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-f4b12b36ccee05bb7aa924244a1e74872d77e9fc",
-   "snapshot": "20261031025909",
+   "snapshot": "20261229203746",
    "final_url": "https://lookout.co/a-lookout-view-karen-cogswell-for-cabrillo-college-trustee/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031025909"
+  "compared": "20261229203746",
+  "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-michael-zeller-and-danny-reber-for-scotts-valley-city-council/story": {
-  "url": "https://web.archive.org/web/20261031025939id_/https://lookout.co/a-lookout-view-michael-zeller-and-danny-reber-for-scotts-valley-city-council/story",
-  "timestamp": "20261031025939",
-  "digest": "GJQC6I2THXXHUAJJO4CCQAX6YPX4TW5R",
-  "checked_at": "2026-11-03T20:54:44.794Z",
+  "url": "https://web.archive.org/web/20261229203814id_/https://lookout.co/a-lookout-view-michael-zeller-and-danny-reber-for-scotts-valley-city-council/story",
+  "timestamp": "20261229203814",
+  "digest": "C4UW7GDMNM2RJRSNJYFYRNOQZ5LULS5B",
+  "checked_at": "2026-12-29T20:51:19.942Z",
   "save": {
-   "at": "2026-10-31T02:38:08.770Z",
+   "at": "2026-12-29T20:38:09.373Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-7ae61f8e6255f266b159a255508310f65f66c08e",
-   "snapshot": "20261031025939",
+   "snapshot": "20261229203814",
    "final_url": "https://lookout.co/a-lookout-view-michael-zeller-and-danny-reber-for-scotts-valley-city-council/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 2,
    "of": 2
   },
-  "compared": "20261031025939"
+  "compared": "20261229203814",
+  "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-ryan-coonerty-for-santa-cruz-mayor-2/story": {
   "url": "https://web.archive.org/web/20261104221927id_/https://lookout.co/a-lookout-view-ryan-coonerty-for-santa-cruz-mayor-2/story",
@@ -6769,64 +6781,64 @@
   }
  },
  "https://lookout.co/a-lookout-view-yes-on-measure-d/story": {
-  "url": "https://web.archive.org/web/20261031025958id_/https://lookout.co/a-lookout-view-yes-on-measure-d/story",
-  "timestamp": "20261031025958",
-  "digest": "AL7R2HZSVYEHSARTRQJUCYKBGL4BJWQI",
-  "checked_at": "2026-11-03T20:54:46.526Z",
+  "url": "https://web.archive.org/web/20261229203940id_/https://lookout.co/a-lookout-view-yes-on-measure-d/story",
+  "timestamp": "20261229203940",
+  "digest": "URIIH4ZGABOTFXLHX7NURCQQEYYA4XKC",
+  "checked_at": "2026-12-29T20:51:21.756Z",
   "save": {
-   "at": "2026-10-31T02:38:27.056Z",
+   "at": "2026-12-29T20:38:26.808Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-de2f790401bd85aac030b8bf20964b774b35ca5f",
-   "snapshot": "20261031025958",
+   "snapshot": "20261229203940",
    "final_url": "https://lookout.co/a-lookout-view-yes-on-measure-d/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031025958"
+  "compared": "20261229203940",
+  "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-yes-on-measure-e/story": {
-  "url": "https://web.archive.org/web/20261031030016id_/https://lookout.co/a-lookout-view-yes-on-measure-e/story",
-  "timestamp": "20261031030016",
-  "digest": "24FHMBRIZGCSA6PBPB55LY65V5D7YQGL",
-  "checked_at": "2026-11-03T20:54:48.270Z",
+  "url": "https://web.archive.org/web/20261229203848id_/https://lookout.co/a-lookout-view-yes-on-measure-e/story",
+  "timestamp": "20261229203848",
+  "digest": "AJU7HGEBEMWLMRG5MIN7NC7B366BKWFV",
+  "checked_at": "2026-12-29T20:51:23.541Z",
   "save": {
-   "at": "2026-10-31T02:38:43.897Z",
+   "at": "2026-12-29T20:38:44.651Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-960f90bbe9b8e15570979e11f57fda2a842aeab1",
-   "snapshot": "20261031030016",
+   "snapshot": "20261229203848",
    "final_url": "https://lookout.co/a-lookout-view-yes-on-measure-e/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031030016"
+  "compared": "20261229203848",
+  "origin": "requested"
  },
  "https://lookout.co/a-lookout-view-yes-on-scotts-valleys-measure-g/story": {
-  "url": "https://web.archive.org/web/20261031030025id_/https://lookout.co/a-lookout-view-yes-on-scotts-valleys-measure-g/story",
-  "timestamp": "20261031030025",
-  "digest": "N7ZQUGQQ2NBWGHDUHLNM3JHES7ZVE24W",
-  "checked_at": "2026-11-03T20:54:50.316Z",
+  "url": "https://web.archive.org/web/20261229203945id_/https://lookout.co/a-lookout-view-yes-on-scotts-valleys-measure-g/story",
+  "timestamp": "20261229203945",
+  "digest": "6XPZMAPUJLTVPDFI4VEA44FPNOXKS72J",
+  "checked_at": "2026-12-29T20:51:25.576Z",
   "save": {
-   "at": "2026-10-31T02:39:00.917Z",
+   "at": "2026-12-29T20:39:00.365Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-084a7d49ddd2ae6a813649629ecb59d8543ae2f4",
-   "snapshot": "20261031030025",
+   "snapshot": "20261229203945",
    "final_url": "https://lookout.co/a-lookout-view-yes-on-scotts-valleys-measure-g/story"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261031030025"
+  "compared": "20261229203945",
+  "origin": "requested"
  },
  "https://lookout.co/author/lookout-editorial-board/": {
   "url": "https://web.archive.org/web/20261031161737id_/https://lookout.co/author/lookout-editorial-board",
@@ -7931,16 +7943,16 @@
   "compared": "20261031160434"
  },
  "https://missionlocal.org/sitemap_index.xml": {
-  "url": "https://web.archive.org/web/20261031030408id_/https://missionlocal.org/sitemap_index.xml",
-  "timestamp": "20261031030408",
-  "digest": "I4GGIAK3K5MPDNMY73NNGJHUFKG2ZEIB",
-  "checked_at": "2026-11-03T20:54:52.264Z",
+  "url": "https://web.archive.org/web/20261229204005id_/https://missionlocal.org/sitemap_index.xml",
+  "timestamp": "20261229204005",
+  "digest": "CIYUUGZGIRZOEINBARXSLN2FXRZ4RQLT",
+  "checked_at": "2026-12-29T20:51:27.292Z",
   "save": {
-   "at": "2026-10-31T03:04:04.917Z",
+   "at": "2026-12-29T20:40:03.636Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-366aef8bfac4bc69b4464f11812732750d3067e1",
-   "snapshot": "20261031030408",
+   "snapshot": "20261229204005",
    "final_url": "https://missionlocal.org/sitemap_index.xml"
   },
   "origin": "requested"
@@ -7980,15 +7992,15 @@
   "origin": "requested"
  },
  "https://newdemactionfund.com/candidates": {
-  "url": "https://web.archive.org/web/20261101191604id_/https://www.newdemactionfund.com/candidates",
-  "timestamp": "20261101191604",
-  "digest": "I6N3B2OUKDLECJPXOPGN3ZKE33IPNNYC",
+  "url": "https://web.archive.org/web/20261117173225id_/https://www.newdemactionfund.com/candidates",
+  "timestamp": "20261117173225",
+  "digest": "R6SR37QYJOQVRVBUNGOQQKEVGD4MPK7F",
   "checked_at": "2026-12-22T20:18:02.328Z",
   "statements": {
    "found": 3,
    "of": 3
   },
-  "compared": "20261101191604",
+  "compared": "20261117173225",
   "save": {
    "at": "2026-11-01T19:16:00.581Z",
    "via": "key",
@@ -7996,12 +8008,6 @@
    "job_id": "spn2-e9e79e60dfe5432947568687fd00042cecd11700",
    "snapshot": "20261101191604",
    "final_url": "https://www.newdemactionfund.com/candidates"
-  },
-  "origin": "requested",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261117173225id_/https://www.newdemactionfund.com/candidates",
-   "timestamp": "20261117173225",
-   "digest": "R6SR37QYJOQVRVBUNGOQQKEVGD4MPK7F"
   }
  },
  "https://oaklandrisingaction.org/homepage/2026-oakland-progressive-voter-guide/": {
@@ -9264,24 +9270,24 @@
   }
  },
  "https://reproductivefreedomforall.org/endorsements/": {
-  "url": "https://web.archive.org/web/20261031031649id_/https://reproductivefreedomforall.org/elections/",
-  "timestamp": "20261031031649",
-  "digest": "3AHLBAVV2LTHLEPP4OE5AENGYEFM3WL7",
-  "checked_at": "2026-11-04T01:10:56.025Z",
+  "url": "https://web.archive.org/web/20261229204639id_/https://reproductivefreedomforall.org/elections/",
+  "timestamp": "20261229204639",
+  "digest": "7GJSFO6WDMMGG2TZCZRNG3UFGELMMCDT",
+  "checked_at": "2026-12-29T20:51:29.901Z",
   "save": {
-   "at": "2026-10-31T02:54:06.290Z",
+   "at": "2026-12-29T20:46:33.468Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-ab5497af50e25a75b8594cb47ca75df0c9d5b85f",
-   "snapshot": "20261031031649",
+   "snapshot": "20261229204639",
    "final_url": "https://reproductivefreedomforall.org/elections/"
   },
-  "origin": "requested",
   "statements": {
    "found": 44,
    "of": 44
   },
-  "compared": "20261031031649"
+  "compared": "20261229204639",
+  "origin": "requested"
  },
  "https://runforsomething.net/candidates/": {
   "url": "https://web.archive.org/web/20261104080535id_/https://directory.runforsomething.net/candidates/",
@@ -9821,7 +9827,7 @@
   "checked_at": "2026-11-10T20:32:29.926Z",
   "origin": "existing",
   "save": {
-   "at": "2026-12-22T19:36:12.915Z",
+   "at": "2026-12-29T20:18:18.516Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-42aaadc42f828cc685106359e602b7d72dcd7622",
@@ -11151,13 +11157,13 @@
   "url": "https://web.archive.org/web/20261030234343id_/https://static.wixstatic.com/media/e67f26_26acb476d44346d1a8b68da50ef0ce6c~mv2.png",
   "timestamp": "20261030234343",
   "digest": "ACRXMZFDEIKZEYG7PIYPRQ6CX5KPJRYA",
-  "checked_at": "2026-12-22T20:09:02.519Z",
+  "checked_at": "2026-12-29T20:51:32.086Z",
   "save": {
-   "at": "2026-12-22T19:43:33.117Z",
+   "at": "2026-12-29T20:23:23.257Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-980ade81ffd961cb5771745a212c3c182f934190",
-   "snapshot": "20261222194338",
+   "snapshot": "20261229202324",
    "final_url": "https://static.wixstatic.com/media/e67f26_26acb476d44346d1a8b68da50ef0ce6c~mv2.png"
   },
   "origin": "existing"
@@ -11166,13 +11172,13 @@
   "url": "https://web.archive.org/web/20261030234346id_/https://static.wixstatic.com/media/e67f26_42419c235bf348df88a43e0e2c19aa88~mv2.png",
   "timestamp": "20261030234346",
   "digest": "XYTI5HCRPEZACZ3UE6MA6Q7KFWH6YGY7",
-  "checked_at": "2026-12-22T20:09:06.285Z",
+  "checked_at": "2026-12-29T20:51:33.724Z",
   "save": {
-   "at": "2026-12-22T19:43:53.696Z",
+   "at": "2026-12-29T20:23:39.987Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-fce9deb09bc13d891bba63b29c3d088b1e3f29c4",
-   "snapshot": "20261222194359",
+   "snapshot": "20261229202350",
    "final_url": "https://static.wixstatic.com/media/e67f26_42419c235bf348df88a43e0e2c19aa88~mv2.png"
   },
   "origin": "existing"
@@ -11181,13 +11187,13 @@
   "url": "https://web.archive.org/web/20261030234401id_/https://static.wixstatic.com/media/e67f26_50a457cd89e04731b001f2d9ba84690b~mv2.png",
   "timestamp": "20261030234401",
   "digest": "PHLPYFWDU3M6ZS6VDXZBCYYXOEPX55YS",
-  "checked_at": "2026-12-22T20:09:08.316Z",
+  "checked_at": "2026-12-29T20:51:35.383Z",
   "save": {
-   "at": "2026-12-22T19:44:14.263Z",
+   "at": "2026-12-29T20:24:07.586Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-bed35dc2f676a34e91a8201c6d547bf2109d1d50",
-   "snapshot": "20261222194420",
+   "snapshot": "20261229202408",
    "final_url": "https://static.wixstatic.com/media/e67f26_50a457cd89e04731b001f2d9ba84690b~mv2.png"
   },
   "origin": "existing"
@@ -11196,13 +11202,13 @@
   "url": "https://web.archive.org/web/20261030234419id_/https://static.wixstatic.com/media/e67f26_57fab81aae2e4b7ea40be29beeabfcf6~mv2.png",
   "timestamp": "20261030234419",
   "digest": "R3YWPU4RX2SLA3D44FSGHOOQUL253HEN",
-  "checked_at": "2026-12-22T20:09:12.011Z",
+  "checked_at": "2026-12-29T20:51:37.093Z",
   "save": {
-   "at": "2026-12-22T19:44:35.285Z",
+   "at": "2026-12-29T20:24:24.127Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-46eabb28e987a7bb53268c9b62cdc82c4c51d4b1",
-   "snapshot": "20261222194442",
+   "snapshot": "20261229202424",
    "final_url": "https://static.wixstatic.com/media/e67f26_57fab81aae2e4b7ea40be29beeabfcf6~mv2.png"
   },
   "origin": "existing"
@@ -11211,13 +11217,13 @@
   "url": "https://web.archive.org/web/20261030234443id_/https://static.wixstatic.com/media/e67f26_7f18b2c5889243e8916a830fdb159be5~mv2.png",
   "timestamp": "20261030234443",
   "digest": "P3Q7TFKCVW2F5KKURRTLIU6Q7YCUDBKX",
-  "checked_at": "2026-12-22T20:09:14.320Z",
+  "checked_at": "2026-12-29T20:51:38.950Z",
   "save": {
-   "at": "2026-12-22T19:44:56.490Z",
+   "at": "2026-12-29T20:24:40.898Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-5920cc4576e1919db1d993e8b371c28be4a8eccf",
-   "snapshot": "20261222194502",
+   "snapshot": "20261229202442",
    "final_url": "https://static.wixstatic.com/media/e67f26_7f18b2c5889243e8916a830fdb159be5~mv2.png"
   },
   "origin": "existing"
@@ -11226,13 +11232,13 @@
   "url": "https://web.archive.org/web/20261030234504id_/https://static.wixstatic.com/media/e67f26_9174aa935449415b8f024776031e1d98~mv2.png",
   "timestamp": "20261030234504",
   "digest": "KJG4U7PNYULLBRGP4T72IQIGQPI3ML4R",
-  "checked_at": "2026-12-22T20:09:16.202Z",
+  "checked_at": "2026-12-29T20:51:40.660Z",
   "save": {
-   "at": "2026-12-22T19:45:17.593Z",
+   "at": "2026-12-29T20:25:07.196Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-65acaa184c22c3457569135cf0e3fa13a143f094",
-   "snapshot": "20261222194523",
+   "snapshot": "20261229202535",
    "final_url": "https://static.wixstatic.com/media/e67f26_9174aa935449415b8f024776031e1d98~mv2.png"
   },
   "origin": "existing"
@@ -11241,13 +11247,13 @@
   "url": "https://web.archive.org/web/20261030234521id_/https://static.wixstatic.com/media/e67f26_c9de14c3784e4214a4d250d75df07a0e~mv2.png",
   "timestamp": "20261030234521",
   "digest": "TQ3JZAAY5Y27IVWVH2SSD4MMZZBANIV2",
-  "checked_at": "2026-12-22T20:09:19.075Z",
+  "checked_at": "2026-12-29T20:51:42.303Z",
   "save": {
-   "at": "2026-12-22T19:45:39.052Z",
+   "at": "2026-12-29T20:25:23.408Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-2cb7bf9a0ae6137cbf61212bf02b91c3fd967b2b",
-   "snapshot": "20261222194544",
+   "snapshot": "20261229202609",
    "final_url": "https://static.wixstatic.com/media/e67f26_c9de14c3784e4214a4d250d75df07a0e~mv2.png"
   },
   "origin": "existing"
@@ -11256,13 +11262,13 @@
   "url": "https://web.archive.org/web/20261030234538id_/https://static.wixstatic.com/media/e67f26_d27abb08aa114ed99d5bdb3f3b65c910~mv2.png",
   "timestamp": "20261030234538",
   "digest": "ZHAI2C4TKDQEWLDBKE3QJHHPCPSPQL53",
-  "checked_at": "2026-12-22T20:09:20.698Z",
+  "checked_at": "2026-12-29T20:51:46.108Z",
   "save": {
-   "at": "2026-12-22T19:46:10.098Z",
+   "at": "2026-12-29T20:25:39.533Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-de0e6041dc6917c9c87c726a9621f18c47805ab4",
-   "snapshot": "20261222194620",
+   "snapshot": "20261229202540",
    "final_url": "https://static.wixstatic.com/media/e67f26_d27abb08aa114ed99d5bdb3f3b65c910~mv2.png"
   },
   "origin": "existing"
@@ -11361,12 +11367,14 @@
   "url": "https://web.archive.org/web/20261030234625id_/https://thelafed.org/app/uploads/2026/10/LA-FED-MIDTERM-2026-ENDORSEMENT-GUIDE-1.png",
   "timestamp": "20261030234625",
   "digest": "YVEQZVQR4G24YIA5LDRRFTU5XW3FNDIE",
-  "checked_at": "2026-12-16T06:36:53.432Z",
+  "checked_at": "2026-12-29T20:51:47.869Z",
   "save": {
-   "at": "2026-12-22T19:46:31.021Z",
+   "at": "2026-12-29T20:26:05.636Z",
    "via": "key",
-   "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "outcome": "captured",
+   "job_id": "spn2-4bce7fe00a275d003b547f574e910b5b4453e826",
+   "snapshot": "20261229202608",
+   "final_url": "https://thelafed.org/app/uploads/2026/10/LA-FED-MIDTERM-2026-ENDORSEMENT-GUIDE-1.png"
   },
   "origin": "existing"
  },
@@ -11408,13 +11416,13 @@
   "url": "https://web.archive.org/web/20261030234642id_/https://thelafed.org/app/uploads/2026/10/LA-FED-MIDTERM-2026-ENDORSEMENT-GUIDE-3-1-scaled.jpg",
   "timestamp": "20261030234642",
   "digest": "OI5E5C3X3JXDORPZJ5N243FPQ6WKUWXP",
-  "checked_at": "2026-12-22T20:09:22.534Z",
+  "checked_at": "2026-12-29T20:51:49.769Z",
   "save": {
-   "at": "2026-12-22T19:46:51.428Z",
+   "at": "2026-12-29T20:26:22.820Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-5c13ee4a2fa8304dd77c3c14841b989d2d001e25",
-   "snapshot": "20261222194657",
+   "snapshot": "20261229202624",
    "final_url": "https://thelafed.org/app/uploads/2026/10/LA-FED-MIDTERM-2026-ENDORSEMENT-GUIDE-3-1-scaled.jpg"
   },
   "origin": "existing"
@@ -13288,9 +13296,9 @@
   "origin": "requested"
  },
  "https://www.actpasadena.org/endorsements": {
-  "url": "https://web.archive.org/web/20261030235150id_/https://www.actpasadena.org/endorsements",
-  "timestamp": "20261030235150",
-  "digest": "CWTAPWOFBLVE3PMI5VL6626PVC5MOABJ",
+  "url": "https://web.archive.org/web/20261222194720id_/https://www.actpasadena.org/endorsements",
+  "timestamp": "20261222194720",
+  "digest": "P3VDLOHEXFG4RG35GRVH73KGEHKZMIWM",
   "checked_at": "2026-12-22T20:09:35.030Z",
   "save": {
    "at": "2026-12-22T19:47:12.238Z",
@@ -13300,18 +13308,12 @@
    "snapshot": "20261222194720",
    "final_url": "https://www.actpasadena.org/endorsements"
   },
-  "origin": "requested",
   "statements": {
    "found": 35,
    "of": 38
   },
-  "compared": "20261030235150",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222194720id_/https://www.actpasadena.org/endorsements",
-   "timestamp": "20261222194720",
-   "digest": "P3VDLOHEXFG4RG35GRVH73KGEHKZMIWM",
-   "origin": "requested"
-  }
+  "compared": "20261222194720",
+  "origin": "requested"
  },
  "https://www.agalert.com/california-ag-news/archives/october-7-2026/2026-voter-guide/": {
   "url": "https://web.archive.org/web/20261105112958id_/https://www.agalert.com/california-ag-news/archives/october-7-2026/2026-voter-guide/",
@@ -13348,25 +13350,25 @@
   }
  },
  "https://www.alamedagop.org/candidates": {
-  "url": "https://web.archive.org/web/20261031031512id_/https://www.alamedagop.org/candidates",
-  "timestamp": "20261031031512",
-  "digest": "XRNQG6QNMZAQ2WLVAP6I4FGRUQNCOOAO",
-  "checked_at": "2026-11-04T01:11:01.698Z",
+  "url": "https://web.archive.org/web/20261229204648id_/https://www.alamedagop.org/candidates",
+  "timestamp": "20261229204648",
+  "digest": "H2W3GDBOPFYPZUOHY2LKQBTFMREE624W",
+  "checked_at": "2026-12-29T20:51:51.406Z",
   "save": {
-   "at": "2026-10-31T02:52:21.694Z",
+   "at": "2026-12-29T20:45:59.574Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-0628b60e10fdf1b2aec0fbd11168c0e287fe654b",
-   "snapshot": "20261031031512",
+   "snapshot": "20261229204648",
    "final_url": "https://www.alamedagop.org/candidates"
   },
-  "origin": "requested",
   "statements": {
    "found": 8,
    "of": 8
   },
-  "compared": "20261031031512",
-  "fewer_in": "20120407040002"
+  "compared": "20261229204648",
+  "fewer_in": "20120407040002",
+  "origin": "requested"
  },
  "https://www.alamedagop.org/posts/2026-10-11-county-voter-guide": {
   "url": "https://web.archive.org/web/20261030235259id_/https://www.alamedagop.org/posts/2026-10-11-county-voter-guide",
@@ -13374,7 +13376,7 @@
   "digest": "A2ZDEQSOFN3JV4NBF4KEFMAJ23Y4VQHT",
   "checked_at": "2026-12-02T11:43:59.749Z",
   "save": {
-   "at": "2026-12-22T19:47:53.322Z",
+   "at": "2026-12-29T20:27:06.224Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-7a572de820bf75b07be82037e4126a099521f2a3",
@@ -13392,7 +13394,7 @@
   "digest": "SUWETXRKWN43XLJTMDT2B5WZDMSAASJH",
   "checked_at": "2026-12-02T11:44:03.208Z",
   "save": {
-   "at": "2026-12-22T19:47:32.830Z",
+   "at": "2026-12-29T20:26:38.600Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-33ac9e24a97de89f9fd5c614364ffc166d496484",
@@ -13465,7 +13467,12 @@
    "job_id": "spn2-509cff0172f259cb0643c922eb263e9f9e1f2c21",
    "snapshot": "20261103195356",
    "final_url": "https://www.bakersfield.com/opinion/our-view/our-view-experience-proven-ability-counts-in-council-races-elect-arias-bittle-crowl-kaur-to/article_a18066dd-e3f0-4720-907d-ff3746785e14.html"
-  }
+  },
+  "statements": {
+   "found": 0,
+   "of": 4
+  },
+  "compared": "20261119183332"
  },
  "https://www.bakersfield.com/opinion/our-view/our-view-governor-others-will-determine-state-s-fate-voters-will-elect-california-s-nine/article_5b1e3e51-3f31-4081-b348-2c1e7b551ad6.html": {
   "url": "https://web.archive.org/web/20261031104046id_/https://www.bakersfield.com/opinion/our-view/our-view-governor-others-will-determine-state-s-fate-voters-will-elect-california-s-nine/article_5b1e3e51-3f31-4081-b348-2c1e7b551ad6.html",
@@ -13913,41 +13920,45 @@
   }
  },
  "https://www.cmadocs.org/voter-guide": {
-  "url": "https://web.archive.org/web/20261030235454id_/https://www.cmadocs.org/voter-guide",
-  "timestamp": "20261030235454",
-  "digest": "EJQJ6S2VEK6AE2ZCBTUT6E23XZ2KP5RQ",
-  "checked_at": "2026-12-02T11:44:08.776Z",
+  "url": "https://web.archive.org/web/20261229202727id_/https://www.cmadocs.org/voter-guide",
+  "timestamp": "20261229202727",
+  "digest": "YHQFUCUSAMNFRHUJCTYFKAZXZWLSJ3BA",
+  "checked_at": "2026-12-29T20:51:53.516Z",
   "save": {
-   "at": "2026-12-22T19:48:34.428Z",
+   "at": "2026-12-29T20:27:22.268Z",
    "via": "key",
-   "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "outcome": "captured",
+   "job_id": "spn2-9d0686d4503e2d1e0260a095cfc7b78f8c1574a4",
+   "snapshot": "20261229202727",
+   "final_url": "https://www.cmadocs.org/voter-guide"
   },
-  "origin": "requested",
   "statements": {
    "found": 27,
    "of": 27
   },
-  "compared": "20261030235454"
+  "compared": "20261229202727",
+  "origin": "requested"
  },
  "https://www.cocorepublicans.com/endorsements": {
-  "url": "https://web.archive.org/web/20261030235457id_/https://www.cocorepublicans.com/endorsements",
-  "timestamp": "20261030235457",
-  "digest": "B3QXP6FQEOBPCEIE3RVI6ANOERH6Y454",
-  "checked_at": "2026-12-02T11:44:11.069Z",
+  "url": "https://web.archive.org/web/20261229202744id_/https://www.cocorepublicans.com/endorsements",
+  "timestamp": "20261229202744",
+  "digest": "LCPFQ37ZDWFYRSW5UPOWFGIOC5BVD7P5",
+  "checked_at": "2026-12-29T20:51:55.364Z",
   "save": {
-   "at": "2026-12-22T19:48:54.715Z",
+   "at": "2026-12-29T20:27:39.667Z",
    "via": "key",
-   "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "outcome": "captured",
+   "job_id": "spn2-b898dab1cb13e20247de5c9400ed8fc69e978672",
+   "snapshot": "20261229202744",
+   "final_url": "https://www.cocorepublicans.com/endorsements"
   },
-  "origin": "requested",
   "statements": {
    "found": 14,
    "of": 14
   },
-  "compared": "20261030235457",
-  "fewer_in": "20230616153124"
+  "compared": "20261229202744",
+  "fewer_in": "20230616153124",
+  "origin": "requested"
  },
  "https://www.connectedsf.com/2026-voter-guide": {
   "url": "https://web.archive.org/web/20261103134732id_/https://www.connectedsf.com/2026-voter-guide",
@@ -14043,9 +14054,9 @@
   "origin": "requested"
  },
  "https://www.crimevictimsunited.com/endorsements/blog-post-title-two-t5my5-k4xmd-67jzh-2rzsp": {
-  "url": "https://web.archive.org/web/20261030235706id_/https://www.crimevictimsunited.com/endorsements/blog-post-title-two-t5my5-k4xmd-67jzh-2rzsp",
-  "timestamp": "20261030235706",
-  "digest": "ULYCH3IF2YEYBKODNSBP2PSMOGE4L4XK",
+  "url": "https://web.archive.org/web/20261222195045id_/https://www.crimevictimsunited.com/endorsements/blog-post-title-two-t5my5-k4xmd-67jzh-2rzsp",
+  "timestamp": "20261222195045",
+  "digest": "7EMHTAH62RAQ3FIU4HMMRZY5VKGUX3MM",
   "checked_at": "2026-12-22T20:09:45.197Z",
   "save": {
    "at": "2026-12-22T19:50:33.248Z",
@@ -14055,23 +14066,17 @@
    "snapshot": "20261222195045",
    "final_url": "https://www.crimevictimsunited.com/endorsements/blog-post-title-two-t5my5-k4xmd-67jzh-2rzsp"
   },
-  "origin": "existing",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261030235706",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222195045id_/https://www.crimevictimsunited.com/endorsements/blog-post-title-two-t5my5-k4xmd-67jzh-2rzsp",
-   "timestamp": "20261222195045",
-   "digest": "7EMHTAH62RAQ3FIU4HMMRZY5VKGUX3MM",
-   "origin": "requested"
-  }
+  "compared": "20261222195045",
+  "origin": "requested"
  },
  "https://www.crimevictimsunited.com/endorsements/t3j02nfo6wbn71i8sikfi11608vcik": {
-  "url": "https://web.archive.org/web/20261030235750id_/https://www.crimevictimsunited.com/endorsements/t3j02nfo6wbn71i8sikfi11608vcik",
-  "timestamp": "20261030235750",
-  "digest": "OC77R7Z5X2MWWY5OXX7SAR52464DU6PE",
+  "url": "https://web.archive.org/web/20261222195152id_/https://www.crimevictimsunited.com/endorsements/t3j02nfo6wbn71i8sikfi11608vcik",
+  "timestamp": "20261222195152",
+  "digest": "TIPG7KUQYGHIX3LMZB7Z7SCRIWBQBTFN",
   "checked_at": "2026-12-22T20:09:47.271Z",
   "save": {
    "at": "2026-12-22T19:51:43.014Z",
@@ -14081,18 +14086,12 @@
    "snapshot": "20261222195152",
    "final_url": "https://www.crimevictimsunited.com/endorsements/t3j02nfo6wbn71i8sikfi11608vcik"
   },
-  "origin": "existing",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261030235750",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222195152id_/https://www.crimevictimsunited.com/endorsements/t3j02nfo6wbn71i8sikfi11608vcik",
-   "timestamp": "20261222195152",
-   "digest": "TIPG7KUQYGHIX3LMZB7Z7SCRIWBQBTFN",
-   "origin": "requested"
-  }
+  "compared": "20261222195152",
+  "origin": "requested"
  },
  "https://www.cruzdemocrats.org/endorsements": {
   "url": "https://web.archive.org/web/20261102114947id_/https://www.cruzdemocrats.org/endorsements",
@@ -14138,7 +14137,7 @@
   "url": "https://web.archive.org/web/20261021071654id_/https://www.cta.org/document/2026-november-general-election-initiative-recommendations",
   "timestamp": "20261021071654",
   "digest": "CYH63B4EP5WQYC3CQEOUICND5KOIGZPP",
-  "checked_at": "2026-12-22T20:09:49.595Z",
+  "checked_at": "2026-12-29T20:51:57.320Z",
   "origin": "existing",
   "statements": {
    "found": 8,
@@ -14146,11 +14145,11 @@
   },
   "compared": "20261021071654",
   "save": {
-   "at": "2026-12-22T19:40:12.335Z",
+   "at": "2026-12-29T20:20:36.636Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-43ec2f111764cc8dc35455ae8261e1e649312126",
-   "snapshot": "20261222194019",
+   "snapshot": "20261229202125",
    "final_url": "https://www.cta.org/document/2026-november-general-election-initiative-recommendations"
   }
  },
@@ -14190,15 +14189,15 @@
   "origin": "requested"
  },
  "https://www.dailynews.com/2026/10/07/endorsement-vote-no-on-retaining-justices-tamzarian-and-mori/": {
-  "url": "https://web.archive.org/web/20261101144837id_/https://www.dailynews.com/2026/10/07/endorsement-vote-no-on-retaining-justices-tamzarian-and-mori/",
-  "timestamp": "20261101144837",
-  "digest": "5ANQO6AR4BSJZTNHISNMGEELPVR6JO7P",
+  "url": "https://web.archive.org/web/20261104053719id_/https://www.dailynews.com/2026/10/07/endorsement-vote-no-on-retaining-justices-tamzarian-and-mori/",
+  "timestamp": "20261104053719",
+  "digest": "HDVNKCRHQO5XTBOQCZYK3CBHJWN6MER6",
   "checked_at": "2026-12-22T20:13:48.730Z",
   "statements": {
    "found": 2,
    "of": 2
   },
-  "compared": "20261101144837",
+  "compared": "20261104053719",
   "save": {
    "at": "2026-11-01T14:47:17.225Z",
    "via": "key",
@@ -14206,12 +14205,6 @@
    "job_id": "spn2-5eeb916e82d2ef0c13c13321091e382d7b174b04",
    "snapshot": "20261101144837",
    "final_url": "https://www.dailynews.com/2026/10/07/endorsement-vote-no-on-retaining-justices-tamzarian-and-mori/"
-  },
-  "origin": "requested",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261104053719id_/https://www.dailynews.com/2026/10/07/endorsement-vote-no-on-retaining-justices-tamzarian-and-mori/",
-   "timestamp": "20261104053719",
-   "digest": "HDVNKCRHQO5XTBOQCZYK3CBHJWN6MER6"
   }
  },
  "https://www.dailynews.com/2026/10/09/confused-by-the-judicial-races-here-are-our-la-county-superior-court-endorsements/": {
@@ -14478,17 +14471,12 @@
    "of": 49
   },
   "compared": "20261031002024",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222195338id_/https://www.homesharersdemclub.org/2026/10/hsdc-endorsements-november-3-2026/",
-   "timestamp": "20261222195338",
-   "digest": "MQXHGALISPMDDEA5OAZS36PFQP6ECF54",
-   "origin": "requested"
-  }
+  "fewer_in": "20261222195338"
  },
  "https://www.hrc.org/lets-get-free-house-elections": {
-  "url": "https://web.archive.org/web/20261031002057id_/https://www.hrc.org/lets-get-free-house-elections",
-  "timestamp": "20261031002057",
-  "digest": "BWFX2HRTCXCXIF6I22LKYNXLYTJS7Z7W",
+  "url": "https://web.archive.org/web/20261222195359id_/https://www.hrc.org/lets-get-free-house-elections",
+  "timestamp": "20261222195359",
+  "digest": "2IUEPQGJ5K5NFIGVOK2XKLEC4LOJ6QTO",
   "checked_at": "2026-12-22T20:09:55.632Z",
   "save": {
    "at": "2026-12-22T19:53:49.940Z",
@@ -14498,23 +14486,17 @@
    "snapshot": "20261222195359",
    "final_url": "https://www.hrc.org/lets-get-free-house-elections"
   },
-  "origin": "requested",
   "statements": {
    "found": 45,
    "of": 45
   },
-  "compared": "20261031002057",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222195359id_/https://www.hrc.org/lets-get-free-house-elections",
-   "timestamp": "20261222195359",
-   "digest": "2IUEPQGJ5K5NFIGVOK2XKLEC4LOJ6QTO",
-   "origin": "requested"
-  }
+  "compared": "20261222195359",
+  "origin": "requested"
  },
  "https://www.hrc.org/lets-get-free-state-elections": {
-  "url": "https://web.archive.org/web/20261031002106id_/https://www.hrc.org/lets-get-free-state-elections",
-  "timestamp": "20261031002106",
-  "digest": "AMGBIJ3XH3MMY3DWAPPACNO74FOFUPRS",
+  "url": "https://web.archive.org/web/20261222195422id_/https://www.hrc.org/lets-get-free-state-elections",
+  "timestamp": "20261222195422",
+  "digest": "AAJGFCAQG3JSMFWOLQ3ODDVFJ4A6UGUE",
   "checked_at": "2026-12-22T20:09:58.860Z",
   "save": {
    "at": "2026-12-22T19:54:12.336Z",
@@ -14524,18 +14506,12 @@
    "snapshot": "20261222195422",
    "final_url": "https://www.hrc.org/lets-get-free-state-elections"
   },
-  "origin": "requested",
   "statements": {
    "found": 2,
    "of": 2
   },
-  "compared": "20261031002106",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261222195422id_/https://www.hrc.org/lets-get-free-state-elections",
-   "timestamp": "20261222195422",
-   "digest": "AAJGFCAQG3JSMFWOLQ3ODDVFJ4A6UGUE",
-   "origin": "requested"
-  }
+  "compared": "20261222195422",
+  "origin": "requested"
  },
  "https://www.hrc.org/press-releases/human-rights-campaign-endorses-a-slate-of-pro-equality-members-and-candidates-up-for-election-in-key-competitive-u-s-house-districts": {
   "url": "https://web.archive.org/web/20261205141212id_/https://www.hrc.org/press-releases/human-rights-campaign-endorses-a-slate-of-pro-equality-members-and-candidates-up-for-election-in-key-competitive-u-s-house-districts",
@@ -15088,7 +15064,7 @@
   "digest": "PTPAYW4TUNOJ67T7ID2IXTJXBHY5KM6S",
   "checked_at": "2026-12-02T11:44:53.325Z",
   "save": {
-   "at": "2026-12-22T19:54:54.983Z",
+   "at": "2026-12-29T20:28:23.630Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-7d48085736e5393428de644a1fcf323186d4ea2a",
@@ -15102,10 +15078,11 @@
   "digest": "",
   "checked_at": "2026-12-02T11:43:50.764Z",
   "save": {
-   "at": "2026-12-22T19:35:32.277Z",
+   "at": "2026-12-29T20:18:02.872Z",
    "via": "key",
    "outcome": "failed",
-   "error": "no-job: HTTP 503"
+   "job_id": "spn2-ce67a78760d52bf779a4ce279335c421b9b38ca6",
+   "error": "error:no-request"
   }
  },
  "https://www.nfib.com/news/press-release/nfib-announces-california-ballot-proposition-choices/": {
@@ -15134,7 +15111,7 @@
   },
   "compared": "20261023145136",
   "save": {
-   "at": "2026-12-22T19:40:55.742Z",
+   "at": "2026-12-29T20:21:04.641Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-88bdaa05da11045f829fc069bd4b940519ffa93f",
@@ -15215,9 +15192,9 @@
   "compared": "20261103172055"
  },
  "https://www.oaklandreviewofbooks.org/voting-guide-2026/lateefah-simon-will-in-fact-do-it/": {
-  "url": "https://web.archive.org/web/20261101143122id_/https://www.oaklandreviewofbooks.org/voting-guide-2026/lateefah-simon-will-in-fact-do-it/",
-  "timestamp": "20261101143122",
-  "digest": "NZL5SXO3QK45XK5Q64WZSMDXHKDVISXR",
+  "url": "https://web.archive.org/web/20261108011226id_/https://www.oaklandreviewofbooks.org/voting-guide-2026/lateefah-simon-will-in-fact-do-it/",
+  "timestamp": "20261108011226",
+  "digest": "EIZLUUAIICRWTQTTTXSAPFRJ6F4ZVE2E",
   "checked_at": "2026-12-22T20:14:06.543Z",
   "save": {
    "at": "2026-11-01T14:31:17.549Z",
@@ -15227,17 +15204,11 @@
    "snapshot": "20261101143122",
    "final_url": "https://www.oaklandreviewofbooks.org/voting-guide-2026/lateefah-simon-will-in-fact-do-it/"
   },
-  "origin": "requested",
   "statements": {
    "found": 1,
    "of": 1
   },
-  "compared": "20261101143122",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261108011226id_/https://www.oaklandreviewofbooks.org/voting-guide-2026/lateefah-simon-will-in-fact-do-it/",
-   "timestamp": "20261108011226",
-   "digest": "EIZLUUAIICRWTQTTTXSAPFRJ6F4ZVE2E"
-  }
+  "compared": "20261108011226"
  },
  "https://www.oaklandreviewofbooks.org/voting-guide-2026/measure-ee-doesnt-speak-for-me-vote-no/": {
   "url": "https://web.archive.org/web/20261101143136id_/https://www.oaklandreviewofbooks.org/voting-guide-2026/measure-ee-doesnt-speak-for-me-vote-no/",
@@ -15846,15 +15817,15 @@
   "origin": "requested"
  },
  "https://www.plannedparenthoodaction.org/planned-parenthood-affiliates-california/voter-guide": {
-  "url": "https://web.archive.org/web/20261101144106id_/https://www.plannedparenthoodaction.org/planned-parenthood-affiliates-california/voter-guide",
-  "timestamp": "20261101144106",
-  "digest": "GD6UNUYLHIO5TIXLOSSJF5XEQZR275HU",
+  "url": "https://web.archive.org/web/20261104172359id_/https://www.plannedparenthoodaction.org/planned-parenthood-affiliates-california/voter-guide",
+  "timestamp": "20261104172359",
+  "digest": "S223BDILV34O3AZEGTQ6EZYRDAGVHKTX",
   "checked_at": "2026-12-22T20:15:17.517Z",
   "statements": {
    "found": 18,
    "of": 18
   },
-  "compared": "20261101144106",
+  "compared": "20261104172359",
   "save": {
    "at": "2026-11-01T14:40:08.361Z",
    "via": "key",
@@ -15862,12 +15833,6 @@
    "job_id": "spn2-d5d07667d405e8badcdea0f28b01875efb79bbae",
    "snapshot": "20261101144106",
    "final_url": "https://www.plannedparenthoodaction.org/planned-parenthood-affiliates-california/voter-guide"
-  },
-  "origin": "requested",
-  "candidate": {
-   "url": "https://web.archive.org/web/20261104172359id_/https://www.plannedparenthoodaction.org/planned-parenthood-affiliates-california/voter-guide",
-   "timestamp": "20261104172359",
-   "digest": "S223BDILV34O3AZEGTQ6EZYRDAGVHKTX"
   }
  },
  "https://www.pressdemocrat.com/2026/09/22/endorsement-herrod-lopez-are-best-choices-for-healdsburgs-future/": {
@@ -17449,13 +17414,13 @@
   "url": "https://web.archive.org/web/20261031030130id_/https://www.reformcalifornia.org/voter-guides/san-luis-obispo",
   "timestamp": "20261031030130",
   "digest": "Y7PUTWBYIPDHL7TRX2ZG5YIJ4RLUD42P",
-  "checked_at": "2026-11-03T20:55:03.079Z",
+  "checked_at": "2026-12-29T20:51:59.021Z",
   "save": {
-   "at": "2026-10-31T02:39:33.259Z",
+   "at": "2026-12-29T20:39:17.212Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-6b767323445f2a4c15567576ddf8bacb665ba57c",
-   "snapshot": "20261031030130",
+   "snapshot": "20261229203925",
    "final_url": "https://www.reformcalifornia.org/voter-guides/san-luis-obispo"
   },
   "origin": "requested",
@@ -17463,7 +17428,8 @@
    "found": 15,
    "of": 20
   },
-  "compared": "20261031030130"
+  "compared": "20261031030130",
+  "fewer_in": "20261229203925"
  },
  "https://www.reformcalifornia.org/voter-guides/san-mateo": {
   "url": "https://web.archive.org/web/20261104080333id_/https://www.reformcalifornia.org/voter-guides/san-mateo",
@@ -17529,13 +17495,13 @@
   "url": "https://web.archive.org/web/20261031030312id_/https://www.reformcalifornia.org/voter-guides/santa-cruz",
   "timestamp": "20261031030312",
   "digest": "RYWTAZMJ3YUTTSVA2G7VBB7JDPV5MNMT",
-  "checked_at": "2026-11-03T20:55:08.673Z",
+  "checked_at": "2026-12-29T20:52:01.381Z",
   "save": {
-   "at": "2026-10-31T02:41:08.688Z",
+   "at": "2026-12-29T20:39:35.569Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-483a89747561d3053fd22b629b598b172c09e459",
-   "snapshot": "20261031030312",
+   "snapshot": "20261229204030",
    "final_url": "https://www.reformcalifornia.org/voter-guides/santa-cruz"
   },
   "origin": "requested",
@@ -17544,7 +17510,7 @@
    "of": 16
   },
   "compared": "20261031030312",
-  "fewer_in": "20261016020800"
+  "fewer_in": "20261229204030"
  },
  "https://www.reformcalifornia.org/voter-guides/shasta": {
   "url": "https://web.archive.org/web/20261104010352id_/https://www.reformcalifornia.org/voter-guides/shasta",
@@ -17570,13 +17536,13 @@
   "url": "https://web.archive.org/web/20261031030410id_/https://www.reformcalifornia.org/voter-guides/sierra",
   "timestamp": "20261031030410",
   "digest": "2EY5CHLXVITM5TQR4OHMRNXRTGNF7SHI",
-  "checked_at": "2026-11-03T20:55:12.591Z",
+  "checked_at": "2026-12-29T20:52:03.064Z",
   "save": {
-   "at": "2026-10-31T02:41:44.198Z",
+   "at": "2026-12-29T20:40:19.425Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-689f139263887795e98503e6d024742edc8e364e",
-   "snapshot": "20261031030410",
+   "snapshot": "20261229204120",
    "final_url": "https://www.reformcalifornia.org/voter-guides/sierra"
   },
   "origin": "requested",
@@ -17584,7 +17550,8 @@
    "found": 1,
    "of": 1
   },
-  "compared": "20261031030410"
+  "compared": "20261031030410",
+  "fewer_in": "20261229204120"
  },
  "https://www.reformcalifornia.org/voter-guides/siskiyou": {
   "url": "https://web.archive.org/web/20261101230205id_/https://www.reformcalifornia.org/voter-guides/siskiyou",
@@ -17610,13 +17577,13 @@
   "url": "https://web.archive.org/web/20261031030520id_/https://www.reformcalifornia.org/voter-guides/solano",
   "timestamp": "20261031030520",
   "digest": "BVFENYG6UMZJTNUOK5IZZQRS77LSN3OE",
-  "checked_at": "2026-11-03T20:55:14.399Z",
+  "checked_at": "2026-12-29T20:52:04.852Z",
   "save": {
-   "at": "2026-10-31T02:42:21.385Z",
+   "at": "2026-12-29T20:41:01.695Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-396d0455445dfdd77cec18df4a62c01f3ca6d361",
-   "snapshot": "20261031030520",
+   "snapshot": "20261229204214",
    "final_url": "https://www.reformcalifornia.org/voter-guides/solano"
   },
   "origin": "requested",
@@ -17624,7 +17591,8 @@
    "found": 19,
    "of": 23
   },
-  "compared": "20261031030520"
+  "compared": "20261031030520",
+  "fewer_in": "20261229204214"
  },
  "https://www.reformcalifornia.org/voter-guides/sonoma": {
   "url": "https://web.archive.org/web/20261101230040id_/https://www.reformcalifornia.org/voter-guides/sonoma",
@@ -17650,13 +17618,13 @@
   "url": "https://web.archive.org/web/20261031030533id_/https://www.reformcalifornia.org/voter-guides/stanislaus",
   "timestamp": "20261031030533",
   "digest": "6OYJSQSW74357QS235TENK2BW7CD4X5O",
-  "checked_at": "2026-11-03T20:55:16.181Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:43:02.337Z",
+   "at": "2026-12-29T20:41:19.872Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-eaa0eab4cce4bdeb0e2dcf3db16f79fcb74de9f6",
-   "snapshot": "20261031030533",
+   "snapshot": "20261229204213",
    "final_url": "https://www.reformcalifornia.org/voter-guides/stanislaus"
   },
   "origin": "requested",
@@ -17670,13 +17638,13 @@
   "url": "https://web.archive.org/web/20261031030509id_/https://www.reformcalifornia.org/voter-guides/sutter",
   "timestamp": "20261031030509",
   "digest": "NIBWW4DUWQPC2J6AUBQYAANHYTXARUTF",
-  "checked_at": "2026-11-03T20:55:18.154Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:43:19.702Z",
+   "at": "2026-12-29T20:40:35.578Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-d291bcaa8ce9c798c7280a7ab808f9f14adae6ce",
-   "snapshot": "20261031030509",
+   "snapshot": "20261229204038",
    "final_url": "https://www.reformcalifornia.org/voter-guides/sutter"
   },
   "origin": "requested",
@@ -17710,13 +17678,13 @@
   "url": "https://web.archive.org/web/20261031030635id_/https://www.reformcalifornia.org/voter-guides/trinity",
   "timestamp": "20261031030635",
   "digest": "LKX2KD2BJSLXJVPKN76KMNFVYCHPOM76",
-  "checked_at": "2026-11-03T20:55:19.843Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:44:05.971Z",
+   "at": "2026-12-29T20:41:36.078Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-15cf69dfcce13dfd26ac50e2f14a1ab0922e3ddc",
-   "snapshot": "20261031030635",
+   "snapshot": "20261229204138",
    "final_url": "https://www.reformcalifornia.org/voter-guides/trinity"
   },
   "origin": "requested",
@@ -17750,13 +17718,13 @@
   "url": "https://web.archive.org/web/20261031030712id_/https://www.reformcalifornia.org/voter-guides/tuolumne",
   "timestamp": "20261031030712",
   "digest": "EKCIJ5T4I7KUQJCJPIKQ6BSPIUFY76OL",
-  "checked_at": "2026-11-03T20:55:21.656Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:44:39.955Z",
+   "at": "2026-12-29T20:42:02.061Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-19a9a8add06073226df71e263687f5f058319158",
-   "snapshot": "20261031030712",
+   "snapshot": "20261229204205",
    "final_url": "https://www.reformcalifornia.org/voter-guides/tuolumne"
   },
   "origin": "requested",
@@ -17770,13 +17738,13 @@
   "url": "https://web.archive.org/web/20261031030729id_/https://www.reformcalifornia.org/voter-guides/ventura",
   "timestamp": "20261031030729",
   "digest": "MXTQ2NKUMU647NHCROPD7KRGUB6LR25H",
-  "checked_at": "2026-11-03T20:55:23.460Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:45:06.163Z",
+   "at": "2026-12-29T20:42:18.279Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-baffbc8e4511a137cf65e4f10437252e23b3e5d5",
-   "snapshot": "20261031030729",
+   "snapshot": "20261229204310",
    "final_url": "https://www.reformcalifornia.org/voter-guides/ventura"
   },
   "origin": "requested",
@@ -17844,13 +17812,13 @@
   "url": "https://web.archive.org/web/20261024212248id_/https://www.riversidecountydemocrats.org/wp-content/uploads/2026/09/Propositions.png",
   "timestamp": "20261024212248",
   "digest": "GH7THF5Q252NG4F3GQXFP5JZUFNK3JKN",
-  "checked_at": "2026-12-22T20:10:06.416Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-12-22T19:41:17.037Z",
+   "at": "2026-12-29T20:21:20.585Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-a43018e2c3f7862e5df3bc331cbc6bdfe7573aa5",
-   "snapshot": "20261222194123",
+   "snapshot": "20261229202122",
    "final_url": "https://www.riversidecountydemocrats.org/wp-content/uploads/2026/09/Propositions.png"
   },
   "origin": "existing"
@@ -17859,13 +17827,13 @@
   "url": "https://web.archive.org/web/20261024212248id_/https://www.riversidecountydemocrats.org/wp-content/uploads/2026/09/RCDP-Voter-Guide-Candidates.jpg",
   "timestamp": "20261024212248",
   "digest": "R24CQGG3IGBNMNCZVBGPQEBLKNYSR5CY",
-  "checked_at": "2026-12-22T20:10:09.743Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-12-22T19:41:39.157Z",
+   "at": "2026-12-29T20:21:36.889Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-991f0dd149631fd4855e99dfeadbf7e42fe39bae",
-   "snapshot": "20261222194144",
+   "snapshot": "20261229202138",
    "final_url": "https://www.riversidecountydemocrats.org/wp-content/uploads/2026/09/RCDP-Voter-Guide-Candidates.jpg"
   },
   "origin": "existing"
@@ -18529,13 +18497,13 @@
   "url": "https://web.archive.org/web/20261031003830id_/https://www.sanmateolaborcouncil.org/endorsements",
   "timestamp": "20261031003830",
   "digest": "MDMGLFNE37TLIFA642HPDFMHYUA2DC42",
-  "checked_at": "2026-12-22T20:15:52.477Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:27:05.554Z",
+   "at": "2026-12-29T20:31:38.659Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-27e08c8d586c63a3f3d2281f152714e1fb88a0e7",
-   "snapshot": "20261031003830",
+   "snapshot": "20261229203142",
    "final_url": "https://www.sanmateolaborcouncil.org/endorsements"
   },
   "origin": "requested"
@@ -18604,13 +18572,13 @@
   "url": "https://web.archive.org/web/20261031004018id_/https://www.santabarbaracountyrepublicanparty.com/2026-voter-guide",
   "timestamp": "20261031004018",
   "digest": "FLWQ3GOD2NQULX75KLYMIBVJXFJXSLAR",
-  "checked_at": "2026-12-22T20:15:59.701Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:28:19.520Z",
+   "at": "2026-12-29T20:32:05.458Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-1a689cf87d04a7845619ef80c6534bc967e4c97f",
-   "snapshot": "20261031004018",
+   "snapshot": "20261229203209",
    "final_url": "https://www.santabarbaracountyrepublicanparty.com/2026-voter-guide"
   },
   "origin": "requested"
@@ -18638,13 +18606,13 @@
   "url": "https://web.archive.org/web/20261031004048id_/https://www.sbdems.org/endorsements",
   "timestamp": "20261031004048",
   "digest": "OVVX5YPJMTWJ2BCFF4M7IE6QPJ4TIMDV",
-  "checked_at": "2026-12-22T20:16:08.085Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:29:02.642Z",
+   "at": "2026-12-29T20:32:24.319Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-bc7d2b0c96421cef6a41e99ee7c17f278257399a",
-   "snapshot": "20261031004034",
+   "snapshot": "20261229203232",
    "final_url": "https://www.sbdems.org/endorsements"
   },
   "statements": {
@@ -18687,13 +18655,13 @@
   "url": "https://web.archive.org/web/20261031030855id_/https://www.sdgreenparty.org/announcements",
   "timestamp": "20261031030855",
   "digest": "XUCGCLIANC52S7Q75VN2POYNKVFVYRI5",
-  "checked_at": "2026-11-03T20:55:28.638Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:46:09.710Z",
+   "at": "2026-12-29T20:42:34.590Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-6194d43df5abf836e2264b8e77469d5df97f91c6",
-   "snapshot": "20261031030855",
+   "snapshot": "20261229204240",
    "final_url": "https://www.sdgreenparty.org/announcements"
   },
   "origin": "requested"
@@ -18702,13 +18670,13 @@
   "url": "https://web.archive.org/web/20261031030914id_/https://www.sdgreenparty.org/announcements/feb-2026-endorsements",
   "timestamp": "20261031030914",
   "digest": "AT3UWBE4VAC4YJCVC4V7KBA5R5XNF7DL",
-  "checked_at": "2026-11-03T20:55:30.539Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:46:29.366Z",
+   "at": "2026-12-29T20:43:04.019Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-bf2c6496c753ff73ca174d9db329ea26fea5b200",
-   "snapshot": "20261031030914",
+   "snapshot": "20261229204339",
    "final_url": "https://www.sdgreenparty.org/announcements/feb-2026-endorsements"
   },
   "origin": "requested",
@@ -18774,7 +18742,7 @@
   "digest": "2TTQJY6LCY7MDEZL6A6GW74HTEDWX3DU",
   "checked_at": "2026-12-22T20:16:09.720Z",
   "save": {
-   "at": "2026-12-22T19:56:44.890Z",
+   "at": "2026-12-29T20:28:41.539Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-fc73a980fd7970669a441a3fa1039380a28b91eb",
@@ -18793,7 +18761,7 @@
   "digest": "2TTQJY6LCY7MDEZL6A6GW74HTEDWX3DU",
   "checked_at": "2026-12-22T20:16:09.720Z",
   "save": {
-   "at": "2026-12-22T19:56:44.890Z",
+   "at": "2026-12-29T20:28:41.539Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-fc73a980fd7970669a441a3fa1039380a28b91eb",
@@ -18807,7 +18775,7 @@
   "digest": "2TTQJY6LCY7MDEZL6A6GW74HTEDWX3DU",
   "checked_at": "2026-12-22T20:16:09.720Z",
   "save": {
-   "at": "2026-12-22T19:56:44.890Z",
+   "at": "2026-12-29T20:28:41.539Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-fc73a980fd7970669a441a3fa1039380a28b91eb",
@@ -18826,7 +18794,7 @@
   "digest": "2TTQJY6LCY7MDEZL6A6GW74HTEDWX3DU",
   "checked_at": "2026-12-22T20:16:09.720Z",
   "save": {
-   "at": "2026-12-22T19:56:44.890Z",
+   "at": "2026-12-29T20:28:41.539Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-fc73a980fd7970669a441a3fa1039380a28b91eb",
@@ -18845,7 +18813,7 @@
   "digest": "2TTQJY6LCY7MDEZL6A6GW74HTEDWX3DU",
   "checked_at": "2026-12-22T20:16:09.720Z",
   "save": {
-   "at": "2026-12-22T19:56:44.890Z",
+   "at": "2026-12-29T20:28:41.539Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-fc73a980fd7970669a441a3fa1039380a28b91eb",
@@ -18864,7 +18832,7 @@
   "digest": "FKQP75R7NUJOVVH4GTACVVPYT4F3ASZ5",
   "checked_at": "2026-12-22T20:16:12.818Z",
   "save": {
-   "at": "2026-12-22T19:57:06.618Z",
+   "at": "2026-12-29T20:28:58.485Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-b96acdd0d5b53e474cad017bea085b02bcc54452",
@@ -18883,7 +18851,7 @@
   "digest": "6KSQKYCP7S5AD5PVW6AGWQBSCTS6XGPL",
   "checked_at": "2026-12-22T20:16:15.251Z",
   "save": {
-   "at": "2026-12-22T19:57:49.675Z",
+   "at": "2026-12-29T20:29:15.303Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-8879ec6e1355ef34a6947a1b4d960de719db20f8",
@@ -18902,7 +18870,7 @@
   "digest": "SSGIRWJUSOFPLBNMOSMQ63IJQXUTQHON",
   "checked_at": "2026-12-22T20:16:17.021Z",
   "save": {
-   "at": "2026-12-22T19:58:10.619Z",
+   "at": "2026-12-29T20:29:32.056Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-08d760ab45557ee1476c27354c122c44a497c074",
@@ -18921,7 +18889,7 @@
   "digest": "JQN7MGSBMIZSZGFKDBZMJANP4HBO766N",
   "checked_at": "2026-12-22T20:16:19.436Z",
   "save": {
-   "at": "2026-12-22T19:58:31.286Z",
+   "at": "2026-12-29T20:29:47.902Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-8137cd3af1443a0a0fccd8879ead478b50579ded",
@@ -18940,7 +18908,7 @@
   "digest": "TAINMJHFCQQWVJUZKPDSD7XJMR3AK3NH",
   "checked_at": "2026-12-22T20:16:22.740Z",
   "save": {
-   "at": "2026-12-22T19:59:13.653Z",
+   "at": "2026-12-29T20:30:04.082Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-64e7f30c32e503925913a9923614af6a9bc45a6c",
@@ -18959,7 +18927,7 @@
   "digest": "TAINMJHFCQQWVJUZKPDSD7XJMR3AK3NH",
   "checked_at": "2026-12-22T20:16:22.740Z",
   "save": {
-   "at": "2026-12-22T19:59:13.653Z",
+   "at": "2026-12-29T20:30:04.082Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-64e7f30c32e503925913a9923614af6a9bc45a6c",
@@ -18973,7 +18941,7 @@
   "digest": "TAINMJHFCQQWVJUZKPDSD7XJMR3AK3NH",
   "checked_at": "2026-12-22T20:16:22.740Z",
   "save": {
-   "at": "2026-12-22T19:59:13.653Z",
+   "at": "2026-12-29T20:30:04.082Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-64e7f30c32e503925913a9923614af6a9bc45a6c",
@@ -18992,7 +18960,7 @@
   "digest": "TAINMJHFCQQWVJUZKPDSD7XJMR3AK3NH",
   "checked_at": "2026-12-22T20:16:22.740Z",
   "save": {
-   "at": "2026-12-22T19:59:13.653Z",
+   "at": "2026-12-29T20:30:04.082Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-64e7f30c32e503925913a9923614af6a9bc45a6c",
@@ -19011,7 +18979,7 @@
   "digest": "FNHC3YTQO7745S3H7MBBYPDVZQK3I4BZ",
   "checked_at": "2026-12-22T20:16:24.462Z",
   "save": {
-   "at": "2026-12-22T19:59:55.469Z",
+   "at": "2026-12-29T20:30:21.482Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-c528cc297e72426c3855d68a599bcfddbaeceb56",
@@ -19030,7 +18998,7 @@
   "digest": "CMTGAFV3K5V2BJNXANIIH73L7EMBZZDD",
   "checked_at": "2026-12-22T20:16:26.764Z",
   "save": {
-   "at": "2026-12-22T20:00:37.185Z",
+   "at": "2026-12-29T20:30:39.108Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-3cda69b19ac123ba9b6707a8093dc99ea7a57df7",
@@ -19049,7 +19017,7 @@
   "digest": "7MJAOHN4DFUQWT3TXFLGAHPWLC5OPHGR",
   "checked_at": "2026-12-22T20:16:28.583Z",
   "save": {
-   "at": "2026-12-22T20:01:08.933Z",
+   "at": "2026-12-29T20:31:06.719Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-97ddd1bc4d1136c7314f416f1f6932a3ebd04f69",
@@ -19068,7 +19036,7 @@
   "digest": "G6NOJFCAWV3GDEOCUB372KPQZGMASJZJ",
   "checked_at": "2026-12-22T20:16:31.851Z",
   "save": {
-   "at": "2026-12-22T20:01:31.819Z",
+   "at": "2026-12-29T20:31:22.626Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-1973bc2796f58e58222d712774e3a3ca9c59f705",
@@ -19120,13 +19088,13 @@
   "url": "https://web.archive.org/web/20261031004705id_/https://www.sf.gov/qualified-ballot-measures",
   "timestamp": "20261031004705",
   "digest": "2CJB4RG5V2AZXN3LU63BI362D3VEELRU",
-  "checked_at": "2026-11-04T01:05:38.399Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:34:20.230Z",
+   "at": "2026-12-29T20:32:40.531Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-df8adeb335d9566f50db696e81ce2570e85241f8",
-   "snapshot": "20261031004705",
+   "snapshot": "20261229203244",
    "final_url": "https://www.sf.gov/qualified-ballot-measures"
   },
   "origin": "requested"
@@ -19164,13 +19132,13 @@
   "url": "https://web.archive.org/web/20261031004720id_/https://www.sfaffordablehousingalliance.org/",
   "timestamp": "20261031004720",
   "digest": "4B77S3MS2HFY5HJOB5AVCOYEBI73IWER",
-  "checked_at": "2026-11-04T01:05:42.001Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:35:02.465Z",
+   "at": "2026-12-29T20:33:06.937Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-07d884f443e88d23c96cc434a18dc76bd8c35129",
-   "snapshot": "20261031004720",
+   "snapshot": "20261229203311",
    "final_url": "https://www.sfaffordablehousingalliance.org/"
   },
   "statements": {
@@ -19184,13 +19152,13 @@
   "url": "https://web.archive.org/web/20261031004824id_/https://www.sfbg.com/2026/05/06/endorsements-for-the-june-2-election/",
   "timestamp": "20261031004824",
   "digest": "47ZJKA5RCLSFZBA57FLSWSZNKY4TVDLM",
-  "checked_at": "2026-11-04T01:05:45.070Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:35:18.572Z",
+   "at": "2026-12-29T20:33:24.835Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-86d5f8d459b9102ea291acc165dab0ce168606bd",
-   "snapshot": "20261031004818",
+   "snapshot": "20261229203342",
    "final_url": "https://www.sfbg.com/2026/05/06/endorsements-for-the-june-2-election/"
   },
   "statements": {
@@ -19224,14 +19192,11 @@
   "url": "https://web.archive.org/web/20261031004836id_/https://www.sfbg.com/2026/10/07/guardian-clean-slate-guide-take-this-to-the-polls-on-nov-3-2026/",
   "timestamp": "20261031004836",
   "digest": "XZUWBB54ASMWOH46PYB3WU7YZYBZK3JB",
-  "checked_at": "2026-11-04T01:05:46.850Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:35:52.890Z",
+   "at": "2026-12-29T20:33:41.745Z",
    "via": "key",
-   "outcome": "captured",
-   "job_id": "spn2-776e0a2a3131f94ad6650ac7aa1ae1d8dc271a40",
-   "snapshot": "20261031004836",
-   "final_url": "https://www.sfbg.com/2026/10/07/guardian-clean-slate-guide-take-this-to-the-polls-on-nov-3-2026/"
+   "outcome": "already-archived"
   },
   "origin": "requested"
  },
@@ -19239,13 +19204,13 @@
   "url": "https://web.archive.org/web/20261031004911id_/https://www.sfblueprint.org/advocacy/november-2026-voter-guide",
   "timestamp": "20261031004911",
   "digest": "SRTEESBFFHIBF77PK3M4QRSSYYQ3HCSQ",
-  "checked_at": "2026-11-04T01:05:49.920Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:36:08.692Z",
+   "at": "2026-12-29T20:33:57.463Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-fa1b1f048d11b288cabd78d26943738979f50022",
-   "snapshot": "20261031004911",
+   "snapshot": "20261229203401",
    "final_url": "https://www.sfblueprint.org/advocacy/november-2026-voter-guide"
   },
   "statements": {
@@ -19259,13 +19224,13 @@
   "url": "https://web.archive.org/web/20261031004945id_/https://www.sfcadc.org/cadc_11_2026_recommendations",
   "timestamp": "20261031004945",
   "digest": "QOAPRD7QMR3Y4W55KLMPQGMJBNDOESIG",
-  "checked_at": "2026-11-04T01:05:51.649Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:36:24.736Z",
+   "at": "2026-12-29T20:34:13.307Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-36e23c9ab0b22c67fd118a6ba8a8aa5a3fef42d5",
-   "snapshot": "20261031004945",
+   "snapshot": "20261229203507",
    "final_url": "https://www.sfcadc.org/cadc_11_2026_recommendations"
   },
   "origin": "requested",
@@ -19279,13 +19244,13 @@
   "url": "https://web.archive.org/web/20261031004945id_/https://www.sfcadc.org/endorsements",
   "timestamp": "20261031004945",
   "digest": "TBBZ2JTTNBSDQNAWKUX6AWSSI775EGB7",
-  "checked_at": "2026-11-04T01:05:53.341Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:36:40.528Z",
+   "at": "2026-12-29T20:34:30.922Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-d8a431f933c5ade3f5c866f12c5513af4dd78119",
-   "snapshot": "20261031004945",
+   "snapshot": "20261229203435",
    "final_url": "https://www.sfcadc.org/endorsements"
   },
   "origin": "requested"
@@ -19340,13 +19305,13 @@
   "url": "https://web.archive.org/web/20261031005129id_/https://www.sfdems.org/endorsements/june-2-2026-primary-election",
   "timestamp": "20261031005129",
   "digest": "EJXWCITDF2SRSWUOMTUFZ623JVGPG3BG",
-  "checked_at": "2026-11-04T01:05:58.884Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:37:55.710Z",
+   "at": "2026-12-29T20:34:47.770Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-f49fa4c78a9bc2cece5e5eebbe62bef04b9a6da8",
-   "snapshot": "20261031005129",
+   "snapshot": "20261229203451",
    "final_url": "https://www.sfdems.org/endorsements/june-2-2026-primary-election"
   },
   "origin": "requested",
@@ -19360,13 +19325,13 @@
   "url": "https://web.archive.org/web/20261031005244id_/https://www.sfdems.org/endorsements/nov-3-2026-general-election",
   "timestamp": "20261031005244",
   "digest": "LHUBIRWHPS7QTT36HHE2YA6QC5EDQ7VF",
-  "checked_at": "2026-11-04T01:06:00.711Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:38:12.298Z",
+   "at": "2026-12-29T20:35:03.999Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-861bcd6e5528fc01703c94e2aec087ba74c14cde",
-   "snapshot": "20261031005244",
+   "snapshot": "20261229203506",
    "final_url": "https://www.sfdems.org/endorsements/nov-3-2026-general-election"
   },
   "statements": {
@@ -19380,13 +19345,13 @@
   "url": "https://web.archive.org/web/20261031005252id_/https://www.sflaborcouncil.org/en/news-details/news/our-endorsements/9251",
   "timestamp": "20261031005252",
   "digest": "FKPXYUES2YFAVQQ5CFX3IM7LDJPUJWY7",
-  "checked_at": "2026-11-04T01:06:02.571Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:38:28.214Z",
+   "at": "2026-12-29T20:35:20.629Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-88b7f3bf35560b223a1fa9a90348760a83e34903",
-   "snapshot": "20261031005248",
+   "snapshot": "20261229203523",
    "final_url": "https://www.sflaborcouncil.org/en/news-details/news/our-endorsements/9251"
   },
   "statements": {
@@ -19419,13 +19384,13 @@
   "url": "https://web.archive.org/web/20261031005300id_/https://www.sfrisingaction.org/election/november-3-2026-general-election/",
   "timestamp": "20261031005300",
   "digest": "FJNNETPZOYBU46MZV4BZNFTKPPQ7JY5B",
-  "checked_at": "2026-11-04T01:06:06.858Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:39:00.598Z",
+   "at": "2026-12-29T20:35:36.697Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-9847a9b0ada93324d526bd5c9b3aafce420b30a8",
-   "snapshot": "20261031005300",
+   "snapshot": "20261229203541",
    "final_url": "https://www.sfrisingaction.org/election/november-3-2026-general-election/"
   },
   "statements": {
@@ -19459,13 +19424,13 @@
   "url": "https://web.archive.org/web/20261031005356id_/https://www.sfrisingaction.org/election/november-3-2026-general-election/page/3/",
   "timestamp": "20261031005356",
   "digest": "ERKMHTSS4SBJP233Y7EAL37AKRKIXIXV",
-  "checked_at": "2026-11-04T01:06:08.940Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T00:39:33.868Z",
+   "at": "2026-12-29T20:36:03.339Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-d8b09671d39b23f92637f31030b39de33d4e5bbb",
-   "snapshot": "20261031005356",
+   "snapshot": "20261229203606",
    "final_url": "https://www.sfrisingaction.org/election/november-3-2026-general-election/page/3/"
   },
   "statements": {
@@ -19642,13 +19607,13 @@
   "url": "https://web.archive.org/web/20261031024727id_/https://www.sierraclub.org/sites/default/files/2026-10/final-endorsement-article-2026-p-p.pdf",
   "timestamp": "20261031024727",
   "digest": "FG5DY7BI6GO7IG3XUC6C75YGSWYTJQ47",
-  "checked_at": "2026-11-04T01:06:12.563Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:47:22.516Z",
+   "at": "2026-12-29T20:36:19.864Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-fc0467a14e2b3528d9940b594c0e15e5b5ef0566",
-   "snapshot": "20261031024727",
+   "snapshot": "20261229203714",
    "final_url": "https://www.sierraclub.org/sites/default/files/2026-10/final-endorsement-article-2026-p-p.pdf"
   },
   "origin": "requested",
@@ -19662,13 +19627,13 @@
   "url": "https://web.archive.org/web/20261031031635id_/https://www.sjcdems.org/endorsements",
   "timestamp": "20261031031635",
   "digest": "CAGE3YKBGXJNCSSY2L6VRCLY5NTLXA2O",
-  "checked_at": "2026-11-04T01:11:13.293Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:53:43.501Z",
+   "at": "2026-12-29T20:46:16.755Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-d5e978b2b33a5ff39a27d46cddb08418afc5ec53",
-   "snapshot": "20261031031635",
+   "snapshot": "20261229204621",
    "final_url": "https://www.sjcdems.org/endorsements"
   },
   "origin": "requested",
@@ -19744,7 +19709,7 @@
   },
   "compared": "20261014225736",
   "save": {
-   "at": "2026-12-22T19:39:30.206Z",
+   "at": "2026-12-29T20:20:03.317Z",
    "via": "key",
    "outcome": "failed",
    "job_id": "spn2-c3f55ef5f2f3a4f71dc86877a09db68f6ff4fb24",
@@ -19808,12 +19773,11 @@
   "digest": "X3DANIZRXKJXQA5XWZJCCAO5WYI3UTWH",
   "checked_at": "2026-11-04T01:06:14.335Z",
   "save": {
-   "at": "2026-10-31T02:48:24.652Z",
+   "at": "2026-12-29T20:36:41.784Z",
    "via": "key",
-   "outcome": "captured",
+   "outcome": "failed",
    "job_id": "spn2-fc074dfb32fd39002f92606adb554f96461d54cb",
-   "snapshot": "20261031024829",
-   "final_url": "https://www.sonomacountygop.org/s/cc_images/teaserbox_908396352.PNG?t=1791321085"
+   "error": "notfound"
   },
   "origin": "requested"
  },
@@ -19823,12 +19787,11 @@
   "digest": "ETHXCGXZTSFA3NFHY7WIDU54SZ5RCSVF",
   "checked_at": "2026-11-04T01:06:15.967Z",
   "save": {
-   "at": "2026-10-31T02:48:45.324Z",
+   "at": "2026-12-29T20:37:09.229Z",
    "via": "key",
-   "outcome": "captured",
+   "outcome": "failed",
    "job_id": "spn2-cf0c91519097211f45d809c6bc237b3c3b1a9939",
-   "snapshot": "20261031024846",
-   "final_url": "https://www.sonomacountygop.org/s/cc_images/teaserbox_908396353.PNG?t=1791321072"
+   "error": "error:not-found"
   },
   "origin": "requested"
  },
@@ -19976,13 +19939,13 @@
   "url": "https://web.archive.org/web/20261031031129id_/https://www.svyd.org/2026-general-endorsements",
   "timestamp": "20261031031129",
   "digest": "C3NJCQUV3ZWJJIPGAB7WMLOUHIZ4VKFN",
-  "checked_at": "2026-11-04T01:11:18.423Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:49:03.720Z",
+   "at": "2026-12-29T20:43:20.094Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-30b3f179b9daf37122f609c4f5fea213fd8ffa74",
-   "snapshot": "20261031031129",
+   "snapshot": "20261229204325",
    "final_url": "https://www.svyd.org/2026-general-endorsements"
   },
   "origin": "requested",
@@ -20413,13 +20376,13 @@
   "url": "https://web.archive.org/web/20261031031154id_/https://www.uschamber.com/improving-government/u-s-chamber-endorses-rep-scott-peters-for-californias-fiftieth-congressional-district",
   "timestamp": "20261031031154",
   "digest": "Y3JWG3G27MVUUIBVVQMGGHZT7V4DESCC",
-  "checked_at": "2026-11-04T01:11:22.107Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:49:21.005Z",
+   "at": "2026-12-29T20:43:36.460Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-a87c5e3c29849262afa7e3031d2b48ab6d68d447",
-   "snapshot": "20261031031154",
+   "snapshot": "20261229204339",
    "final_url": "https://www.uschamber.com/improving-government/u-s-chamber-endorses-rep-scott-peters-for-californias-fiftieth-congressional-district"
   },
   "statements": {
@@ -20453,13 +20416,13 @@
   "url": "https://web.archive.org/web/20261031031217id_/https://www.uschamber.com/improving-government/u-s-chamber-endorses-rep-vince-fong-for-californias-twentieth-district",
   "timestamp": "20261031031217",
   "digest": "VL6R5VPXRYJUCVOSFILX6CIPFYULDSFW",
-  "checked_at": "2026-11-04T01:11:26.062Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:50:00.321Z",
+   "at": "2026-12-29T20:44:06.136Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-5ea3b95b84911b900afa4399f748cf56ed2a75c5",
-   "snapshot": "20261031031217",
+   "snapshot": "20261229204454",
    "final_url": "https://www.uschamber.com/improving-government/u-s-chamber-endorses-rep-vince-fong-for-californias-twentieth-district"
   },
   "statements": {
@@ -20493,13 +20456,13 @@
   "url": "https://web.archive.org/web/20261031031321id_/https://www.venturagop.org/2026-general-election-voter-guides",
   "timestamp": "20261031031321",
   "digest": "5Y2NECMD35VYDE3K7IPNL3YOIYL7Q7QV",
-  "checked_at": "2026-11-04T01:11:30.726Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:50:35.616Z",
+   "at": "2026-12-29T20:44:24.809Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-da5036842e7a224b56f1c07d11cf9469a32342ce",
-   "snapshot": "20261031031321",
+   "snapshot": "20261229204528",
    "final_url": "https://www.venturagop.org/2026-general-election-voter-guides"
   },
   "origin": "requested",
@@ -20513,13 +20476,13 @@
   "url": "https://web.archive.org/web/20261031031346id_/https://votevets.org/candidates",
   "timestamp": "20261031031346",
   "digest": "XXS3ADBZJTOU7ZGLRXDBBXQ3GKLAOLGY",
-  "checked_at": "2026-11-04T01:11:32.708Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:51:09.073Z",
+   "at": "2026-12-29T20:44:43.363Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-e057045400d8146a172908ba16ed3fe2ad5e216d",
-   "snapshot": "20261031031346",
+   "snapshot": "20261229204535",
    "final_url": "https://votevets.org/candidates"
   },
   "origin": "requested",
@@ -20568,13 +20531,13 @@
   "url": "https://web.archive.org/web/20261031031415id_/https://yimbyaction.org/chapters/san-francisco-yimby",
   "timestamp": "20261031031415",
   "digest": "GWKHGBWCUZICYZIW5BMPBPULPXX2IJDX",
-  "checked_at": "2026-11-04T01:11:35.015Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:51:26.354Z",
+   "at": "2026-12-29T20:45:10.049Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-634e3d7f2bc53db14bfd1b7509805c9c6192611d",
-   "snapshot": "20261031031415",
+   "snapshot": "20261229204514",
    "final_url": "https://yimbyaction.org/chapters/san-francisco-yimby"
   },
   "origin": "requested",
@@ -20589,13 +20552,13 @@
   "url": "https://web.archive.org/web/20261031031418id_/https://yimbyaction.org/chapters/santa-cruz-yimby",
   "timestamp": "20261031031418",
   "digest": "R53XBIJAYXU3UZDNS5DAEFMSJEO43N6B",
-  "checked_at": "2026-11-04T01:11:36.854Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:51:43.204Z",
+   "at": "2026-12-29T20:45:26.466Z",
    "via": "key",
    "outcome": "captured",
    "job_id": "spn2-f42effcefe022c7d9628c7c040fb269dfd0c5a64",
-   "snapshot": "20261031031418",
+   "snapshot": "20261229204531",
    "final_url": "https://yimbyaction.org/chapters/santa-cruz-yimby"
   },
   "origin": "requested",
@@ -20609,14 +20572,11 @@
   "url": "https://web.archive.org/web/20261025182836id_/https://yimbyaction.org/endorsements/november-2026-california-general",
   "timestamp": "20261025182836",
   "digest": "G3XLLEVX5FOF3YEVYR7HEALQWYKUDLRS",
-  "checked_at": "2026-11-04T01:11:38.528Z",
+  "checked_at": "",
   "save": {
-   "at": "2026-10-31T02:52:01.701Z",
+   "at": "2026-12-29T20:45:43.575Z",
    "via": "key",
-   "outcome": "captured",
-   "job_id": "spn2-d3d066abb6f927a278b12cd6eb53526cd80dfa4f",
-   "snapshot": "20261031031426",
-   "final_url": "https://yimbyaction.org/endorsements/november-2026-california-general"
+   "outcome": "already-archived"
   },
   "statements": {
    "found": 16,
